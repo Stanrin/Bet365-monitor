@@ -1,6 +1,6 @@
 {
-  "updated_at_hkt": "2026-12-07 22:44",
-  "now_unix": 1796654682,
+  "updated_at_hkt": "2026-12-07 22:46",
+  "now_unix": 1796654784,
   "season": "2026-27",
   "leagues": [
     {
@@ -108,7 +108,7 @@
       "is_underdog": false,
       "stake_tier": "S",
       "direction_label": "細球 Under 2.25",
-      "cur_main_target_odds": 1.9,
+      "cur_main_target_odds": 1.95,
       "stats_title": "📊 同聯賽歷史大細勝率 (2026-27 純 OddsPortal 初盤)",
       "win_rate_pct": 71.4,
       "sample_size": 7,
@@ -121,8 +121,8 @@
       "asian_lines": [
         {
           "line_str": "1.5球",
-          "close_a": "1.36",
-          "close_b": "3.00",
+          "close_a": "1.33",
+          "close_b": "3.25",
           "open_a": "1.30",
           "open_b": "3.40",
           "is_close_main": false,
@@ -130,8 +130,8 @@
         },
         {
           "line_str": "1.75球",
-          "close_a": "1.45",
-          "close_b": "2.68",
+          "close_a": "1.43",
+          "close_b": "2.75",
           "open_a": "1.38",
           "open_b": "3.00",
           "is_close_main": false,
@@ -139,8 +139,8 @@
         },
         {
           "line_str": "2球",
-          "close_a": "1.60",
-          "close_b": "2.30",
+          "close_a": "1.58",
+          "close_b": "2.35",
           "open_a": "1.50",
           "open_b": "2.50",
           "is_close_main": false,
@@ -148,8 +148,8 @@
         },
         {
           "line_str": "2.25球",
-          "close_a": "1.90",
-          "close_b": "1.90",
+          "close_a": "1.85",
+          "close_b": "1.95",
           "open_a": "1.75",
           "open_b": "2.05",
           "is_close_main": true,
@@ -157,8 +157,8 @@
         },
         {
           "line_str": "2.5球",
-          "close_a": "2.15",
-          "close_b": "1.67",
+          "close_a": "2.10",
+          "close_b": "1.70",
           "open_a": "2.00",
           "open_b": "1.80",
           "is_close_main": false,
@@ -166,8 +166,8 @@
         },
         {
           "line_str": "2.75球",
-          "close_a": "2.50",
-          "close_b": "1.50",
+          "close_a": "2.42",
+          "close_b": "1.53",
           "open_a": "2.25",
           "open_b": "1.63",
           "is_close_main": false,
@@ -175,8 +175,8 @@
         },
         {
           "line_str": "3球",
-          "close_a": "3.10",
-          "close_b": "1.35",
+          "close_a": "3.00",
+          "close_b": "1.38",
           "open_a": "2.75",
           "open_b": "1.43",
           "is_close_main": false,
@@ -185,17 +185,16 @@
       ],
       "open_line_str": "2.5球",
       "close_line_str": "2.25球",
-      "close_main_odds_str": "1.90 / 1.90",
+      "close_main_odds_str": "1.85 / 1.95",
       "line_shifted": true,
       "shift_direction": "WITH",
-      "line_summary": "主盤口：2.5球 → 🔥 順方向轉盤 2.25球（現主盤 1.90 / 1.90）",
+      "line_summary": "主盤口：2.5球 → 🔥 順方向轉盤 2.25球（現主盤 1.85 / 1.95）",
       "open_odds_str": "2.00 / 1.80",
-      "close_odds_str": "2.15 / 1.67",
-      "move_tag": "🔥 順方向轉盤（初盤水位 -0.13，市場資金強勢同向）",
+      "close_odds_str": "2.10 / 1.70",
+      "move_tag": "🔥 順方向轉盤（初盤水位 -0.10，市場資金強勢同向）",
       "move_type": "drop",
-      "move_delta": -0.13,
+      "move_delta": -0.1,
       "oddsportal_url": "https://www.oddsportal.com/football/h2h/burgos-cf-vTxTEFi6/cadiz-hdWjLJUJ/#MFmgoVX0",
-      "bet365_query": "Burgos",
       "history": [
         {
           "is_closest": true,
@@ -210,7 +209,7 @@
           "outcome_prefix": "細球"
         },
         {
-          "is_closest": false,
+          "is_closest": true,
           "match_date": "2026-12-06",
           "home_zh": "希杭",
           "away_zh": "格蘭納達",
@@ -389,7 +388,6 @@
       "move_type": "drop",
       "move_delta": -0.18,
       "oddsportal_url": "https://www.oddsportal.com/football/h2h/almere-city-IsK0b0aI/jong-utrecht-2J6mntb0/#ptcqp88j",
-      "bet365_query": "Utrecht",
       "history": [
         {
           "is_closest": true,
@@ -535,7 +533,6 @@
       "move_type": "drop",
       "move_delta": -0.12,
       "oddsportal_url": "https://www.oddsportal.com/football/h2h/de-graafschap-naL1J006/jong-psv-8Au8eRom/#INlXWIZP",
-      "bet365_query": "PSV",
       "history": [
         {
           "is_closest": true,
