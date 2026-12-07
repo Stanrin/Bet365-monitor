@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Bet365 初盤達標監察站｜20 大聯賽 (HKT)</title>
+  <title>Bet365 初盤達標監察站｜19 大聯賽 (HKT)</title>
   <style>
     :root {
       --bg: #0b0f19;
@@ -467,7 +467,7 @@
     <header>
       <div class="title-group">
         <h1>⚽ Bet365 初盤達標監察站（未來 48 小時）</h1>
-        <p class="subtitle">20 大聯賽 · 未來 48h 順轉盤(新盤水 ≤ 1.95) ＋ 無轉盤低水跌水（大細需 ≤ 1.85｜讓球含頂高水）· 撳任何場次睇詳細走勢</p>
+        <p class="subtitle">19 大聯賽 · 未來 48h 順轉盤(新盤水 ≤ 1.95) ＋ 無轉盤低水跌水（大細需 ≤ 1.85｜讓球含頂高水）· 撳任何場次睇詳細走勢</p>
       </div>
       <div class="header-actions">
         <div class="clock-pill" id="clock">載入中...</div>
@@ -495,9 +495,9 @@
       <div class="staking-box">
         <div class="staking-title">🎯 人手注碼分級｜實戰優先次序</div>
         <ul class="rules-list staking-list">
-          <li><strong>⭐ 重點關注：亞洲讓球（AH）＋ 入球細球（UNDER）</strong>（正常平注本金 <strong>1% – 1.5%</strong>）</li>
-          <li><strong>✅ 四大乙組大球值搏啲：</strong>英冠／西乙／德乙／法乙嘅大球（OVER）表現較佳，可優先考慮</li>
-          <li><span class="warn">⚠️ 其餘聯賽大球（OVER）只輕注／人手 Skip：</span>五大及七大聯賽大球偏弱，只輕注（約 <span class="warn">0.5%</span>）或純觀察</li>
+          <li><strong>⭐ S 級主力（優先）：讓球「受讓方 (+)」＋ 全 19 聯賽「細球 (UNDER)」</strong>（回測最穩，正常平注本金 <strong>1% – 1.5%</strong>）</li>
+          <li><strong>✅ A 級精選：</strong>四大乙組／墨超／阿甲「大球 (OVER)」＋ 歐洲 16 聯賽常規讓球（平注 <strong>0.75% – 1%</strong>）</li>
+          <li><span class="warn">⚠️ C 級輕注／人手 Skip：</span>五大及七大聯賽大球、美洲新聯賽（阿甲／墨超）「讓球方 (-)」只輕注 <span class="warn">0.5%</span> 或直接 Skip</li>
         </ul>
       </div>
     </section>
@@ -508,7 +508,7 @@
         <button class="tab" data-market="AH">亞洲讓球 (AH)</button>
         <button class="tab" data-market="OU">入球大細 (O/U)</button>
       </div>
-      <select id="leagueFilter"><option value="ALL">全部 20 聯賽</option></select>
+      <select id="leagueFilter"><option value="ALL">全部 19 聯賽</option></select>
       <input type="search" id="searchInput" placeholder="搜尋中文或英文隊名..." />
       <label class="chip-toggle">
         <input type="checkbox" id="onlyActiveMove" />
@@ -606,6 +606,7 @@
                 <span class="badge badge-league">${esc(it.league_name)}</span>
                 <span class="ko-time">🕒 ${esc(it.kickoff_hkt)} HKT</span>
                 <span class="countdown">· ${esc(formatCountdown(it.kickoff_unix))}</span>
+                ${it.is_underdog ? '<span class="badge badge-drop">⭐ 受讓方優先</span>' : ""}
                 ${shiftBadge}
                 ${moveBadge}
               </div>
@@ -791,7 +792,7 @@
 
         const sel = document.getElementById("leagueFilter");
         const prev = sel.value;
-        sel.innerHTML = '<option value="ALL">全部 20 聯賽</option>' +
+        sel.innerHTML = '<option value="ALL">全部 19 聯賽</option>' +
           allData.leagues.map(l => '<option value="' + esc(l.key) + '">' + esc(l.name) + '</option>').join("");
         sel.value = prev || "ALL";
 
