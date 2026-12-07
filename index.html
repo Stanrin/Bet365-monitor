@@ -753,7 +753,7 @@
 
         <div class="modal-footer" style="flex-wrap:wrap;gap:8px;">
           <div style="display:flex;gap:10px;flex-wrap:wrap;align-items:center;">
-            <a class="b365-btn" id="openBet365Btn" href="https://www.bet365.com/#/AX/K%5E${encodeURIComponent(it.home_en || it.home_zh || '')}/" target="_blank" rel="noopener">🟢 開啟 Bet365 賠率頁 ↗</a>
+            <a class="b365-btn" id="openBet365Btn" href="https://www.bet365.com/#/AX/K%5E${encodeURIComponent(it.bet365_query || it.home_en || '')}/" target="_blank" rel="noopener">🟢 開啟 Bet365 賠率頁 ↗</a>
             <a class="ext-link" href="${esc(it.oddsportal_url)}" target="_blank" rel="noopener">🔗 OddsPortal 賠率頁 ↗</a>
           </div>
           <button class="btn" id="modalDoneBtn">關閉</button>
@@ -763,7 +763,7 @@
       const b365Btn = document.getElementById("openBet365Btn");
       if (b365Btn) {
         b365Btn.addEventListener("click", () => {
-          const query = it.home_en || it.home_zh || "";
+          const query = it.bet365_query || it.home_en || "";
           try { navigator.clipboard.writeText(query); } catch {}
         });
       }
