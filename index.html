@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Bet365 初盤達標監察站｜16 大聯賽 (HKT)</title>
+  <title>Bet365 初盤達標監察站｜20 大聯賽 (HKT)</title>
   <style>
     :root {
       --bg: #0b0f19;
@@ -467,7 +467,7 @@
     <header>
       <div class="title-group">
         <h1>⚽ Bet365 初盤達標監察站（未來 48 小時）</h1>
-        <p class="subtitle">16 大聯賽 · 未來 48h 順轉盤(新盤水 ≤ 1.95) ＋ 無轉盤低水跌水（大細需 ≤ 1.85｜讓球含頂高水）· 撳任何場次睇詳細走勢</p>
+        <p class="subtitle">20 大聯賽 · 未來 48h 順轉盤(新盤水 ≤ 1.95) ＋ 無轉盤低水跌水（大細需 ≤ 1.85｜讓球含頂高水）· 撳任何場次睇詳細走勢</p>
       </div>
       <div class="header-actions">
         <div class="clock-pill" id="clock">載入中...</div>
@@ -508,7 +508,7 @@
         <button class="tab" data-market="AH">亞洲讓球 (AH)</button>
         <button class="tab" data-market="OU">入球大細 (O/U)</button>
       </div>
-      <select id="leagueFilter"><option value="ALL">全部 16 聯賽</option></select>
+      <select id="leagueFilter"><option value="ALL">全部 20 聯賽</option></select>
       <input type="search" id="searchInput" placeholder="搜尋中文或英文隊名..." />
       <label class="chip-toggle">
         <input type="checkbox" id="onlyActiveMove" />
@@ -791,7 +791,7 @@
 
         const sel = document.getElementById("leagueFilter");
         const prev = sel.value;
-        sel.innerHTML = '<option value="ALL">全部 16 聯賽</option>' +
+        sel.innerHTML = '<option value="ALL">全部 20 聯賽</option>' +
           allData.leagues.map(l => '<option value="' + esc(l.key) + '">' + esc(l.name) + '</option>').join("");
         sel.value = prev || "ALL";
 
