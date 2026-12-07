@@ -1,6 +1,6 @@
 {
-  "updated_at_hkt": "2026-12-08 01:55",
-  "now_unix": 1796666105,
+  "updated_at_hkt": "2026-12-08 02:09",
+  "now_unix": 1796666951,
   "season": "2026-27",
   "leagues": [
     {
@@ -106,6 +106,18 @@
       "match_date": "2026-12-08",
       "alert_side": "AWAY",
       "hkjc_id": "FB0104",
+      "hkjc_quote": {
+        "hkjc_id": "50081547",
+        "front_end_id": "FB0104",
+        "pool": "HAD",
+        "label": "主客和客勝",
+        "hkjc_line": 0.5,
+        "hkjc_odds": 1.64,
+        "exact_line_match": true,
+        "passes_min_odds": false,
+        "badge_text": "🇭🇰 馬會 主客和客勝 1.64 (<1.78)",
+        "detail_text": "🇭🇰 馬會即時：主客和客勝 @ 1.64（⚠️ 低於 1.78 紀律線，建議 Pass）"
+      },
       "is_underdog": false,
       "stake_tier": "A",
       "direction_label": "客隊 迪加史卓普 (-0.5)",
