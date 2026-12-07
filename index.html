@@ -622,6 +622,9 @@
         const lateBadge = it.late_badge_text
           ? '<span class="badge badge-rise">' + esc(it.late_badge_text) + '</span>'
           : "";
+        const hkjcBadge = it.hkjc_quote
+          ? '<span class="badge ' + (it.hkjc_quote.exact_line_match && it.hkjc_quote.passes_min_odds ? 'badge-drop' : 'badge-rise') + '">' + esc(it.hkjc_quote.badge_text) + '</span>'
+          : "";
 
         const oddsMiniText = it.shift_direction === "WITH" && it.close_main_odds_str
           ? "初(" + esc(it.open_line_str) + ") " + esc(it.open_odds_str) + " → 新(" + esc(it.close_line_str) + ") " + esc(it.close_main_odds_str)
@@ -633,12 +636,12 @@
               <div class="card-top">
                 ${mktBadge}
                 <span class="badge badge-league">${esc(it.league_name)}</span>
-                ${it.hkjc_id ? '<span class="badge badge-league">🇭🇰 馬會 ' + esc(it.hkjc_id) + '</span>' : ""}
                 <span class="ko-time">🕒 ${esc(it.kickoff_hkt)} HKT</span>
                 <span class="countdown">· ${esc(formatCountdown(it.kickoff_unix))}</span>
                 ${it.is_underdog ? '<span class="badge badge-drop">⭐ 受讓方優先</span>' : ""}
                 ${shiftBadge}
                 ${moveBadge}
+                ${hkjcBadge}
                 ${lateBadge}
               </div>
               <div class="teams">${esc(it.home_zh)}<span class="vs">vs</span>${esc(it.away_zh)}</div>
@@ -685,6 +688,9 @@
       const lateWarnHtml = it.late_warning_text
         ? `<div style="margin-top:6px;padding:7px 10px;border-radius:8px;background:rgba(245,158,11,0.14);border:1px solid rgba(245,158,11,0.35);color:#fbbf24;font-weight:700;">${esc(it.late_warning_text)}</div>`
         : "";
+      const hkjcBoxHtml = it.hkjc_quote
+        ? `<div style="margin-top:6px;padding:7px 10px;border-radius:8px;background:${it.hkjc_quote.exact_line_match && it.hkjc_quote.passes_min_odds ? 'rgba(34,197,94,0.12);border:1px solid rgba(34,197,94,0.35);color:#4ade80' : 'rgba(245,158,11,0.14);border:1px solid rgba(245,158,11,0.35);color:#fbbf24'};font-weight:700;">${esc(it.hkjc_quote.detail_text)}</div>`
+        : "";
 
       const starList = (it.history || []).filter(h => h.is_closest);
       const shownHist = showAllHistory ? (it.history || []) : (starList.length > 0 ? starList : (it.history || []));
@@ -722,7 +728,6 @@
           <div style="display:flex;gap:8px;flex-wrap:wrap;align-items:center;">
             ${mktBadge}
             <span class="badge badge-league">${esc(it.league_name)}</span>
-            ${it.hkjc_id ? '<span class="badge badge-league">🇭🇰 馬會 ' + esc(it.hkjc_id) + '</span>' : ""}
           </div>
           <div class="modal-title">${esc(it.home_zh)} vs ${esc(it.away_zh)}</div>
           <div class="modal-meta">🕒 開賽時間：${esc(it.kickoff_hkt)} HKT（${esc(formatCountdown(it.kickoff_unix))}）</div>
@@ -748,6 +753,7 @@
             <div>${esc(it.line_summary)}</div>
             <div>初盤：<span class="detail-strong">${esc(it.open_odds_str)}</span></div>
             ${closeLineHtml}
+            ${hkjcBoxHtml}
             ${lateWarnHtml}
           </div>
         </div>
