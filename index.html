@@ -154,6 +154,11 @@
     .rules-list strong { color: #ff6b76; }
     .staking-list strong { color: #4ade80; }
     .staking-list .warn { color: #fbbf24; font-weight: 800; }
+    .tier-s { color: #4ade80; font-weight: 800; }
+    .tier-a { color: #60a5fa; font-weight: 800; }
+    .tier-c { color: #fbbf24; font-weight: 800; }
+    .kpi-val-row { display: flex; align-items: baseline; flex-wrap: wrap; gap: 4px; }
+    .kpi-inline-tags { font-size: 0.84rem; font-weight: 700; color: var(--muted); line-height: 1.35; }
 
     .controls {
       display: flex;
@@ -466,8 +471,8 @@
   <div class="container">
     <header>
       <div class="title-group">
-        <h1>⚽ Bet365 初盤達標監察站（未來 48 小時）</h1>
-        <p class="subtitle">19 大聯賽 · 未來 48h 順轉盤(新盤水 ≤ 1.95) ＋ 無轉盤低水跌水（大細需 ≤ 1.85｜讓球含頂高水）· 撳任何場次睇詳細走勢</p>
+        <h1>⚽ Bet365 初盤達標監察站（未來 24 小時）</h1>
+        <p class="subtitle">19 大聯賽 · 未來 24h 順轉盤(新盤水 ≤ 1.95) ＋ 無轉盤低水跌水（大細需 ≤ 1.85｜讓球含頂高水）· 方向按最新尾盤顯示</p>
       </div>
       <div class="header-actions">
         <div class="clock-pill" id="clock">載入中...</div>
@@ -477,10 +482,10 @@
     <div id="refreshBanner" style="display:none;margin-bottom:14px;padding:10px 14px;border-radius:11px;background:#13213c;border:1px solid #2b4a82;color:#cbd5e1;font-size:0.86rem;"></div>
 
     <section class="kpi-grid">
-      <div class="kpi"><div class="label">未來 48h 達標提示</div><div class="val" id="kpiTotal">-</div><div class="sub" id="kpiUnique">涵蓋 - 場獨立賽事</div></div>
-      <div class="kpi"><div class="label">亞洲讓球 (AH)</div><div class="val" style="color:var(--blue)" id="kpiAh">-</div><div class="sub">按開波時間最近至最遠</div></div>
-      <div class="kpi"><div class="label">入球大細 (O/U)</div><div class="val" style="color:var(--purple)" id="kpiOu">-</div><div class="sub">按開波時間最近至最遠</div></div>
-      <div class="kpi"><div class="label">48h 已過濾（逆轉/未跌水）</div><div class="val" style="color:var(--amber)" id="kpiShifted">-</div><div class="sub" id="kpiHist">轉為跌水或順轉盤即自動納入</div></div>
+      <div class="kpi"><div class="label">未來 24h 達標提示</div><div class="val" id="kpiTotal">-</div><div class="sub" id="kpiUnique">涵蓋 - 場獨立賽事</div></div>
+      <div class="kpi"><div class="label">亞洲讓球 (AH)</div><div class="kpi-val-row"><div class="val" style="color:var(--blue)" id="kpiAh">-</div><div class="kpi-inline-tags" id="kpiAhTags"></div></div><div class="sub">按開波時間最近至最遠</div></div>
+      <div class="kpi"><div class="label">入球大細 (O/U)</div><div class="kpi-val-row"><div class="val" style="color:var(--purple)" id="kpiOu">-</div><div class="kpi-inline-tags" id="kpiOuTags"></div></div><div class="sub">按開波時間最近至最遠</div></div>
+      <div class="kpi"><div class="label">24h 已過濾（逆轉/未跌水）</div><div class="val" style="color:var(--amber)" id="kpiShifted">-</div><div class="sub" id="kpiHist">轉為跌水或順轉盤即自動納入</div></div>
     </section>
 
     <section class="rules-grid">
@@ -495,9 +500,9 @@
       <div class="staking-box">
         <div class="staking-title">🎯 人手注碼分級｜實戰優先次序</div>
         <ul class="rules-list staking-list">
-          <li><strong>⭐ S 級主力（優先）：讓球「受讓方 (+)」＋ 全 19 聯賽「細球 (UNDER)」</strong>（回測最穩，正常平注本金 <strong>1% – 1.5%</strong>）</li>
-          <li><strong>✅ A 級精選：</strong>四大乙組／墨超／阿甲「大球 (OVER)」＋ 歐洲 16 聯賽常規讓球（平注 <strong>0.75% – 1%</strong>）</li>
-          <li><span class="warn">⚠️ C 級輕注／人手 Skip：</span>五大及七大聯賽大球、美洲新聯賽（阿甲／墨超）「讓球方 (-)」只輕注 <span class="warn">0.5%</span> 或直接 Skip</li>
+          <li><span class="tier-s">⭐ S 級主力（優先）：讓球「受讓方 (+)」＋ 全 19 聯賽「細球 (UNDER)」</span>（正常平注本金 <span class="tier-s">1% – 1.5%</span>）</li>
+          <li><span class="tier-a">✅ A 級精選：</span>四大乙組／墨超／阿甲「大球 (OVER)」＋ 歐洲 16 聯賽常規讓球（平注 <span class="tier-a">0.75% – 1%</span>）</li>
+          <li><span class="tier-c">⚠️ C 級輕注／人手 Skip：</span>五大及七大聯賽大球、美洲新聯賽（阿甲／墨超）「讓球方 (-)」只輕注 <span class="tier-c">0.5%</span> 或直接 Skip</li>
         </ul>
       </div>
     </section>
@@ -739,10 +744,10 @@
         btn.disabled = true;
         btn.textContent = "⏳ 重抓中...";
         banner.style.display = "block";
-        banner.textContent = "⏳ " + (st.message || "正從 OddsPortal 即時重抓未來 48 小時賠率...");
+        banner.textContent = "⏳ " + (st.message || "正從 OddsPortal 即時重抓未來 24 小時賠率...");
       } else {
         btn.disabled = false;
-        btn.textContent = "🔄 即時重抓 48h 賠率";
+        btn.textContent = "🔄 即時重抓 24h 賠率";
         if (st.message) {
           banner.style.display = "block";
           banner.textContent = st.message;
@@ -773,8 +778,15 @@
         }, 1800);
       } catch (e) {
         btn.disabled = false;
-        btn.textContent = "🔄 即時重抓 48h 賠率";
+        btn.textContent = "🔄 即時重抓 24h 賠率";
       }
+    }
+
+    function shortLeagueName(name) {
+      return String(name || "").split(/s+/)[0] || name || "";
+    }
+    function tierClass(tier) {
+      return tier === "S" ? "tier-s" : tier === "A" ? "tier-a" : "tier-c";
     }
 
     async function loadData() {
@@ -786,6 +798,14 @@
         document.getElementById("kpiUnique").textContent = "涵蓋 " + allData.summary.unique_matches + " 場獨立賽事";
         document.getElementById("kpiAh").textContent = allData.summary.ah_count;
         document.getElementById("kpiOu").textContent = allData.summary.ou_count;
+        const ahItems = (allData.items || []).filter(x => x.market === "AH");
+        const ouItems = (allData.items || []).filter(x => x.market === "OU");
+        document.getElementById("kpiAhTags").innerHTML = ahItems.length
+          ? "（" + ahItems.map(x => '<span class="' + tierClass(x.stake_tier) + '">' + esc(shortLeagueName(x.league_name)) + "</span>").join("、") + "）"
+          : "";
+        document.getElementById("kpiOuTags").innerHTML = ouItems.length
+          ? "（" + ouItems.map(x => '<span class="' + tierClass(x.stake_tier) + '">' + esc(shortLeagueName(x.league_name) + (x.alert_side === "UNDER" ? "細球" : "大球")) + "</span>").join("、") + "）"
+          : "";
         document.getElementById("kpiShifted").textContent = allData.summary.shifted_48h_excluded;
         document.getElementById("kpiHist").textContent = "跌水/順轉盤即納入｜樣本庫 " + allData.summary.total_finished_db.toLocaleString() + " 場";
         // static mode
