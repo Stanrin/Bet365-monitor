@@ -1,6 +1,6 @@
 {
-  "updated_at_hkt": "2026-12-07 20:32",
-  "now_unix": 1796646752,
+  "updated_at_hkt": "2026-12-07 20:35",
+  "now_unix": 1796646919,
   "season": "2026-27",
   "leagues": [
     {
@@ -144,7 +144,7 @@
           "outcome_prefix": "細球"
         },
         {
-          "is_closest": true,
+          "is_closest": false,
           "match_date": "2026-12-06",
           "home_zh": "希杭",
           "away_zh": "格蘭納達",
@@ -352,7 +352,7 @@
           "outcome_prefix": "客隊"
         },
         {
-          "is_closest": true,
+          "is_closest": false,
           "match_date": "2026-09-20",
           "home_zh": "迪加史卓普",
           "away_zh": "NAC",
