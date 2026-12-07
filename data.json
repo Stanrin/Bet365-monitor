@@ -1,6 +1,6 @@
 {
-  "updated_at_hkt": "2026-12-07 22:46",
-  "now_unix": 1796654784,
+  "updated_at_hkt": "2026-12-07 23:00",
+  "now_unix": 1796655602,
   "season": "2026-27",
   "leagues": [
     {
@@ -195,6 +195,7 @@
       "move_type": "drop",
       "move_delta": -0.1,
       "oddsportal_url": "https://www.oddsportal.com/football/h2h/burgos-cf-vTxTEFi6/cadiz-hdWjLJUJ/#MFmgoVX0",
+      "bet365_query": "Burgos",
       "history": [
         {
           "is_closest": true,
@@ -388,6 +389,7 @@
       "move_type": "drop",
       "move_delta": -0.18,
       "oddsportal_url": "https://www.oddsportal.com/football/h2h/almere-city-IsK0b0aI/jong-utrecht-2J6mntb0/#ptcqp88j",
+      "bet365_query": "Utrecht",
       "history": [
         {
           "is_closest": true,
@@ -533,6 +535,7 @@
       "move_type": "drop",
       "move_delta": -0.12,
       "oddsportal_url": "https://www.oddsportal.com/football/h2h/de-graafschap-naL1J006/jong-psv-8Au8eRom/#INlXWIZP",
+      "bet365_query": "PSV",
       "history": [
         {
           "is_closest": true,
