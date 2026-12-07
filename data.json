@@ -1,6 +1,6 @@
 {
-  "updated_at_hkt": "2026-12-07 17:22",
-  "now_unix": 1796635362,
+  "updated_at_hkt": "2026-12-07 17:51",
+  "now_unix": 1796637077,
   "season": "2026-27",
   "leagues": [
     {
@@ -135,7 +135,7 @@
       "history": [
         {
           "is_closest": true,
-          "match_date": "2026-12-06",
+          "match_date": "2026-12-07",
           "home_zh": "希杭",
           "away_zh": "格蘭納達",
           "home_score": 0,
@@ -147,7 +147,7 @@
         },
         {
           "is_closest": true,
-          "match_date": "2026-11-22",
+          "match_date": "2026-11-23",
           "home_zh": "貝高斯",
           "away_zh": "阿爾巴塞特",
           "home_score": 1,
