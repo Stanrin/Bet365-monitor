@@ -619,6 +619,10 @@
           ? '<span class="badge badge-rise">📈 讓球無轉盤頂水 +' + Number(it.move_delta || 0).toFixed(2) + '</span>'
           : "";
 
+        const lateBadge = it.late_badge_text
+          ? '<span class="badge badge-rise">' + esc(it.late_badge_text) + '</span>'
+          : "";
+
         const oddsMiniText = it.shift_direction === "WITH" && it.close_main_odds_str
           ? "初(" + esc(it.open_line_str) + ") " + esc(it.open_odds_str) + " → 新(" + esc(it.close_line_str) + ") " + esc(it.close_main_odds_str)
           : "初 " + esc(it.open_odds_str) + (it.close_odds_str ? " → 現 " + esc(it.close_odds_str) : "");
@@ -634,6 +638,7 @@
                 ${it.is_underdog ? '<span class="badge badge-drop">⭐ 受讓方優先</span>' : ""}
                 ${shiftBadge}
                 ${moveBadge}
+                ${lateBadge}
               </div>
               <div class="teams">${esc(it.home_zh)}<span class="vs">vs</span>${esc(it.away_zh)}</div>
               <div class="direction-pill">🎯 ${esc(it.direction_label)}</div>
@@ -676,6 +681,9 @@
       const closeLineHtml = it.close_odds_str
         ? `<div>${it.shift_direction === "WITH" ? "原盤（" + esc(it.open_line_str) + "）現價" : "現盤"}：<span class="detail-strong">${esc(it.close_odds_str)}</span>（${esc(it.move_tag)}）</div>`
         : `<div>現盤：暫未有最新水位</div>`;
+      const lateWarnHtml = it.late_warning_text
+        ? `<div style="margin-top:6px;padding:7px 10px;border-radius:8px;background:rgba(245,158,11,0.14);border:1px solid rgba(245,158,11,0.35);color:#fbbf24;font-weight:700;">${esc(it.late_warning_text)}</div>`
+        : "";
 
       const starList = (it.history || []).filter(h => h.is_closest);
       const shownHist = showAllHistory ? (it.history || []) : (starList.length > 0 ? starList : (it.history || []));
@@ -738,6 +746,7 @@
             <div>${esc(it.line_summary)}</div>
             <div>初盤：<span class="detail-strong">${esc(it.open_odds_str)}</span></div>
             ${closeLineHtml}
+            ${lateWarnHtml}
           </div>
         </div>
 
