@@ -1,6 +1,6 @@
 {
-  "updated_at_hkt": "2026-12-07 23:00",
-  "now_unix": 1796655602,
+  "updated_at_hkt": "2026-12-07 23:01",
+  "now_unix": 1796655686,
   "season": "2026-27",
   "leagues": [
     {
@@ -108,7 +108,7 @@
       "is_underdog": false,
       "stake_tier": "S",
       "direction_label": "細球 Under 2.25",
-      "cur_main_target_odds": 1.95,
+      "cur_main_target_odds": 1.93,
       "stats_title": "📊 同聯賽歷史大細勝率 (2026-27 純 OddsPortal 初盤)",
       "win_rate_pct": 71.4,
       "sample_size": 7,
@@ -130,8 +130,8 @@
         },
         {
           "line_str": "1.75球",
-          "close_a": "1.43",
-          "close_b": "2.75",
+          "close_a": "1.45",
+          "close_b": "2.68",
           "open_a": "1.38",
           "open_b": "3.00",
           "is_close_main": false,
@@ -139,8 +139,8 @@
         },
         {
           "line_str": "2球",
-          "close_a": "1.58",
-          "close_b": "2.35",
+          "close_a": "1.60",
+          "close_b": "2.30",
           "open_a": "1.50",
           "open_b": "2.50",
           "is_close_main": false,
@@ -148,8 +148,8 @@
         },
         {
           "line_str": "2.25球",
-          "close_a": "1.85",
-          "close_b": "1.95",
+          "close_a": "1.88",
+          "close_b": "1.93",
           "open_a": "1.75",
           "open_b": "2.05",
           "is_close_main": true,
@@ -175,8 +175,8 @@
         },
         {
           "line_str": "3球",
-          "close_a": "3.00",
-          "close_b": "1.38",
+          "close_a": "3.10",
+          "close_b": "1.35",
           "open_a": "2.75",
           "open_b": "1.43",
           "is_close_main": false,
@@ -185,10 +185,10 @@
       ],
       "open_line_str": "2.5球",
       "close_line_str": "2.25球",
-      "close_main_odds_str": "1.85 / 1.95",
+      "close_main_odds_str": "1.88 / 1.93",
       "line_shifted": true,
       "shift_direction": "WITH",
-      "line_summary": "主盤口：2.5球 → 🔥 順方向轉盤 2.25球（現主盤 1.85 / 1.95）",
+      "line_summary": "主盤口：2.5球 → 🔥 順方向轉盤 2.25球（現主盤 1.88 / 1.93）",
       "open_odds_str": "2.00 / 1.80",
       "close_odds_str": "2.10 / 1.70",
       "move_tag": "🔥 順方向轉盤（初盤水位 -0.10，市場資金強勢同向）",
@@ -210,7 +210,7 @@
           "outcome_prefix": "細球"
         },
         {
-          "is_closest": true,
+          "is_closest": false,
           "match_date": "2026-12-06",
           "home_zh": "希杭",
           "away_zh": "格蘭納達",
