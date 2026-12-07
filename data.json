@@ -1,6 +1,6 @@
 {
-  "updated_at_hkt": "2026-12-07 14:20",
-  "now_unix": 1796624459,
+  "updated_at_hkt": "2026-12-07 14:23",
+  "now_unix": 1796624617,
   "season": "2026-27",
   "leagues": [
     {
@@ -66,6 +66,22 @@
     {
       "key": "a_league",
       "name": "澳職 A-League"
+    },
+    {
+      "key": "saudi_pro_league",
+      "name": "沙特職 Saudi Pro League"
+    },
+    {
+      "key": "liga_mx",
+      "name": "墨超 Liga MX"
+    },
+    {
+      "key": "argentina_liga",
+      "name": "阿甲 Liga Profesional"
+    },
+    {
+      "key": "mls",
+      "name": "美職聯 MLS"
     }
   ],
   "summary": {
