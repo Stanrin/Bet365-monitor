@@ -103,18 +103,39 @@
     .kpi .val { font-size: 1.55rem; font-weight: 800; font-variant-numeric: tabular-nums; }
     .kpi .sub { color: var(--muted); font-size: 0.76rem; margin-top: 4px; }
 
+    .rules-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+      gap: 12px;
+      margin-bottom: 18px;
+    }
     .rules-box {
       background: linear-gradient(135deg, rgba(255, 77, 90, 0.12) 0%, rgba(19, 26, 42, 0.96) 65%);
       border: 1px solid var(--red-border);
       border-left: 4px solid var(--red);
       border-radius: 14px;
       padding: 13px 16px;
-      margin-bottom: 18px;
+    }
+    .staking-box {
+      background: linear-gradient(135deg, rgba(34, 197, 94, 0.11) 0%, rgba(19, 26, 42, 0.96) 65%);
+      border: 1px solid rgba(34, 197, 94, 0.38);
+      border-left: 4px solid var(--green);
+      border-radius: 14px;
+      padding: 13px 16px;
     }
     .rules-title {
       font-size: 0.92rem;
       font-weight: 800;
       color: var(--red);
+      margin-bottom: 6px;
+      display: flex;
+      align-items: center;
+      gap: 6px;
+    }
+    .staking-title {
+      font-size: 0.92rem;
+      font-weight: 800;
+      color: var(--green);
       margin-bottom: 6px;
       display: flex;
       align-items: center;
@@ -131,6 +152,8 @@
       line-height: 1.5;
     }
     .rules-list strong { color: #ff6b76; }
+    .staking-list strong { color: #4ade80; }
+    .staking-list .warn { color: #fbbf24; font-weight: 800; }
 
     .controls {
       display: flex;
@@ -444,7 +467,7 @@
     <header>
       <div class="title-group">
         <h1>⚽ Bet365 初盤達標監察站（未來 48 小時）</h1>
-        <p class="subtitle">16 大聯賽 · 未來 48h 順轉盤(新盤水 ≤ 1.95) ＋ 無轉盤低水跌水（大細需 &lt; 1.85｜讓球含頂高水）· 撳任何場次睇詳細走勢</p>
+        <p class="subtitle">16 大聯賽 · 未來 48h 順轉盤(新盤水 ≤ 1.95) ＋ 無轉盤低水跌水（大細需 ≤ 1.85｜讓球含頂高水）· 撳任何場次睇詳細走勢</p>
       </div>
       <div class="header-actions">
         <div class="clock-pill" id="clock">載入中...</div>
@@ -460,13 +483,23 @@
       <div class="kpi"><div class="label">48h 已過濾（逆轉/未跌水）</div><div class="val" style="color:var(--amber)" id="kpiShifted">-</div><div class="sub" id="kpiHist">轉為跌水或順轉盤即自動納入</div></div>
     </section>
 
-    <section class="rules-box">
-      <div class="rules-title">🛑 STRICT RULES｜香港馬會落注鐵律</div>
-      <ul class="rules-list">
-        <li><strong>設死馬會最低賠率底線：低過 1.78 唔買！</strong>（讓球／大細劃一執行，馬會實際派彩低過 1.78 一律 Skip）</li>
-        <li><strong>盤口唔對等唔買：</strong>若 Bet365 順轉半格盤而馬會無開對應盤口或壓水過低，直接放過下一場</li>
-        <li><strong>嚴守固定平注：</strong>驗證期每注固定本金 <strong>1% – 1.5%</strong>，切忌連輸追數加注</li>
-      </ul>
+    <section class="rules-grid">
+      <div class="rules-box">
+        <div class="rules-title">🛑 STRICT RULES｜香港馬會落注鐵律</div>
+        <ul class="rules-list">
+          <li><strong>設死馬會最低賠率底線：低過 1.78 唔買！</strong>（讓球／大細劃一執行，低於 1.78 一律 Skip）</li>
+          <li><strong>盤口唔對等唔買：</strong>若 Bet365 順轉半格盤而馬會無開對應盤口或壓水過低，直接放過</li>
+          <li><strong>嚴守固定平注：</strong>切忌連輸追數加注，跑滿 50–100 場實盤先檢討</li>
+        </ul>
+      </div>
+      <div class="staking-box">
+        <div class="staking-title">🎯 人手注碼分級｜實戰優先次序</div>
+        <ul class="rules-list staking-list">
+          <li><strong>⭐ 重點關注：亞洲讓球（AH）＋ 入球細球（UNDER）</strong>（正常平注本金 <strong>1% – 1.5%</strong>）</li>
+          <li><span class="warn">⚠️ 入球大球（OVER）只輕注：</span>每注減半（約 <span class="warn">0.5%</span> 或觀察），尤以五大聯賽大球為甚</li>
+          <li><strong>同走勢尾盤確認：</strong>落注前順手睇埋卡片上橙字「同走勢尾盤勝率」作最後信心參考</li>
+        </ul>
+      </div>
     </section>
 
     <section class="controls">
