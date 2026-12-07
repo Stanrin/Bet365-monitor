@@ -159,9 +159,11 @@
     .tier-c { color: #fbbf24; font-weight: 800; }
     .kpi-val-row { display: flex; align-items: baseline; flex-wrap: wrap; gap: 4px; }
     .kpi-inline-tags { font-size: 0.84rem; font-weight: 700; color: var(--muted); line-height: 1.45; }
-    .kpi-tag-link { cursor: pointer; text-decoration: underline; text-decoration-style: dotted; text-underline-offset: 3px; transition: opacity 0.15s; }
+    .kpi-tag-link { display: inline-block; cursor: pointer; text-decoration: underline; text-decoration-style: dotted; text-underline-offset: 3px; transition: opacity 0.15s; }
     .kpi-tag-link:hover { opacity: 0.8; text-decoration-style: solid; }
-    .card.jump-highlight { border-color: #38bdf8 !important; box-shadow: 0 0 0 2px rgba(56, 189, 248, 0.45), 0 0 20px rgba(56, 189, 248, 0.25); background: #1a2744; }
+    #matchContainer { padding-bottom: 45vh; }
+    .card { scroll-margin-top: 20px; }
+    .card.jump-highlight { border-color: #38bdf8 !important; box-shadow: 0 0 0 3px rgba(56, 189, 248, 0.55), 0 0 26px rgba(56, 189, 248, 0.35) !important; background: #1c2c4d !important; transform: scale(1.008); }
 
     .controls {
       display: flex;
@@ -607,7 +609,7 @@
           : "初 " + esc(it.open_odds_str) + (it.close_odds_str ? " → 現 " + esc(it.close_odds_str) : "");
 
         html += `
-          <div class="card" data-id="${esc(it.id)}">
+          <div class="card" id="card-${esc(it.id)}" data-id="${esc(it.id)}">
             <div>
               <div class="card-top">
                 ${mktBadge}
@@ -799,7 +801,7 @@
       return tier === "S" ? "tier-s" : tier === "A" ? "tier-a" : "tier-c";
     }
     function jumpToMatchCard(id) {
-      let card = document.querySelector('.card[data-id="' + CSS.escape(id) + '"]');
+      let card = document.getElementById("card-" + id);
       if (!card) {
         currentMarket = "ALL";
         document.getElementById("marketTabs").querySelectorAll(".tab").forEach(b => {
@@ -809,14 +811,14 @@
         document.getElementById("searchInput").value = "";
         document.getElementById("onlyActiveMove").checked = false;
         renderList();
-        card = document.querySelector('.card[data-id="' + CSS.escape(id) + '"]');
+        card = document.getElementById("card-" + id);
       }
       if (!card) return;
-      card.scrollIntoView({ behavior: "smooth", block: "center" });
+      card.scrollIntoView({ behavior: "smooth", block: "start" });
       card.classList.remove("jump-highlight");
       void card.offsetWidth;
       card.classList.add("jump-highlight");
-      setTimeout(() => card.classList.remove("jump-highlight"), 2000);
+      setTimeout(() => card.classList.remove("jump-highlight"), 2200);
     }
 
     async function loadData() {
@@ -833,17 +835,18 @@
         document.getElementById("kpiAhTags").innerHTML = ahItems.length
           ? "（" + ahItems.map(x => {
               const dt = shortKoDateTime(x.kickoff_hkt);
-              return '<span class="kpi-tag-link ' + tierClass(x.stake_tier) + '" data-jump-id="' + esc(x.id) + '">' + esc((dt ? dt + " " : "") + shortLeagueName(x.league_name)) + "</span>";
+              return '<a href="#card-' + esc(x.id) + '" class="kpi-tag-link ' + tierClass(x.stake_tier) + '" data-jump-id="' + esc(x.id) + '">' + esc((dt ? dt + " " : "") + shortLeagueName(x.league_name)) + "</a>";
             }).join("、") + "）"
           : "";
         document.getElementById("kpiOuTags").innerHTML = ouItems.length
           ? "（" + ouItems.map(x => {
               const dt = shortKoDateTime(x.kickoff_hkt);
-              return '<span class="kpi-tag-link ' + tierClass(x.stake_tier) + '" data-jump-id="' + esc(x.id) + '">' + esc((dt ? dt + " " : "") + shortLeagueName(x.league_name) + (x.alert_side === "UNDER" ? "細球" : "大球")) + "</span>";
+              return '<a href="#card-' + esc(x.id) + '" class="kpi-tag-link ' + tierClass(x.stake_tier) + '" data-jump-id="' + esc(x.id) + '">' + esc((dt ? dt + " " : "") + shortLeagueName(x.league_name) + (x.alert_side === "UNDER" ? "細球" : "大球")) + "</a>";
             }).join("、") + "）"
           : "";
         document.querySelectorAll(".kpi-tag-link").forEach(el => {
           el.addEventListener("click", (e) => {
+            e.preventDefault();
             e.stopPropagation();
             jumpToMatchCard(el.dataset.jumpId);
           });
