@@ -1,6 +1,6 @@
 {
-  "updated_at_hkt": "2026-12-08 00:33",
-  "now_unix": 1796661182,
+  "updated_at_hkt": "2026-12-08 01:03",
+  "now_unix": 1796662987,
   "season": "2026-27",
   "leagues": [
     {
@@ -116,6 +116,10 @@
       "close_traj_n": 1,
       "close_traj_label": "同走勢順轉尾盤",
       "close_traj_is_same": true,
+      "late_odds_delta": null,
+      "odds_1h_before": null,
+      "late_badge_text": null,
+      "late_warning_text": null,
       "record_text": "（客隊）贏盤 2 ｜ 贏半 0 ｜ 走盤 0 ｜ 輸半 0 ｜ 輸盤 1",
       "movement_title": "💰 Bet365 讓球初盤 → 現盤走勢 (主 / 客)",
       "asian_lines": [
@@ -262,6 +266,10 @@
       "close_traj_n": 1,
       "close_traj_label": "同走勢順轉尾盤",
       "close_traj_is_same": true,
+      "late_odds_delta": null,
+      "odds_1h_before": null,
+      "late_badge_text": null,
+      "late_warning_text": null,
       "record_text": "（客隊）贏盤 3 ｜ 贏半 0 ｜ 走盤 0 ｜ 輸半 1 ｜ 輸盤 1",
       "movement_title": "💰 Bet365 讓球初盤 → 現盤走勢 (主 / 客)",
       "asian_lines": [
