@@ -103,6 +103,35 @@
     .kpi .val { font-size: 1.55rem; font-weight: 800; font-variant-numeric: tabular-nums; }
     .kpi .sub { color: var(--muted); font-size: 0.76rem; margin-top: 4px; }
 
+    .rules-box {
+      background: linear-gradient(135deg, rgba(255, 77, 90, 0.12) 0%, rgba(19, 26, 42, 0.96) 65%);
+      border: 1px solid var(--red-border);
+      border-left: 4px solid var(--red);
+      border-radius: 14px;
+      padding: 13px 16px;
+      margin-bottom: 18px;
+    }
+    .rules-title {
+      font-size: 0.92rem;
+      font-weight: 800;
+      color: var(--red);
+      margin-bottom: 6px;
+      display: flex;
+      align-items: center;
+      gap: 6px;
+    }
+    .rules-list {
+      margin: 0;
+      padding-left: 18px;
+      display: flex;
+      flex-direction: column;
+      gap: 4px;
+      font-size: 0.86rem;
+      color: #e2e8f0;
+      line-height: 1.5;
+    }
+    .rules-list strong { color: #ff6b76; }
+
     .controls {
       display: flex;
       flex-wrap: wrap;
@@ -429,6 +458,15 @@
       <div class="kpi"><div class="label">亞洲讓球 (AH)</div><div class="val" style="color:var(--blue)" id="kpiAh">-</div><div class="sub">按開波時間最近至最遠</div></div>
       <div class="kpi"><div class="label">入球大細 (O/U)</div><div class="val" style="color:var(--purple)" id="kpiOu">-</div><div class="sub">按開波時間最近至最遠</div></div>
       <div class="kpi"><div class="label">48h 已過濾（逆轉/未跌水）</div><div class="val" style="color:var(--amber)" id="kpiShifted">-</div><div class="sub" id="kpiHist">轉為跌水或順轉盤即自動納入</div></div>
+    </section>
+
+    <section class="rules-box">
+      <div class="rules-title">🛑 STRICT RULES｜香港馬會落注鐵律</div>
+      <ul class="rules-list">
+        <li><strong>設死馬會最低賠率底線：低過 1.78 唔買！</strong>（讓球／大細劃一執行，馬會實際派彩低過 1.78 一律 Skip）</li>
+        <li><strong>盤口唔對等唔買：</strong>若 Bet365 順轉半格盤而馬會無開對應盤口或壓水過低，直接放過下一場</li>
+        <li><strong>嚴守固定平注：</strong>驗證期每注固定本金 <strong>1% – 1.5%</strong>，切忌連輸追數加注</li>
+      </ul>
     </section>
 
     <section class="controls">
