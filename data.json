@@ -1,6 +1,6 @@
 {
-  "updated_at_hkt": "2026-12-08 02:09",
-  "now_unix": 1796666951,
+  "updated_at_hkt": "2026-12-08 02:15",
+  "now_unix": 1796667301,
   "season": "2026-27",
   "leagues": [
     {
@@ -115,7 +115,7 @@
         "hkjc_odds": 1.64,
         "exact_line_match": true,
         "passes_min_odds": false,
-        "badge_text": "🇭🇰 馬會 主客和客勝 1.64 (<1.78)",
+        "badge_text": "🇭🇰 馬會 主客和客勝 1.64 (<1.78 建議Pass)",
         "detail_text": "🇭🇰 馬會即時：主客和客勝 @ 1.64（⚠️ 低於 1.78 紀律線，建議 Pass）"
       },
       "is_underdog": false,
