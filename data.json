@@ -1,6 +1,6 @@
 {
-  "updated_at_hkt": "2026-12-07 19:51",
-  "now_unix": 1796644269,
+  "updated_at_hkt": "2026-12-07 20:10",
+  "now_unix": 1796645417,
   "season": "2026-27",
   "leagues": [
     {
@@ -78,10 +78,6 @@
     {
       "key": "argentina_liga",
       "name": "阿甲 Liga Profesional"
-    },
-    {
-      "key": "mls",
-      "name": "美職聯 MLS"
     }
   ],
   "summary": {
@@ -90,7 +86,7 @@
     "ah_count": 3,
     "ou_count": 2,
     "shifted_48h_excluded": 10,
-    "total_finished_db": 3594
+    "total_finished_db": 3061
   },
   "items": [
     {
@@ -109,6 +105,7 @@
       "kickoff_hkt": "2026-12-07 23:15",
       "match_date": "2026-12-07",
       "alert_side": "UNDER",
+      "is_underdog": false,
       "direction_label": "細球 Under 2.5",
       "cur_main_target_odds": 1.9,
       "stats_title": "📊 同聯賽歷史大細勝率 (2026-27 純 OddsPortal 初盤)",
@@ -235,6 +232,7 @@
       "kickoff_hkt": "2026-12-08 01:30",
       "match_date": "2026-12-08",
       "alert_side": "AWAY",
+      "is_underdog": true,
       "direction_label": "客隊 拉斯彭馬斯 (+0.75)",
       "cur_main_target_odds": 1.85,
       "stats_title": "📊 同聯賽歷史讓球勝率 (2026-27 純 OddsPortal 初盤)",
@@ -313,6 +311,7 @@
       "kickoff_hkt": "2026-12-08 03:00",
       "match_date": "2026-12-08",
       "alert_side": "AWAY",
+      "is_underdog": false,
       "direction_label": "客隊 阿梅爾城 (-0.5)",
       "cur_main_target_odds": 1.95,
       "stats_title": "📊 同聯賽歷史讓球勝率 (2026-27 純 OddsPortal 初盤)",
@@ -391,6 +390,7 @@
       "kickoff_hkt": "2026-12-08 03:00",
       "match_date": "2026-12-08",
       "alert_side": "AWAY",
+      "is_underdog": false,
       "direction_label": "客隊 迪加史卓普 (-0.25)",
       "cur_main_target_odds": 1.95,
       "stats_title": "📊 同聯賽歷史讓球勝率 (2026-27 純 OddsPortal 初盤)",
@@ -493,6 +493,7 @@
       "kickoff_hkt": "2026-12-09 03:45",
       "match_date": "2026-12-09",
       "alert_side": "OVER",
+      "is_underdog": false,
       "direction_label": "大球 Over 3",
       "cur_main_target_odds": 1.78,
       "stats_title": "📊 同聯賽歷史大細勝率 (2026-27 純 OddsPortal 初盤)",
