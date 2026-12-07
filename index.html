@@ -641,7 +641,7 @@
             <div class="card-right">
               <div>
                 <div class="rate-big">${it.win_rate_pct.toFixed(1)}%</div>
-                <div class="sample-sub">初盤樣本 ${it.sample_size} 場${it.close_traj_pct != null ? " · <span style='color:#f59e0b;font-weight:700;'>尾盤 " + it.close_traj_pct.toFixed(1) + "% (" + (it.close_traj_is_same ? "同走勢" : "全") + it.close_traj_n + "場)</span>" : ""}</div>
+                <div class="sample-sub">初盤樣本 ${it.sample_size} 場</div>
               </div>
               <div class="odds-mini">${oddsMiniText}</div>
             </div>
@@ -726,7 +726,7 @@
         <div class="detail-box">
           <h3>${esc(it.stats_title)}</h3>
           <div class="detail-lines">
-            <div>初盤勝率：<span class="detail-strong">${it.win_rate_pct.toFixed(1)}%</span>（樣本 <span class="detail-strong">${it.sample_size}</span> 場）${it.close_traj_pct != null ? ' ｜ ' + esc(it.close_traj_label) + '：<span class="detail-strong" style="color:#f59e0b;">' + it.close_traj_pct.toFixed(1) + '%</span>（' + it.close_traj_n + ' 場）' : ''}</div>
+            <div>初盤勝率：<span class="detail-strong">${it.win_rate_pct.toFixed(1)}%</span>（樣本 <span class="detail-strong">${it.sample_size}</span> 場）</div>
             <div>戰績：${esc(it.record_text)}</div>
           </div>
           <div class="progress-bar"><div class="progress-fill" style="width:${Math.min(100, it.win_rate_pct)}%"></div></div>
