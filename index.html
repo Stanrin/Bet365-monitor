@@ -170,6 +170,15 @@
     #matchContainer { padding-bottom: 45vh; }
     .card { scroll-margin-top: 20px; }
     .card.jump-highlight { border-color: #38bdf8 !important; box-shadow: 0 0 0 3px rgba(56, 189, 248, 0.55), 0 0 26px rgba(56, 189, 248, 0.35) !important; background: #1c2c4d !important; transform: scale(1.008); }
+    .al-table { width: 100%; border-collapse: collapse; margin-top: 8px; font-size: 0.82rem; font-variant-numeric: tabular-nums; }
+    .al-table th { text-align: left; color: var(--muted); font-weight: 700; padding: 5px 8px; border-bottom: 1px solid var(--border); font-size: 0.76rem; }
+    .al-table td { padding: 5px 8px; border-bottom: 1px solid rgba(36, 48, 74, 0.55); color: #cbd5e1; }
+    .al-table tr.al-main td { background: rgba(16, 185, 129, 0.14); color: #ffffff; font-weight: 800; }
+    .al-tag { display: inline-block; font-size: 0.68rem; font-weight: 800; padding: 1px 5px; border-radius: 4px; margin-left: 5px; }
+    .al-tag-main { background: rgba(16, 185, 129, 0.25); color: #34d399; }
+    .al-tag-open { background: rgba(59, 130, 246, 0.22); color: #60a5fa; }
+    .b365-btn { display: inline-flex; align-items: center; gap: 6px; padding: 7px 13px; border-radius: 9px; background: #047857; border: 1px solid #10b981; color: #facc15; font-size: 0.84rem; font-weight: 800; text-decoration: none; cursor: pointer; }
+    .b365-btn:hover { background: #065f46; }
 
     .controls {
       display: flex;
@@ -683,6 +692,22 @@
         ? "只睇 ⭐ 最似走勢（" + starList.length + " 場）"
         : "顯示全部同初盤歷史（" + (it.history || []).length + " 場）";
 
+      const alRows = (it.asian_lines || []).map(l => {
+        const tags = (l.is_close_main ? '<span class="al-tag al-tag-main">現主盤</span>' : '') + (l.is_open_main ? '<span class="al-tag al-tag-open">初盤</span>' : '');
+        return `<tr class="${l.is_close_main ? 'al-main' : ''}"><td>${esc(l.line_str)}${tags}</td><td><strong>${esc(l.close_a)}</strong> <span style="color:var(--muted);font-weight:400;">(初 ${esc(l.open_a)})</span></td><td><strong>${esc(l.close_b)}</strong> <span style="color:var(--muted);font-weight:400;">(初 ${esc(l.open_b)})</span></td></tr>`;
+      }).join("");
+      const alHeaderA = it.market === "AH" ? "主隊 " + esc(it.home_zh) : "大球 Over";
+      const alHeaderB = it.market === "AH" ? "客隊 " + esc(it.away_zh) : "細球 Under";
+      const alBoxHtml = alRows
+        ? `<div class="detail-box">
+            <h3>🟢 Bet365 Asian Lines 即時全線盤口（每 15 分鐘同步）</h3>
+            <table class="al-table">
+              <thead><tr><th>盤口</th><th>${alHeaderA}</th><th>${alHeaderB}</th></tr></thead>
+              <tbody>${alRows}</tbody>
+            </table>
+          </div>`
+        : "";
+
       document.getElementById("modalBody").innerHTML = `
         <div class="modal-header">
           <div style="display:flex;gap:8px;flex-wrap:wrap;align-items:center;">
@@ -716,6 +741,8 @@
           </div>
         </div>
 
+        ${alBoxHtml}
+
         <div class="detail-box">
           <div class="hist-controls">
             <h3 style="margin:0;">⭐ 同聯賽歷史相同初盤（最似走勢）</h3>
@@ -724,11 +751,25 @@
           ${histHtml}
         </div>
 
-        <div class="modal-footer">
-          <a class="ext-link" href="${esc(it.oddsportal_url)}" target="_blank" rel="noopener">🔗 喺 OddsPortal 開啟原場賠率頁 ↗</a>
+        <div class="modal-footer" style="flex-wrap:wrap;gap:8px;">
+          <div style="display:flex;gap:10px;flex-wrap:wrap;align-items:center;">
+            <button class="b365-btn" id="openBet365Btn" type="button">🟢 複製隊名並開 Bet365 官網 ↗</button>
+            <a class="ext-link" href="${esc(it.oddsportal_url)}" target="_blank" rel="noopener">🔗 OddsPortal 賠率頁 ↗</a>
+          </div>
           <button class="btn" id="modalDoneBtn">關閉</button>
         </div>
       `;
+
+      const b365Btn = document.getElementById("openBet365Btn");
+      if (b365Btn) {
+        b365Btn.addEventListener("click", async () => {
+          const query = it.home_en || it.home_zh || "";
+          try { await navigator.clipboard.writeText(query); } catch {}
+          b365Btn.textContent = "✅ 已複製「" + query + "」· 正開啟 Bet365...";
+          window.open("https://www.bet365.com/#/AX/", "_blank", "noopener");
+          setTimeout(() => { b365Btn.textContent = "🟢 複製隊名並開 Bet365 官網 ↗"; }, 3000);
+        });
+      }
 
       const toggleBtn = document.getElementById("toggleHistBtn");
       if (toggleBtn) {
