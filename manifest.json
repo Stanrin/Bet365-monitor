@@ -1,7 +1,8 @@
 {
+  "id": "./?app=v2",
   "name": "Bet365 初盤達標監察站",
   "short_name": "Bet365 監察站",
-  "start_url": "./",
+  "start_url": "./?app=v2",
   "display": "standalone",
   "background_color": "#0b101d",
   "theme_color": "#064e3b",
