@@ -1,0 +1,759 @@
+<!DOCTYPE html>
+<html lang="zh-HK">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Bet365 初盤達標監察站｜16 大聯賽 (HKT)</title>
+  <style>
+    :root {
+      --bg: #0b0f19;
+      --panel: #131a2a;
+      --panel-hover: #1a2439;
+      --border: #24304a;
+      --text: #eef2ff;
+      --muted: #94a3b8;
+      --red: #ff4d5a;
+      --red-bg: rgba(255, 77, 90, 0.14);
+      --red-border: rgba(255, 77, 90, 0.45);
+      --green: #22c55e;
+      --green-bg: rgba(34, 197, 94, 0.14);
+      --amber: #f59e0b;
+      --amber-bg: rgba(245, 158, 11, 0.16);
+      --blue: #38bdf8;
+      --blue-bg: rgba(56, 189, 248, 0.15);
+      --purple: #a78bfa;
+      --purple-bg: rgba(167, 139, 250, 0.15);
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Microsoft JhengHei", "PingFang HK", sans-serif;
+      background: radial-gradient(circle at top right, #17213a 0%, var(--bg) 52%);
+      color: var(--text);
+      min-height: 100vh;
+    }
+    .container {
+      max-width: 1120px;
+      margin: 0 auto;
+      padding: 24px 16px 64px;
+    }
+    header {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 14px;
+      margin-bottom: 20px;
+    }
+    .title-group h1 {
+      margin: 0;
+      font-size: 1.5rem;
+      letter-spacing: 0.3px;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+    .subtitle {
+      margin: 6px 0 0;
+      color: var(--muted);
+      font-size: 0.88rem;
+    }
+    .header-actions {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+    .clock-pill {
+      background: var(--panel);
+      border: 1px solid var(--border);
+      padding: 8px 12px;
+      border-radius: 10px;
+      font-size: 0.85rem;
+      color: var(--muted);
+      font-variant-numeric: tabular-nums;
+    }
+    .btn {
+      background: #1e293b;
+      color: var(--text);
+      border: 1px solid var(--border);
+      padding: 8px 14px;
+      border-radius: 10px;
+      font-size: 0.88rem;
+      font-weight: 600;
+      cursor: pointer;
+      transition: all 0.15s ease;
+    }
+    .btn:hover { background: #29364f; border-color: #3b4f7a; }
+    .btn-primary { background: #2563eb; border-color: #3b82f6; }
+    .btn-primary:hover { background: #1d4ed8; }
+
+    .kpi-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(170px, 1fr));
+      gap: 12px;
+      margin-bottom: 18px;
+    }
+    .kpi {
+      background: var(--panel);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 14px 16px;
+    }
+    .kpi .label { color: var(--muted); font-size: 0.8rem; margin-bottom: 6px; }
+    .kpi .val { font-size: 1.55rem; font-weight: 800; font-variant-numeric: tabular-nums; }
+    .kpi .sub { color: var(--muted); font-size: 0.76rem; margin-top: 4px; }
+
+    .controls {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      align-items: center;
+      background: var(--panel);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 12px;
+      margin-bottom: 18px;
+    }
+    .tabs { display: flex; gap: 6px; }
+    .tab {
+      background: transparent;
+      color: var(--muted);
+      border: 1px solid transparent;
+      padding: 7px 14px;
+      border-radius: 9px;
+      font-size: 0.88rem;
+      font-weight: 600;
+      cursor: pointer;
+    }
+    .tab.active {
+      background: #1f2b44;
+      color: var(--text);
+      border-color: #3b4f7a;
+    }
+    select, input[type="search"] {
+      background: #0e1422;
+      color: var(--text);
+      border: 1px solid var(--border);
+      border-radius: 9px;
+      padding: 7px 12px;
+      font-size: 0.88rem;
+      outline: none;
+    }
+    select:focus, input[type="search"]:focus { border-color: #3b82f6; }
+    input[type="search"] { flex: 1; min-width: 170px; }
+    .chip-toggle {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      font-size: 0.84rem;
+      color: var(--muted);
+      cursor: pointer;
+      user-select: none;
+      padding: 6px 10px;
+      border-radius: 9px;
+      border: 1px solid var(--border);
+      background: #0e1422;
+    }
+    .chip-toggle input { accent-color: var(--amber); }
+
+    .date-divider {
+      font-size: 0.84rem;
+      font-weight: 700;
+      color: var(--muted);
+      letter-spacing: 0.4px;
+      margin: 18px 0 10px 4px;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+    .date-divider::after {
+      content: "";
+      flex: 1;
+      height: 1px;
+      background: var(--border);
+    }
+
+    .match-list {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+    .card {
+      background: var(--panel);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 15px 18px;
+      cursor: pointer;
+      transition: transform 0.12s ease, background 0.15s ease, border-color 0.15s ease;
+      display: grid;
+      grid-template-columns: 1fr auto;
+      gap: 12px;
+      align-items: center;
+    }
+    .card:hover {
+      background: var(--panel-hover);
+      border-color: #3b5280;
+      transform: translateY(-1px);
+    }
+    .card-top {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 8px;
+      margin-bottom: 8px;
+    }
+    .badge {
+      display: inline-flex;
+      align-items: center;
+      padding: 3px 9px;
+      border-radius: 999px;
+      font-size: 0.74rem;
+      font-weight: 700;
+    }
+    .badge-ah { background: var(--blue-bg); color: var(--blue); }
+    .badge-ou { background: var(--purple-bg); color: var(--purple); }
+    .badge-league { background: #1e293b; color: #cbd5e1; }
+    .badge-shift { background: var(--amber-bg); color: var(--amber); }
+    .badge-drop { background: var(--green-bg); color: var(--green); }
+    .badge-rise { background: var(--red-bg); color: #fca5a5; }
+    .ko-time {
+      color: var(--muted);
+      font-size: 0.82rem;
+      font-variant-numeric: tabular-nums;
+    }
+    .countdown {
+      color: #60a5fa;
+      font-size: 0.78rem;
+      font-weight: 600;
+    }
+    .teams {
+      font-size: 1.12rem;
+      font-weight: 800;
+      margin-bottom: 8px;
+      line-height: 1.35;
+    }
+    .teams .vs { color: var(--muted); font-weight: 500; margin: 0 7px; font-size: 0.92rem; }
+    .direction-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      background: var(--red-bg);
+      border: 1px solid var(--red-border);
+      color: var(--red);
+      font-weight: 800;
+      font-size: 0.95rem;
+      padding: 5px 12px;
+      border-radius: 9px;
+    }
+    .card-right {
+      text-align: right;
+      display: flex;
+      flex-direction: column;
+      align-items: flex-end;
+      gap: 6px;
+      min-width: 120px;
+    }
+    .rate-big {
+      font-size: 1.45rem;
+      font-weight: 900;
+      color: var(--green);
+      font-variant-numeric: tabular-nums;
+      line-height: 1;
+    }
+    .sample-sub { color: var(--muted); font-size: 0.8rem; }
+    .odds-mini {
+      font-size: 0.8rem;
+      color: #cbd5e1;
+      font-variant-numeric: tabular-nums;
+      background: #0e1422;
+      padding: 3px 8px;
+      border-radius: 6px;
+      border: 1px solid var(--border);
+    }
+
+    /* Modal */
+    .modal-backdrop {
+      position: fixed;
+      inset: 0;
+      background: rgba(3, 7, 18, 0.78);
+      backdrop-filter: blur(4px);
+      display: none;
+      align-items: center;
+      justify-content: center;
+      padding: 16px;
+      z-index: 100;
+    }
+    .modal-backdrop.open { display: flex; }
+    .modal {
+      background: #111827;
+      border: 1px solid #2e3d5c;
+      border-radius: 18px;
+      width: 100%;
+      max-width: 640px;
+      max-height: 90vh;
+      overflow-y: auto;
+      padding: 22px;
+      box-shadow: 0 24px 60px rgba(0, 0, 0, 0.6);
+      position: relative;
+    }
+    .modal-close {
+      position: absolute;
+      top: 16px;
+      right: 16px;
+      background: #1e293b;
+      color: var(--text);
+      border: 1px solid var(--border);
+      width: 34px;
+      height: 34px;
+      border-radius: 10px;
+      font-size: 1.1rem;
+      cursor: pointer;
+    }
+    .modal-close:hover { background: #334155; }
+    .modal-header { padding-right: 40px; margin-bottom: 16px; }
+    .modal-title {
+      font-size: 1.32rem;
+      font-weight: 800;
+      margin: 8px 0 6px;
+    }
+    .modal-meta { color: var(--muted); font-size: 0.86rem; }
+
+    .detail-box {
+      background: #0b101d;
+      border: 1px solid var(--border);
+      border-radius: 13px;
+      padding: 14px 16px;
+      margin-bottom: 12px;
+    }
+    .detail-box h3 {
+      margin: 0 0 10px;
+      font-size: 0.94rem;
+      color: #e2e8f0;
+      font-weight: 700;
+    }
+    .detail-lines {
+      display: flex;
+      flex-direction: column;
+      gap: 7px;
+      font-size: 0.94rem;
+      line-height: 1.5;
+    }
+    .detail-strong { font-weight: 800; color: #fff; }
+    .progress-bar {
+      height: 7px;
+      background: #1e293b;
+      border-radius: 999px;
+      overflow: hidden;
+      margin-top: 8px;
+    }
+    .progress-fill {
+      height: 100%;
+      background: linear-gradient(90deg, #22c55e, #4ade80);
+      border-radius: 999px;
+    }
+    .direction-box {
+      background: var(--red-bg);
+      border: 1px solid var(--red-border);
+      border-radius: 12px;
+      padding: 12px 16px;
+      margin-bottom: 12px;
+    }
+    .direction-box .lbl { font-size: 0.8rem; color: #fca5a5; margin-bottom: 4px; font-weight: 700; }
+    .direction-box .val { font-size: 1.18rem; color: var(--red); font-weight: 900; }
+
+    .hist-controls {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 10px;
+      gap: 8px;
+    }
+    .hist-item {
+      padding: 10px 12px;
+      border-radius: 10px;
+      background: #11192b;
+      border: 1px solid #1e2a42;
+      margin-bottom: 8px;
+      font-size: 0.88rem;
+      line-height: 1.5;
+    }
+    .hist-item.star {
+      border-color: rgba(245, 158, 11, 0.55);
+      background: rgba(245, 158, 11, 0.08);
+    }
+    .hist-sub { color: var(--muted); font-size: 0.83rem; margin-top: 2px; }
+    .modal-footer {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-top: 14px;
+      gap: 10px;
+    }
+    a.ext-link {
+      color: var(--blue);
+      text-decoration: none;
+      font-size: 0.86rem;
+      font-weight: 600;
+    }
+    a.ext-link:hover { text-decoration: underline; }
+    .empty {
+      text-align: center;
+      padding: 48px 16px;
+      color: var(--muted);
+      background: var(--panel);
+      border: 1px dashed var(--border);
+      border-radius: 14px;
+    }
+    @media (max-width: 640px) {
+      .card { grid-template-columns: 1fr; }
+      .card-right { flex-direction: row; align-items: center; justify-content: space-between; width: 100%; }
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div class="title-group">
+        <h1>⚽ Bet365 初盤達標監察站（未來 48 小時）</h1>
+        <p class="subtitle">16 大聯賽 · 未來 48h 順轉盤(新盤水 ≤ 1.95) ＋ 無轉盤目標跌水（讓球含無轉盤頂高水）· 撳任何場次睇詳細走勢</p>
+      </div>
+      <div class="header-actions">
+        <div class="clock-pill" id="clock">載入中...</div>
+        <button class="btn btn-primary" id="refreshBtn">🔄 重新整理最新數據</button>
+      </div>
+    </header>
+    <div id="refreshBanner" style="display:none;margin-bottom:14px;padding:10px 14px;border-radius:11px;background:#13213c;border:1px solid #2b4a82;color:#cbd5e1;font-size:0.86rem;"></div>
+
+    <section class="kpi-grid">
+      <div class="kpi"><div class="label">未來 48h 達標提示</div><div class="val" id="kpiTotal">-</div><div class="sub" id="kpiUnique">涵蓋 - 場獨立賽事</div></div>
+      <div class="kpi"><div class="label">亞洲讓球 (AH)</div><div class="val" style="color:var(--blue)" id="kpiAh">-</div><div class="sub">按開波時間最近至最遠</div></div>
+      <div class="kpi"><div class="label">入球大細 (O/U)</div><div class="val" style="color:var(--purple)" id="kpiOu">-</div><div class="sub">按開波時間最近至最遠</div></div>
+      <div class="kpi"><div class="label">48h 已過濾（逆轉/未跌水）</div><div class="val" style="color:var(--amber)" id="kpiShifted">-</div><div class="sub" id="kpiHist">轉為跌水或順轉盤即自動納入</div></div>
+    </section>
+
+    <section class="controls">
+      <div class="tabs" id="marketTabs">
+        <button class="tab active" data-market="ALL">全部</button>
+        <button class="tab" data-market="AH">亞洲讓球 (AH)</button>
+        <button class="tab" data-market="OU">入球大細 (O/U)</button>
+      </div>
+      <select id="leagueFilter"><option value="ALL">全部 16 聯賽</option></select>
+      <input type="search" id="searchInput" placeholder="搜尋中文或英文隊名..." />
+      <label class="chip-toggle">
+        <input type="checkbox" id="onlyActiveMove" />
+        只睇順方向轉盤 🔥
+      </label>
+    </section>
+
+    <main id="matchContainer"></main>
+  </div>
+
+  <div class="modal-backdrop" id="modalBackdrop">
+    <div class="modal" role="dialog" aria-modal="true">
+      <button class="modal-close" id="modalClose" aria-label="關閉">✕</button>
+      <div id="modalBody"></div>
+    </div>
+  </div>
+
+  <script>
+    let allData = null;
+    let currentMarket = "ALL";
+    let showAllHistory = false;
+    let activeItem = null;
+
+    function esc(s) {
+      return String(s ?? "").replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;").replace(/"/g,"&quot;");
+    }
+
+    function formatCountdown(koUnix) {
+      const diff = koUnix - Math.floor(Date.now() / 1000);
+      if (diff <= 0) return "即將開波";
+      const mins = Math.floor(diff / 60);
+      if (mins < 60) return mins + " 分鐘後";
+      const hrs = Math.floor(mins / 60);
+      const remM = mins % 60;
+      if (hrs < 24) return hrs + " 小時 " + (remM > 0 ? remM + " 分後" : "後");
+      const days = Math.floor(hrs / 24);
+      return days + " 日 " + (hrs % 24) + " 小時後";
+    }
+
+    function renderList() {
+      const container = document.getElementById("matchContainer");
+      if (!allData) return;
+      const lg = document.getElementById("leagueFilter").value;
+      const q = document.getElementById("searchInput").value.trim().toLowerCase();
+      const onlyMove = document.getElementById("onlyActiveMove").checked;
+
+      const filtered = allData.items.filter(it => {
+        if (currentMarket !== "ALL" && it.market !== currentMarket) return false;
+        if (lg !== "ALL" && it.league !== lg) return false;
+        if (onlyMove && it.shift_direction !== "WITH") return false;
+        if (q) {
+          const hay = (it.home_zh + " " + it.away_zh + " " + it.home_en + " " + it.away_en + " " + it.league_name).toLowerCase();
+          if (!hay.includes(q)) return false;
+        }
+        return true;
+      });
+
+      if (filtered.length === 0) {
+        container.innerHTML = '<div class="empty">暫時未有符合篩選條件嘅達標賽事</div>';
+        return;
+      }
+
+      let html = "";
+      let lastDate = "";
+      for (const it of filtered) {
+        const d = (it.kickoff_hkt || it.match_date || "").slice(0, 10);
+        if (d !== lastDate) {
+          if (lastDate !== "") html += "</div>";
+          html += '<div class="date-divider">📅 ' + esc(d) + '（香港時間）</div><div class="match-list">';
+          lastDate = d;
+        }
+        const mktBadge = it.market === "AH"
+          ? '<span class="badge badge-ah">亞洲讓球 AH</span>'
+          : '<span class="badge badge-ou">入球大細 O/U</span>';
+        const shiftBadge = it.shift_direction === "WITH"
+          ? '<span class="badge badge-shift">🔥 順轉盤 ' + esc(it.open_line_str) + '→' + esc(it.close_line_str) + (it.cur_main_target_odds ? ' (水 ' + Number(it.cur_main_target_odds).toFixed(2) + ')' : '') + '</span>'
+          : "";
+        const moveBadge = it.shift_direction === "WITH"
+          ? ""
+          : it.move_type === "drop"
+          ? '<span class="badge badge-drop">📉 目標跌水 ' + Number(it.move_delta || 0).toFixed(2) + '</span>'
+          : it.move_type === "rise"
+          ? '<span class="badge badge-rise">📈 讓球無轉盤頂水 +' + Number(it.move_delta || 0).toFixed(2) + '</span>'
+          : "";
+
+        const oddsMiniText = it.shift_direction === "WITH" && it.close_main_odds_str
+          ? "初(" + esc(it.open_line_str) + ") " + esc(it.open_odds_str) + " → 新(" + esc(it.close_line_str) + ") " + esc(it.close_main_odds_str)
+          : "初 " + esc(it.open_odds_str) + (it.close_odds_str ? " → 現 " + esc(it.close_odds_str) : "");
+
+        html += `
+          <div class="card" data-id="${esc(it.id)}">
+            <div>
+              <div class="card-top">
+                ${mktBadge}
+                <span class="badge badge-league">${esc(it.league_name)}</span>
+                <span class="ko-time">🕒 ${esc(it.kickoff_hkt)} HKT</span>
+                <span class="countdown">· ${esc(formatCountdown(it.kickoff_unix))}</span>
+                ${shiftBadge}
+                ${moveBadge}
+              </div>
+              <div class="teams">${esc(it.home_zh)}<span class="vs">vs</span>${esc(it.away_zh)}</div>
+              <div class="direction-pill">🎯 ${esc(it.direction_label)}</div>
+            </div>
+            <div class="card-right">
+              <div>
+                <div class="rate-big">${it.win_rate_pct.toFixed(1)}%</div>
+                <div class="sample-sub">樣本 ${it.sample_size} 場</div>
+              </div>
+              <div class="odds-mini">${oddsMiniText}</div>
+            </div>
+          </div>
+        `;
+      }
+      if (lastDate !== "") html += "</div>";
+      container.innerHTML = html;
+
+      container.querySelectorAll(".card").forEach(el => {
+        el.addEventListener("click", () => {
+          const item = allData.items.find(x => x.id === el.dataset.id);
+          if (item) openModal(item);
+        });
+      });
+    }
+
+    function openModal(it) {
+      activeItem = it;
+      showAllHistory = false;
+      renderModalContent();
+      document.getElementById("modalBackdrop").classList.add("open");
+    }
+
+    function renderModalContent() {
+      const it = activeItem;
+      if (!it) return;
+      const mktBadge = it.market === "AH"
+        ? '<span class="badge badge-ah">亞洲讓球 AH</span>'
+        : '<span class="badge badge-ou">入球大細 O/U</span>';
+
+      const closeLineHtml = it.close_odds_str
+        ? `<div>${it.shift_direction === "WITH" ? "原盤（" + esc(it.open_line_str) + "）現價" : "現盤"}：<span class="detail-strong">${esc(it.close_odds_str)}</span>（${esc(it.move_tag)}）</div>`
+        : `<div>現盤：暫未有最新水位</div>`;
+
+      const starList = (it.history || []).filter(h => h.is_closest);
+      const shownHist = showAllHistory ? (it.history || []) : (starList.length > 0 ? starList : (it.history || []));
+      const histHtml = shownHist.length === 0
+        ? '<div class="hist-sub">暫無歷史尾盤對照數據</div>'
+        : shownHist.map(h => `
+            <div class="hist-item ${h.is_closest ? "star" : ""}">
+              <div>${h.is_closest ? "⭐ " : "• "}<code>${esc(h.match_date)}</code> <strong>${esc(h.home_zh)} ${h.home_score}-${h.away_score} ${esc(h.away_zh)}</strong>${it.market === "OU" ? "（" + h.total_goals + "球）" : ""}</div>
+              <div class="hist-sub">${esc(h.move_label)} → ${esc(h.outcome_prefix)} <strong>${esc(h.outcome)}</strong></div>
+            </div>
+          `).join("");
+
+      const toggleBtnText = showAllHistory
+        ? "只睇 ⭐ 最似走勢（" + starList.length + " 場）"
+        : "顯示全部同初盤歷史（" + (it.history || []).length + " 場）";
+
+      document.getElementById("modalBody").innerHTML = `
+        <div class="modal-header">
+          <div style="display:flex;gap:8px;flex-wrap:wrap;align-items:center;">
+            ${mktBadge}
+            <span class="badge badge-league">${esc(it.league_name)}</span>
+          </div>
+          <div class="modal-title">${esc(it.home_zh)} vs ${esc(it.away_zh)}</div>
+          <div class="modal-meta">🕒 開賽時間：${esc(it.kickoff_hkt)} HKT（${esc(formatCountdown(it.kickoff_unix))}）</div>
+        </div>
+
+        <div class="direction-box">
+          <div class="lbl">🎯 觸發方向</div>
+          <div class="val">${esc(it.direction_label)}</div>
+        </div>
+
+        <div class="detail-box">
+          <h3>${esc(it.stats_title)}</h3>
+          <div class="detail-lines">
+            <div>勝率：<span class="detail-strong">${it.win_rate_pct.toFixed(1)}%</span>（樣本 <span class="detail-strong">${it.sample_size}</span> 場）</div>
+            <div>戰績：${esc(it.record_text)}</div>
+          </div>
+          <div class="progress-bar"><div class="progress-fill" style="width:${Math.min(100, it.win_rate_pct)}%"></div></div>
+        </div>
+
+        <div class="detail-box">
+          <h3>${esc(it.movement_title)}</h3>
+          <div class="detail-lines">
+            <div>${esc(it.line_summary)}</div>
+            <div>初盤：<span class="detail-strong">${esc(it.open_odds_str)}</span></div>
+            ${closeLineHtml}
+          </div>
+        </div>
+
+        <div class="detail-box">
+          <div class="hist-controls">
+            <h3 style="margin:0;">⭐ 同聯賽歷史相同初盤（最似走勢）</h3>
+            ${(it.history || []).length > starList.length ? '<button class="btn" id="toggleHistBtn" style="padding:5px 10px;font-size:0.78rem;">' + esc(toggleBtnText) + '</button>' : ""}
+          </div>
+          ${histHtml}
+        </div>
+
+        <div class="modal-footer">
+          <a class="ext-link" href="${esc(it.oddsportal_url)}" target="_blank" rel="noopener">🔗 喺 OddsPortal 開啟原場賠率頁 ↗</a>
+          <button class="btn" id="modalDoneBtn">關閉</button>
+        </div>
+      `;
+
+      const toggleBtn = document.getElementById("toggleHistBtn");
+      if (toggleBtn) {
+        toggleBtn.addEventListener("click", () => {
+          showAllHistory = !showAllHistory;
+          renderModalContent();
+        });
+      }
+      document.getElementById("modalDoneBtn").addEventListener("click", closeModal);
+    }
+
+    function closeModal() {
+      document.getElementById("modalBackdrop").classList.remove("open");
+      activeItem = null;
+    }
+
+    let refreshPollTimer = null;
+
+    function updateRefreshBanner(st) {
+      const banner = document.getElementById("refreshBanner");
+      const btn = document.getElementById("refreshBtn");
+      if (!st) return;
+      if (st.running) {
+        btn.disabled = true;
+        btn.textContent = "⏳ 重抓中...";
+        banner.style.display = "block";
+        banner.textContent = "⏳ " + (st.message || "正從 OddsPortal 即時重抓未來 48 小時賠率...");
+      } else {
+        btn.disabled = false;
+        btn.textContent = "🔄 即時重抓 48h 賠率";
+        if (st.message) {
+          banner.style.display = "block";
+          banner.textContent = st.message;
+        }
+      }
+    }
+
+    async function triggerLiveRefresh() {
+      const btn = document.getElementById("refreshBtn");
+      btn.disabled = true;
+      btn.textContent = "⏳ 啟動中...";
+      try {
+        const res = await fetch("/api/live-refresh", { method: "POST" });
+        const st = await res.json();
+        updateRefreshBanner(st);
+        if (refreshPollTimer) clearInterval(refreshPollTimer);
+        refreshPollTimer = setInterval(async () => {
+          try {
+            const sRes = await fetch("/api/live-refresh-status");
+            const cur = await sRes.json();
+            updateRefreshBanner(cur);
+            if (!cur.running) {
+              clearInterval(refreshPollTimer);
+              refreshPollTimer = null;
+              await loadData();
+            }
+          } catch {}
+        }, 1800);
+      } catch (e) {
+        btn.disabled = false;
+        btn.textContent = "🔄 即時重抓 48h 賠率";
+      }
+    }
+
+    async function loadData() {
+      try {
+        const res = await fetch("./data.json?t=" + Date.now(), { cache: "no-store" });
+        allData = await res.json();
+        document.getElementById("clock").textContent = "更新於 " + allData.updated_at_hkt + " HKT";
+        document.getElementById("kpiTotal").textContent = allData.summary.total_alerts;
+        document.getElementById("kpiUnique").textContent = "涵蓋 " + allData.summary.unique_matches + " 場獨立賽事";
+        document.getElementById("kpiAh").textContent = allData.summary.ah_count;
+        document.getElementById("kpiOu").textContent = allData.summary.ou_count;
+        document.getElementById("kpiShifted").textContent = allData.summary.shifted_48h_excluded;
+        document.getElementById("kpiHist").textContent = "跌水/順轉盤即納入｜樣本庫 " + allData.summary.total_finished_db.toLocaleString() + " 場";
+        // static mode
+
+        const sel = document.getElementById("leagueFilter");
+        const prev = sel.value;
+        sel.innerHTML = '<option value="ALL">全部 16 聯賽</option>' +
+          allData.leagues.map(l => '<option value="' + esc(l.key) + '">' + esc(l.name) + '</option>').join("");
+        sel.value = prev || "ALL";
+
+        renderList();
+        if (activeItem) {
+          const fresh = allData.items.find(x => x.id === activeItem.id);
+          if (fresh) { activeItem = fresh; renderModalContent(); }
+        }
+      } catch (e) {
+        document.getElementById("matchContainer").innerHTML = '<div class="empty">讀取資料失敗：' + esc(e) + '</div>';
+      }
+    }
+
+    document.getElementById("refreshBtn").addEventListener("click", async () => { const b = document.getElementById("refreshBtn"); b.disabled = true; b.textContent = "⏳ 讀取中..."; await loadData(); b.disabled = false; b.textContent = "🔄 重新整理最新數據"; });
+    document.getElementById("leagueFilter").addEventListener("change", renderList);
+    document.getElementById("searchInput").addEventListener("input", renderList);
+    document.getElementById("onlyActiveMove").addEventListener("change", renderList);
+    document.getElementById("modalClose").addEventListener("click", closeModal);
+    document.getElementById("modalBackdrop").addEventListener("click", (e) => {
+      if (e.target.id === "modalBackdrop") closeModal();
+    });
+    document.addEventListener("keydown", (e) => { if (e.key === "Escape") closeModal(); });
+    document.getElementById("marketTabs").querySelectorAll(".tab").forEach(btn => {
+      btn.addEventListener("click", () => {
+        document.getElementById("marketTabs").querySelectorAll(".tab").forEach(b => b.classList.remove("active"));
+        btn.classList.add("active");
+        currentMarket = btn.dataset.market;
+        renderList();
+      });
+    });
+
+    loadData();
+    setInterval(loadData, 60000);
+  </script>
+</body>
+</html>
