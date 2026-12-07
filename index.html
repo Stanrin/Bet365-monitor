@@ -633,6 +633,7 @@
               <div class="card-top">
                 ${mktBadge}
                 <span class="badge badge-league">${esc(it.league_name)}</span>
+                ${it.hkjc_id ? '<span class="badge badge-league">🇭🇰 馬會 ' + esc(it.hkjc_id) + '</span>' : ""}
                 <span class="ko-time">🕒 ${esc(it.kickoff_hkt)} HKT</span>
                 <span class="countdown">· ${esc(formatCountdown(it.kickoff_unix))}</span>
                 ${it.is_underdog ? '<span class="badge badge-drop">⭐ 受讓方優先</span>' : ""}
@@ -721,6 +722,7 @@
           <div style="display:flex;gap:8px;flex-wrap:wrap;align-items:center;">
             ${mktBadge}
             <span class="badge badge-league">${esc(it.league_name)}</span>
+            ${it.hkjc_id ? '<span class="badge badge-league">🇭🇰 馬會 ' + esc(it.hkjc_id) + '</span>' : ""}
           </div>
           <div class="modal-title">${esc(it.home_zh)} vs ${esc(it.away_zh)}</div>
           <div class="modal-meta">🕒 開賽時間：${esc(it.kickoff_hkt)} HKT（${esc(formatCountdown(it.kickoff_unix))}）</div>
