@@ -1,6 +1,6 @@
 {
-  "updated_at_hkt": "2026-12-07 14:27",
-  "now_unix": 1796624826,
+  "updated_at_hkt": "2026-12-07 16:41",
+  "now_unix": 1796632913,
   "season": "2026-27",
   "leagues": [
     {
@@ -89,8 +89,8 @@
     "unique_matches": 4,
     "ah_count": 2,
     "ou_count": 2,
-    "shifted_48h_excluded": 10,
-    "total_finished_db": 2274
+    "shifted_48h_excluded": 11,
+    "total_finished_db": 3594
   },
   "items": [
     {
