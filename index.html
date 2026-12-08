@@ -625,6 +625,9 @@
         const hkjcBadge = it.hkjc_quote
           ? '<span class="badge ' + (it.hkjc_quote.exact_line_match && it.hkjc_quote.passes_min_odds ? 'badge-drop' : 'badge-rise') + '">' + esc(it.hkjc_quote.badge_text) + '</span>'
           : "";
+        const cupBadge = it.cup_week_label
+          ? '<span class="badge badge-rise">' + esc(it.cup_week_label) + '</span>'
+          : "";
 
         const oddsMiniText = it.shift_direction === "WITH" && it.close_main_odds_str
           ? "初(" + esc(it.open_line_str) + ") " + esc(it.open_odds_str) + " → 新(" + esc(it.close_line_str) + ") " + esc(it.close_main_odds_str)
@@ -642,6 +645,7 @@
                 ${shiftBadge}
                 ${moveBadge}
                 ${hkjcBadge}
+                ${cupBadge}
                 ${lateBadge}
               </div>
               <div class="teams">${esc(it.home_zh)}<span class="vs">vs</span>${esc(it.away_zh)}</div>
@@ -728,6 +732,7 @@
           <div style="display:flex;gap:8px;flex-wrap:wrap;align-items:center;">
             ${mktBadge}
             <span class="badge badge-league">${esc(it.league_name)}</span>
+            ${it.cup_week_label ? '<span class="badge badge-rise">' + esc(it.cup_week_label) + '</span>' : ""}
           </div>
           <div class="modal-title">${esc(it.home_zh)} vs ${esc(it.away_zh)}</div>
           <div class="modal-meta">🕒 開賽時間：${esc(it.kickoff_hkt)} HKT（${esc(formatCountdown(it.kickoff_unix))}）</div>
