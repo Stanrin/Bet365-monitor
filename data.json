@@ -1,6 +1,6 @@
 {
-  "updated_at_hkt": "2026-12-08 02:25",
-  "now_unix": 1796667952,
+  "updated_at_hkt": "2026-12-08 08:23",
+  "now_unix": 1796689397,
   "season": "2026-27",
   "leagues": [
     {
@@ -81,12 +81,225 @@
     }
   ],
   "summary": {
-    "total_alerts": 0,
-    "unique_matches": 0,
+    "total_alerts": 1,
+    "unique_matches": 1,
     "ah_count": 0,
-    "ou_count": 0,
-    "shifted_48h_excluded": 6,
-    "total_finished_db": 3061
+    "ou_count": 1,
+    "shifted_48h_excluded": 5,
+    "total_finished_db": 3064
   },
-  "items": []
+  "items": [
+    {
+      "id": "OU_nuEG8Lx2",
+      "match_id": "nuEG8Lx2",
+      "market": "OU",
+      "market_label": "入球大細",
+      "league": "championship",
+      "league_name": "英冠 Championship",
+      "season": "2026-27",
+      "home_zh": "西布朗",
+      "away_zh": "卡迪夫城",
+      "home_en": "West Brom",
+      "away_en": "Cardiff",
+      "kickoff_unix": 1796759100,
+      "kickoff_hkt": "2026-12-09 03:45",
+      "match_date": "2026-12-09",
+      "alert_side": "OVER",
+      "hkjc_id": "FB0274",
+      "hkjc_quote": null,
+      "is_underdog": false,
+      "stake_tier": "A",
+      "direction_label": "大球 Over 3",
+      "cur_main_target_odds": 1.8,
+      "stats_title": "📊 同聯賽歷史大細勝率 (2026-27 純 OddsPortal 初盤)",
+      "win_rate_pct": 87.5,
+      "sample_size": 8,
+      "close_traj_pct": 100,
+      "close_traj_n": 1,
+      "close_traj_label": "同走勢跌水尾盤",
+      "close_traj_is_same": true,
+      "late_odds_delta": null,
+      "odds_1h_before": null,
+      "late_badge_text": null,
+      "late_warning_text": null,
+      "record_text": "（大球）贏盤 7 ｜ 贏半 0 ｜ 走盤 0 ｜ 輸半 0 ｜ 輸盤 1",
+      "movement_title": "💰 Bet365 大細初盤 → 現盤走勢 (大 / 細)",
+      "asian_lines": [
+        {
+          "line_str": "2.25球",
+          "close_a": "1.35",
+          "close_b": "3.10",
+          "open_a": "1.38",
+          "open_b": "3.00",
+          "is_close_main": false,
+          "is_open_main": false
+        },
+        {
+          "line_str": "2.5球",
+          "close_a": "1.53",
+          "close_b": "2.50",
+          "open_a": "1.57",
+          "open_b": "2.38",
+          "is_close_main": false,
+          "is_open_main": false
+        },
+        {
+          "line_str": "2.75球",
+          "close_a": "1.63",
+          "close_b": "2.25",
+          "open_a": "1.68",
+          "open_b": "2.15",
+          "is_close_main": false,
+          "is_open_main": false
+        },
+        {
+          "line_str": "3球",
+          "close_a": "1.80",
+          "close_b": "2.05",
+          "open_a": "1.88",
+          "open_b": "1.98",
+          "is_close_main": true,
+          "is_open_main": true
+        },
+        {
+          "line_str": "3.25球",
+          "close_a": "2.03",
+          "close_b": "1.78",
+          "open_a": "2.05",
+          "open_b": "1.80",
+          "is_close_main": false,
+          "is_open_main": false
+        },
+        {
+          "line_str": "3.5球",
+          "close_a": "2.20",
+          "close_b": "1.67",
+          "open_a": "2.30",
+          "open_b": "1.62",
+          "is_close_main": false,
+          "is_open_main": false
+        },
+        {
+          "line_str": "3.75球",
+          "close_a": "2.60",
+          "close_b": "1.48",
+          "open_a": "2.68",
+          "open_b": "1.45",
+          "is_close_main": false,
+          "is_open_main": false
+        }
+      ],
+      "open_line_str": "3球",
+      "close_line_str": "3球",
+      "close_main_odds_str": "1.80 / 2.05",
+      "line_shifted": false,
+      "shift_direction": "NONE",
+      "line_summary": "主盤口：3球（未轉盤）",
+      "open_odds_str": "1.88 / 1.98",
+      "close_odds_str": "1.80 / 2.05",
+      "move_tag": "📉 目標方向跌水 -0.08（市場資金同向）",
+      "move_type": "drop",
+      "move_delta": -0.08,
+      "oddsportal_url": "https://www.oddsportal.com/football/h2h/cardiff-hO8wh6aP/west-brom-CCBWpzjj/#nuEG8Lx2",
+      "bet365_query": "West Brom",
+      "history": [
+        {
+          "is_closest": true,
+          "match_date": "2026-12-05",
+          "home_zh": "卡迪夫城",
+          "away_zh": "林肯城",
+          "home_score": 3,
+          "away_score": 2,
+          "total_goals": 5,
+          "move_label": "尾盤1.80/2.05(大-0.08)",
+          "outcome": "贏盤",
+          "outcome_prefix": "大球"
+        },
+        {
+          "is_closest": false,
+          "match_date": "2026-11-27",
+          "home_zh": "修咸頓",
+          "away_zh": "米杜士堡",
+          "home_score": 2,
+          "away_score": 0,
+          "total_goals": 2,
+          "move_label": "尾盤1.98/1.88(大+0.10)",
+          "outcome": "輸盤",
+          "outcome_prefix": "大球"
+        },
+        {
+          "is_closest": false,
+          "match_date": "2026-10-31",
+          "home_zh": "諾域治",
+          "away_zh": "屈福特",
+          "home_score": 3,
+          "away_score": 2,
+          "total_goals": 5,
+          "move_label": "尾盤1.98/1.88(大+0.10)",
+          "outcome": "贏盤",
+          "outcome_prefix": "大球"
+        },
+        {
+          "is_closest": false,
+          "match_date": "2026-10-24",
+          "home_zh": "保頓",
+          "away_zh": "米杜士堡",
+          "home_score": 1,
+          "away_score": 5,
+          "total_goals": 6,
+          "move_label": "尾盤轉3.25(1.88/1.98)",
+          "outcome": "贏盤",
+          "outcome_prefix": "大球"
+        },
+        {
+          "is_closest": false,
+          "match_date": "2026-10-14",
+          "home_zh": "狼隊",
+          "away_zh": "保頓",
+          "home_score": 1,
+          "away_score": 3,
+          "total_goals": 4,
+          "move_label": "尾盤轉2.75(1.78/2.03)",
+          "outcome": "贏盤",
+          "outcome_prefix": "大球"
+        },
+        {
+          "is_closest": false,
+          "match_date": "2026-09-20",
+          "home_zh": "諾域治",
+          "away_zh": "保頓",
+          "home_score": 3,
+          "away_score": 4,
+          "total_goals": 7,
+          "move_label": "尾盤轉3.25(1.88/1.98)",
+          "outcome": "贏盤",
+          "outcome_prefix": "大球"
+        },
+        {
+          "is_closest": false,
+          "match_date": "2026-09-19",
+          "home_zh": "米禾爾",
+          "away_zh": "韋斯咸",
+          "home_score": 2,
+          "away_score": 2,
+          "total_goals": 4,
+          "move_label": "尾盤2.03/1.83(大+0.15)",
+          "outcome": "贏盤",
+          "outcome_prefix": "大球"
+        },
+        {
+          "is_closest": false,
+          "match_date": "2026-09-09",
+          "home_zh": "保頓",
+          "away_zh": "韋斯咸",
+          "home_score": 2,
+          "away_score": 3,
+          "total_goals": 5,
+          "move_label": "尾盤1.93/1.93(大+0.05)",
+          "outcome": "贏盤",
+          "outcome_prefix": "大球"
+        }
+      ]
+    }
+  ]
 }
