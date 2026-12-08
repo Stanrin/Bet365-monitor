@@ -1,6 +1,6 @@
 {
-  "updated_at_hkt": "2026-12-08 08:23",
-  "now_unix": 1796689397,
+  "updated_at_hkt": "2026-12-08 08:24",
+  "now_unix": 1796689451,
   "season": "2026-27",
   "leagues": [
     {
@@ -86,7 +86,7 @@
     "ah_count": 0,
     "ou_count": 1,
     "shifted_48h_excluded": 5,
-    "total_finished_db": 3064
+    "total_finished_db": 3065
   },
   "items": [
     {
@@ -217,7 +217,7 @@
         },
         {
           "is_closest": false,
-          "match_date": "2026-11-27",
+          "match_date": "2026-11-28",
           "home_zh": "修咸頓",
           "away_zh": "米杜士堡",
           "home_score": 2,
