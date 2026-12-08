@@ -1,6 +1,6 @@
 {
-  "updated_at_hkt": "2026-12-09 02:10",
-  "now_unix": 1796753450,
+  "updated_at_hkt": "2026-12-09 02:26",
+  "now_unix": 1796754369,
   "season": "2026-27",
   "leagues": [
     {
@@ -86,7 +86,7 @@
     "ah_count": 0,
     "ou_count": 1,
     "shifted_48h_excluded": 5,
-    "total_finished_db": 3074
+    "total_finished_db": 3075
   },
   "items": [
     {
@@ -130,8 +130,8 @@
       "close_traj_n": 3,
       "close_traj_label": "同走勢順轉尾盤",
       "close_traj_is_same": true,
-      "late_odds_delta": null,
-      "odds_1h_before": null,
+      "late_odds_delta": 0,
+      "odds_1h_before": 1.91,
       "late_badge_text": null,
       "late_warning_text": null,
       "record_text": "（細球）贏盤 5 ｜ 贏半 0 ｜ 走盤 0 ｜ 輸半 0 ｜ 輸盤 3",
