@@ -1,6 +1,6 @@
 {
-  "updated_at_hkt": "2026-12-09 22:58",
-  "now_unix": 1796828328,
+  "updated_at_hkt": "2026-12-09 23:04",
+  "now_unix": 1796828680,
   "season": "2026-27",
   "leagues": [
     {
@@ -165,14 +165,14 @@
       "away_en": "Al Khaleej",
       "kickoff_unix": 1796913900,
       "kickoff_hkt": "2026-12-10 22:45",
-      "direction_label": "細球 Under 2.5",
+      "direction_label": "細球 Under 2.75",
       "win_rate_pct": 66.7,
       "sample_size": 6,
       "open_line_str": "2.5球",
-      "close_line_str": "2.5球",
+      "close_line_str": "2.75球",
       "open_odds_str": "1.80 / 2.00",
-      "close_odds_str": "1.80 / 2.00",
-      "status_text": "⛔ 大小球半格尾盤（2.5 球易抓歐盤失真，已自動過濾）",
+      "close_odds_str": "1.98 / 1.83",
+      "status_text": "⛔ 大細逆方向轉盤（已排除）",
       "cup_week_label": "🏆 盃賽週（亞冠）"
     }
   ]
