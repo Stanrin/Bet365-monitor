@@ -1,6 +1,6 @@
 {
-  "updated_at_hkt": "2026-12-09 22:26",
-  "now_unix": 1796826393,
+  "updated_at_hkt": "2026-12-09 22:58",
+  "now_unix": 1796828328,
   "season": "2026-27",
   "leagues": [
     {
@@ -85,8 +85,8 @@
     "unique_matches": 0,
     "ah_count": 0,
     "ou_count": 0,
-    "watchlist_count": 3,
-    "shifted_48h_excluded": 5,
+    "watchlist_count": 4,
+    "shifted_48h_excluded": 6,
     "total_finished_db": 3084
   },
   "items": [],
@@ -130,7 +130,7 @@
       "close_line_str": "3球",
       "open_odds_str": "1.78 / 2.03",
       "close_odds_str": "1.88 / 1.98",
-      "status_text": "⛔ 馬會暫停受注（已自動過濾）",
+      "status_text": "⏸️ 大細跌水但未壓入低水（目前 1.98，需 ≤ 1.85）",
       "cup_week_label": "🏆 盃賽週（般尼 歐霸）"
     },
     {
@@ -153,6 +153,27 @@
       "close_odds_str": "2.00 / 1.80",
       "status_text": "⛔ 馬會未開入球大細（已自動過濾）",
       "cup_week_label": null
+    },
+    {
+      "id": "W_OU_YZMh8DnT",
+      "market": "OU",
+      "league": "saudi_pro_league",
+      "league_name": "沙特職 Saudi Pro League",
+      "home_zh": "阿爾費薩里",
+      "away_zh": "卡赫利",
+      "home_en": "Al Faisaly",
+      "away_en": "Al Khaleej",
+      "kickoff_unix": 1796913900,
+      "kickoff_hkt": "2026-12-10 22:45",
+      "direction_label": "細球 Under 2.5",
+      "win_rate_pct": 66.7,
+      "sample_size": 6,
+      "open_line_str": "2.5球",
+      "close_line_str": "2.5球",
+      "open_odds_str": "1.80 / 2.00",
+      "close_odds_str": "1.80 / 2.00",
+      "status_text": "⛔ 大小球半格尾盤（2.5 球易抓歐盤失真，已自動過濾）",
+      "cup_week_label": "🏆 盃賽週（亞冠）"
     }
   ]
 }
