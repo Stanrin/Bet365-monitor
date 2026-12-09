@@ -475,14 +475,14 @@
     a.ext-link:hover { text-decoration: underline; }
     .empty {
       text-align: center;
-      padding: 48px 16px;
+      padding: 20px 16px;
       color: var(--muted);
       background: var(--panel);
       border: 1px dashed var(--border);
       border-radius: 14px;
     }
     .watch-section {
-      margin-top: 26px;
+      margin-top: 14px;
       background: rgba(15, 23, 42, 0.55);
       border: 1px dashed #334155;
       border-radius: 14px;
@@ -576,7 +576,7 @@
       <div class="kpi"><div class="label">未來 24h 達標提示</div><div class="val" id="kpiTotal">-</div><div class="sub" id="kpiUnique">涵蓋 - 場獨立賽事</div></div>
       <div class="kpi"><div class="label">亞洲讓球 (AH)</div><div class="kpi-val-row"><div class="val" style="color:var(--blue)" id="kpiAh">-</div><div class="kpi-inline-tags" id="kpiAhTags"></div></div><div class="sub">按開波時間最近至最遠</div></div>
       <div class="kpi"><div class="label">入球大細 (O/U)</div><div class="kpi-val-row"><div class="val" style="color:var(--purple)" id="kpiOu">-</div><div class="kpi-inline-tags" id="kpiOuTags"></div></div><div class="sub">按開波時間最近至最遠</div></div>
-      <div class="kpi"><div class="label">24h 已過濾（逆轉/未跌水）</div><div class="val" style="color:var(--amber)" id="kpiShifted">-</div><div class="sub" id="kpiHist">轉為跌水或順轉盤即自動納入</div></div>
+      <div class="kpi" style="cursor:pointer" onclick="document.getElementById('watchlistContainer')?.scrollIntoView({behavior:'smooth'})"><div class="label">👀 24h S 級潛在觀察</div><div class="val" style="color:var(--amber)" id="kpiShifted">-</div><div class="sub" id="kpiHist">撳入去睇今晚幾點有機會</div></div>
     </section>
 
     <section class="rules-grid">
@@ -1052,8 +1052,8 @@
             jumpToMatchCard(el.dataset.jumpId);
           });
         });
-        document.getElementById("kpiShifted").textContent = allData.summary.shifted_48h_excluded;
-        document.getElementById("kpiHist").textContent = "跌水/順轉盤即納入｜樣本庫 " + allData.summary.total_finished_db.toLocaleString() + " 場";
+        document.getElementById("kpiShifted").textContent = allData.summary.watchlist_count ?? 0;
+        document.getElementById("kpiHist").textContent = "僅計 S 級待達標｜樣本庫 " + allData.summary.total_finished_db.toLocaleString() + " 場";
         // static mode
 
         const sel = document.getElementById("leagueFilter");
