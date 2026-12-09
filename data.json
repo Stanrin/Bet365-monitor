@@ -1,6 +1,6 @@
 {
-  "updated_at_hkt": "2026-12-09 23:56",
-  "now_unix": 1796831774,
+  "updated_at_hkt": "2026-12-10 00:11",
+  "now_unix": 1796832699,
   "season": "2026-27",
   "leagues": [
     {
@@ -108,7 +108,7 @@
       "open_line_str": "+0.25",
       "close_line_str": "0",
       "open_odds_str": "1.90 / 1.90",
-      "close_odds_str": "2.00 / 1.80",
+      "close_odds_str": "2.03 / 1.78",
       "status_text": "⛔ 非 S 級讓球（僅保留受讓方 +，已自動過濾）",
       "cup_week_label": null
     },
@@ -129,8 +129,8 @@
       "open_line_str": "3球",
       "close_line_str": "3球",
       "open_odds_str": "1.78 / 2.03",
-      "close_odds_str": "1.88 / 1.98",
-      "status_text": "⏸️ 大細跌水但未壓入低水（目前 1.98，需 ≤ 1.85）",
+      "close_odds_str": "1.93 / 1.93",
+      "status_text": "⏸️ 大細跌水但未壓入低水（目前 1.93，需 ≤ 1.85）",
       "cup_week_label": "🏆 盃賽週（般尼 歐霸）"
     },
     {
