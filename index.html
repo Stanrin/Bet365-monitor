@@ -481,6 +481,77 @@
       border: 1px dashed var(--border);
       border-radius: 14px;
     }
+    .watch-section {
+      margin-top: 26px;
+      background: rgba(15, 23, 42, 0.55);
+      border: 1px dashed #334155;
+      border-radius: 14px;
+      padding: 14px 16px;
+    }
+    .watch-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-bottom: 12px;
+    }
+    .watch-title {
+      font-size: 0.95rem;
+      font-weight: 800;
+      color: #cbd5e1;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+    .watch-sub {
+      font-size: 0.78rem;
+      color: var(--muted);
+    }
+    .watch-list {
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+    }
+    .watch-card {
+      background: #101726;
+      border: 1px solid #243047;
+      border-left: 3px solid #64748b;
+      border-radius: 10px;
+      padding: 10px 14px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 10px;
+    }
+    .watch-meta {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 6px;
+      margin-bottom: 4px;
+    }
+    .watch-teams {
+      font-size: 0.95rem;
+      font-weight: 700;
+      color: #e2e8f0;
+    }
+    .watch-reason {
+      font-size: 0.8rem;
+      color: #fbbf24;
+      margin-top: 4px;
+    }
+    .watch-right {
+      text-align: right;
+      font-size: 0.82rem;
+      color: var(--muted);
+    }
+    .watch-rate {
+      font-size: 1.05rem;
+      font-weight: 800;
+      color: #94a3b8;
+    }
     @media (max-width: 640px) {
       .card { grid-template-columns: 1fr; }
       .card-right { flex-direction: row; align-items: center; justify-content: space-between; width: 100%; }
@@ -541,6 +612,7 @@
     </section>
 
     <main id="matchContainer"></main>
+    <section id="watchlistContainer"></section>
   </div>
 
   <div class="modal-backdrop" id="modalBackdrop">
@@ -592,6 +664,7 @@
 
       if (filtered.length === 0) {
         container.innerHTML = '<div class="empty">暫時未有符合篩選條件嘅達標賽事</div>';
+        renderWatchlist(lg, q);
         return;
       }
 
@@ -670,6 +743,64 @@
           if (item) openModal(item);
         });
       });
+      renderWatchlist(lg, q);
+    }
+
+    function renderWatchlist(lg, q) {
+      const box = document.getElementById("watchlistContainer");
+      if (!box || !allData) return;
+      const raw = allData.watchlist || [];
+      const list = raw.filter(it => {
+        if (currentMarket !== "ALL" && it.market !== currentMarket) return false;
+        if (lg !== "ALL" && it.league !== lg) return false;
+        if (q) {
+          const hay = (it.home_zh + " " + it.away_zh + " " + it.home_en + " " + it.away_en + " " + it.league_name).toLowerCase();
+          if (!hay.includes(q)) return false;
+        }
+        return true;
+      });
+      if (list.length === 0) {
+        box.innerHTML = '<div class="watch-section"><div class="watch-header"><div class="watch-title">👀 未來 24h S 級潛在觀察名單（0 場）</div><div class="watch-sub">暫無初盤達標 S 級嘅待觀察賽事</div></div></div>';
+        return;
+      }
+      let rowsHtml = "";
+      for (const it of list) {
+        const mktBadge = it.market === "AH"
+          ? '<span class="badge badge-ah">讓球 AH</span>'
+          : '<span class="badge badge-ou">大細 O/U</span>';
+        const oddsLine = it.open_line_str !== it.close_line_str
+          ? "初(" + esc(it.open_line_str) + ") " + esc(it.open_odds_str) + " → 現(" + esc(it.close_line_str) + ") " + esc(it.close_odds_str || "-")
+          : "初(" + esc(it.open_line_str) + ") " + esc(it.open_odds_str) + (it.close_odds_str ? " → 現 " + esc(it.close_odds_str) : "");
+        rowsHtml += `
+          <div class="watch-card">
+            <div>
+              <div class="watch-meta">
+                <span class="badge" style="background:rgba(100,116,139,0.2);border:1px solid #475569;color:#cbd5e1;">👀 觀察中</span>
+                ${mktBadge}
+                <span class="badge badge-league">${esc(it.league_name)}</span>
+                <span class="ko-time">🕒 ${esc(it.kickoff_hkt)} HKT</span>
+                <span class="countdown">· ${esc(formatCountdown(it.kickoff_unix))}</span>
+                ${it.cup_week_label ? '<span class="badge badge-rise">' + esc(it.cup_week_label) + '</span>' : ""}
+              </div>
+              <div class="watch-teams">${esc(it.home_zh)} vs ${esc(it.away_zh)} · <span style="color:#fca5a5;">${esc(it.direction_label)}</span></div>
+              <div class="watch-reason">${esc(it.status_text)}</div>
+            </div>
+            <div class="watch-right">
+              <div class="watch-rate">${it.win_rate_pct.toFixed(1)}% <span style="font-size:0.78rem;font-weight:500;">(${it.sample_size} 場)</span></div>
+              <div>${oddsLine}</div>
+            </div>
+          </div>
+        `;
+      }
+      box.innerHTML = `
+        <div class="watch-section">
+          <div class="watch-header">
+            <div class="watch-title">👀 未來 24h S 級潛在觀察名單（${list.length} 場）</div>
+            <div class="watch-sub">初盤已達標但暫未過臨場門檻，僅供預備時間（唔好直接落注）</div>
+          </div>
+          <div class="watch-list">${rowsHtml}</div>
+        </div>
+      `;
     }
 
     function openModal(it) {
