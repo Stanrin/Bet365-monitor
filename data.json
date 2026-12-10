@@ -1,6 +1,6 @@
 {
-  "updated_at_hkt": "2026-12-11 01:25",
-  "now_unix": 1796923556,
+  "updated_at_hkt": "2026-12-11 01:41",
+  "now_unix": 1796924463,
   "season": "2026-27",
   "leagues": [
     {
@@ -85,8 +85,8 @@
     "unique_matches": 0,
     "ah_count": 0,
     "ou_count": 0,
-    "watchlist_count": 1,
-    "shifted_48h_excluded": 1,
+    "watchlist_count": 2,
+    "shifted_48h_excluded": 3,
     "total_finished_db": 3094
   },
   "items": [],
@@ -110,6 +110,27 @@
       "open_odds_str": "1.80 / 2.00",
       "close_odds_str": "1.88 / 1.93",
       "status_text": "⛔ 馬會大細盤口不同（2.5細 @ 1.65，已自動過濾）",
+      "cup_week_label": null
+    },
+    {
+      "id": "W_AH_URsaohPq",
+      "market": "AH",
+      "league": "bundesliga_2",
+      "league_name": "德乙 2. Bundesliga",
+      "home_zh": "比勒費爾德",
+      "away_zh": "凱沙羅頓",
+      "home_en": "Arminia Bielefeld",
+      "away_en": "Kaiserslautern",
+      "kickoff_unix": 1797010200,
+      "kickoff_hkt": "2026-12-12 01:30",
+      "direction_label": "客隊 凱沙羅頓 (+0.5)",
+      "win_rate_pct": 66.7,
+      "sample_size": 3,
+      "open_line_str": "-0.5",
+      "close_line_str": "-0.5",
+      "open_odds_str": "1.95 / 1.85",
+      "close_odds_str": "1.98 / 1.83",
+      "status_text": "⏸️ 無轉盤水位平穩（目前 -0.02）",
       "cup_week_label": null
     }
   ]
