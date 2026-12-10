@@ -1,6 +1,6 @@
 {
-  "updated_at_hkt": "2026-12-10 20:55",
-  "now_unix": 1796907346,
+  "updated_at_hkt": "2026-12-10 21:11",
+  "now_unix": 1796908291,
   "season": "2026-27",
   "leagues": [
     {
@@ -108,7 +108,7 @@
       "open_line_str": "2.5球",
       "close_line_str": "2.75球",
       "open_odds_str": "1.80 / 2.00",
-      "close_odds_str": "1.98 / 1.83",
+      "close_odds_str": "1.85 / 1.95",
       "status_text": "⛔ 大細逆方向轉盤（已排除）",
       "cup_week_label": null
     },
