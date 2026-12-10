@@ -1,6 +1,6 @@
 {
-  "updated_at_hkt": "2026-12-10 21:56",
-  "now_unix": 1796910983,
+  "updated_at_hkt": "2026-12-10 22:11",
+  "now_unix": 1796911889,
   "season": "2026-27",
   "leagues": [
     {
@@ -130,7 +130,7 @@
       "close_line_str": "2.25球",
       "open_odds_str": "1.80 / 2.00",
       "close_odds_str": "1.88 / 1.93",
-      "status_text": "⛔ 馬會大細盤口不同（2.5細 @ 1.74，已自動過濾）",
+      "status_text": "⛔ 馬會大細盤口不同（2.5細 @ 1.65，已自動過濾）",
       "cup_week_label": null
     }
   ]
