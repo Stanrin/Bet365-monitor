@@ -1,6 +1,6 @@
 {
-  "updated_at_hkt": "2026-12-12 01:44",
-  "now_unix": 1797011046,
+  "updated_at_hkt": "2026-12-12 02:00",
+  "now_unix": 1797012001,
   "season": "2026-27",
   "leagues": [
     {
@@ -86,7 +86,7 @@
     "ah_count": 0,
     "ou_count": 2,
     "watchlist_count": 10,
-    "shifted_48h_excluded": 32,
+    "shifted_48h_excluded": 34,
     "total_finished_db": 3100
   },
   "items": [
@@ -131,8 +131,8 @@
       "close_traj_n": 2,
       "close_traj_label": "同走勢順轉尾盤",
       "close_traj_is_same": true,
-      "late_odds_delta": null,
-      "odds_1h_before": null,
+      "late_odds_delta": 0,
+      "odds_1h_before": 1.95,
       "late_badge_text": null,
       "late_warning_text": null,
       "op_lag_warning": null,
@@ -384,7 +384,7 @@
       "history": [
         {
           "is_closest": true,
-          "match_date": "2026-11-26",
+          "match_date": "2026-11-25",
           "home_zh": "保頓",
           "away_zh": "西布朗",
           "home_score": 1,
@@ -408,7 +408,7 @@
         },
         {
           "is_closest": false,
-          "match_date": "2026-12-09",
+          "match_date": "2026-12-08",
           "home_zh": "昆士柏流浪",
           "away_zh": "狼隊",
           "home_score": 0,
