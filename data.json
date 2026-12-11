@@ -1,6 +1,6 @@
 {
-  "updated_at_hkt": "2026-12-12 03:33",
-  "now_unix": 1797017626,
+  "updated_at_hkt": "2026-12-12 03:48",
+  "now_unix": 1797018509,
   "season": "2026-27",
   "leagues": [
     {
@@ -85,8 +85,8 @@
     "unique_matches": 1,
     "ah_count": 0,
     "ou_count": 1,
-    "watchlist_count": 6,
-    "shifted_48h_excluded": 26,
+    "watchlist_count": 7,
+    "shifted_48h_excluded": 28,
     "total_finished_db": 3103
   },
   "items": [
@@ -405,6 +405,27 @@
       "open_odds_str": "1.83 / 1.83",
       "close_odds_str": "1.83 / 1.83",
       "status_text": "⛔ 大小球半格尾盤（3.5 球易抓歐盤失真，已自動過濾）",
+      "cup_week_label": null
+    },
+    {
+      "id": "W_OU_xG7CHWEb",
+      "market": "OU",
+      "league": "ligue_1",
+      "league_name": "法甲 Ligue 1",
+      "home_zh": "比斯特",
+      "away_zh": "特魯瓦",
+      "home_en": "Brest",
+      "away_en": "Troyes",
+      "kickoff_unix": 1797104700,
+      "kickoff_hkt": "2026-12-13 03:45",
+      "direction_label": "細球 Under 2.5",
+      "win_rate_pct": 85.7,
+      "sample_size": 4,
+      "open_line_str": "2.75球",
+      "close_line_str": "2.5球",
+      "open_odds_str": "2.00 / 1.85",
+      "close_odds_str": "1.80 / 2.00",
+      "status_text": "⛔ 大小球半格尾盤（2.5 球易抓歐盤失真，已自動過濾）",
       "cup_week_label": null
     }
   ]
