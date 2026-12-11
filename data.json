@@ -1,6 +1,6 @@
 {
-  "updated_at_hkt": "2026-12-11 10:11",
-  "now_unix": 1796955076,
+  "updated_at_hkt": "2026-12-11 10:26",
+  "now_unix": 1796955977,
   "season": "2026-27",
   "leagues": [
     {
@@ -580,7 +580,7 @@
       "open_line_str": "2.75球",
       "close_line_str": "2.5球",
       "open_odds_str": "1.98 / 1.88",
-      "close_odds_str": "1.91 / 1.91",
+      "close_odds_str": "2.00 / 1.80",
       "status_text": "⛔ 大小球半格尾盤（2.5 球易抓歐盤失真，已自動過濾）",
       "cup_week_label": null
     }
