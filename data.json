@@ -1,6 +1,6 @@
 {
-  "updated_at_hkt": "2026-12-11 23:27",
-  "now_unix": 1797002869,
+  "updated_at_hkt": "2026-12-11 23:42",
+  "now_unix": 1797003726,
   "season": "2026-27",
   "leagues": [
     {
@@ -86,7 +86,7 @@
     "ah_count": 0,
     "ou_count": 2,
     "watchlist_count": 9,
-    "shifted_48h_excluded": 29,
+    "shifted_48h_excluded": 30,
     "total_finished_db": 3099
   },
   "items": [
@@ -384,7 +384,7 @@
       "history": [
         {
           "is_closest": true,
-          "match_date": "2026-11-26",
+          "match_date": "2026-11-25",
           "home_zh": "保頓",
           "away_zh": "西布朗",
           "home_score": 1,
@@ -408,7 +408,7 @@
         },
         {
           "is_closest": false,
-          "match_date": "2026-12-09",
+          "match_date": "2026-12-08",
           "home_zh": "昆士柏流浪",
           "away_zh": "狼隊",
           "home_score": 0,
