@@ -1,6 +1,6 @@
 {
-  "updated_at_hkt": "2026-12-11 11:56",
-  "now_unix": 1796961407,
+  "updated_at_hkt": "2026-12-11 12:12",
+  "now_unix": 1796962343,
   "season": "2026-27",
   "leagues": [
     {
@@ -86,7 +86,7 @@
     "ah_count": 0,
     "ou_count": 2,
     "watchlist_count": 6,
-    "shifted_48h_excluded": 13,
+    "shifted_48h_excluded": 14,
     "total_finished_db": 3095
   },
   "items": [
