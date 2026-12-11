@@ -1,6 +1,6 @@
 {
-  "updated_at_hkt": "2026-12-11 15:11",
-  "now_unix": 1796973078,
+  "updated_at_hkt": "2026-12-11 15:26",
+  "now_unix": 1796973985,
   "season": "2026-27",
   "leagues": [
     {
@@ -394,14 +394,14 @@
       "away_en": "Wrexham",
       "kickoff_unix": 1797019200,
       "kickoff_hkt": "2026-12-12 04:00",
-      "direction_label": "細球 Under 2.5",
+      "direction_label": "細球 Under 2.25",
       "win_rate_pct": 85.7,
       "sample_size": 4,
       "open_line_str": "2.75球",
-      "close_line_str": "2.5球",
+      "close_line_str": "2.25球",
       "open_odds_str": "1.98 / 1.88",
-      "close_odds_str": "2.00 / 1.80",
-      "status_text": "⛔ 大小球半格尾盤（2.5 球易抓歐盤失真，已自動過濾）",
+      "close_odds_str": "1.85 / 2.00",
+      "status_text": "⛔ 大細順轉盤新主盤高水（2.00 > 1.95，已排除）",
       "cup_week_label": null
     }
   ]
