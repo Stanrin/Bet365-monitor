@@ -1,6 +1,6 @@
 {
-  "updated_at_hkt": "2026-12-12 03:59",
-  "now_unix": 1797019192,
+  "updated_at_hkt": "2026-12-12 04:04",
+  "now_unix": 1797019462,
   "season": "2026-27",
   "leagues": [
     {
@@ -85,8 +85,8 @@
     "unique_matches": 1,
     "ah_count": 0,
     "ou_count": 1,
-    "watchlist_count": 7,
-    "shifted_48h_excluded": 28,
+    "watchlist_count": 5,
+    "shifted_48h_excluded": 25,
     "total_finished_db": 3103
   },
   "items": [
@@ -281,48 +281,6 @@
     }
   ],
   "watchlist": [
-    {
-      "id": "W_AH_Kr9AU2aL",
-      "market": "AH",
-      "league": "championship",
-      "league_name": "英冠 Championship",
-      "home_zh": "保頓",
-      "away_zh": "域斯咸",
-      "home_en": "Bolton",
-      "away_en": "Wrexham",
-      "kickoff_unix": 1797019200,
-      "kickoff_hkt": "2026-12-12 04:00",
-      "direction_label": "主隊 保頓 (0)",
-      "win_rate_pct": 71.4,
-      "sample_size": 4,
-      "open_line_str": "+0.25",
-      "close_line_str": "0",
-      "open_odds_str": "1.85 / 2.00",
-      "close_odds_str": "1.95 / 1.90",
-      "status_text": "⛔ 非 S 級讓球（僅保留受讓方 +，已自動過濾）",
-      "cup_week_label": null
-    },
-    {
-      "id": "W_OU_Kr9AU2aL",
-      "market": "OU",
-      "league": "championship",
-      "league_name": "英冠 Championship",
-      "home_zh": "保頓",
-      "away_zh": "域斯咸",
-      "home_en": "Bolton",
-      "away_en": "Wrexham",
-      "kickoff_unix": 1797019200,
-      "kickoff_hkt": "2026-12-12 04:00",
-      "direction_label": "細球 Under 2.25",
-      "win_rate_pct": 85.7,
-      "sample_size": 4,
-      "open_line_str": "2.75球",
-      "close_line_str": "2.25球",
-      "open_odds_str": "1.98 / 1.88",
-      "close_odds_str": "1.93 / 1.93",
-      "status_text": "⛔ 馬會大細盤口不同（2.5細 @ 1.69，已自動過濾）",
-      "cup_week_label": null
-    },
     {
       "id": "W_OU_C82RWhAj",
       "market": "OU",
