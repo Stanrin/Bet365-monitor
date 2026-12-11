@@ -1,6 +1,6 @@
 {
-  "updated_at_hkt": "2026-12-11 09:26",
-  "now_unix": 1796952391,
+  "updated_at_hkt": "2026-12-11 09:41",
+  "now_unix": 1796953277,
   "season": "2026-27",
   "leagues": [
     {
@@ -717,7 +717,7 @@
       "history": [
         {
           "is_closest": true,
-          "match_date": "2026-11-15",
+          "match_date": "2026-11-14",
           "home_zh": "艾美利亞",
           "away_zh": "FC安道爾",
           "home_score": 2,
@@ -729,7 +729,7 @@
         },
         {
           "is_closest": false,
-          "match_date": "2026-12-10",
+          "match_date": "2026-12-09",
           "home_zh": "卡斯迪隆",
           "away_zh": "伊巴",
           "home_score": 2,
