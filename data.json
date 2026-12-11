@@ -1,6 +1,6 @@
 {
-  "updated_at_hkt": "2026-12-12 00:43",
-  "now_unix": 1797007391,
+  "updated_at_hkt": "2026-12-12 00:58",
+  "now_unix": 1797008332,
   "season": "2026-27",
   "leagues": [
     {
@@ -87,7 +87,7 @@
     "ou_count": 2,
     "watchlist_count": 8,
     "shifted_48h_excluded": 29,
-    "total_finished_db": 3099
+    "total_finished_db": 3100
   },
   "items": [
     {
@@ -113,11 +113,11 @@
         "pool": "HHA",
         "label": "讓球主客和客(+1)勝",
         "hkjc_line": -0.5,
-        "hkjc_odds": 1.86,
+        "hkjc_odds": 1.9,
         "exact_line_match": true,
         "passes_min_odds": true,
-        "badge_text": "🇭🇰 馬會 讓球主客和客(+1)勝 1.86 ✅",
-        "detail_text": "🇭🇰 馬會即時：讓球主客和客(+1)勝 @ 1.86（✅ 對盤兼 ≥ 1.78）"
+        "badge_text": "🇭🇰 馬會 讓球主客和客(+1)勝 1.90 ✅",
+        "detail_text": "🇭🇰 馬會即時：讓球主客和客(+1)勝 @ 1.90（✅ 對盤兼 ≥ 1.78）"
       },
       "cup_week_label": null,
       "is_underdog": true,
