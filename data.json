@@ -1,6 +1,6 @@
 {
-  "updated_at_hkt": "2026-12-11 18:26",
-  "now_unix": 1796984775,
+  "updated_at_hkt": "2026-12-11 18:41",
+  "now_unix": 1796985696,
   "season": "2026-27",
   "leagues": [
     {
@@ -274,8 +274,8 @@
       "open_line_str": "-0.5",
       "close_line_str": "-0.5",
       "open_odds_str": "1.95 / 1.85",
-      "close_odds_str": "1.98 / 1.83",
-      "status_text": "⏸️ 無轉盤水位平穩（目前 -0.02）",
+      "close_odds_str": "1.95 / 1.85",
+      "status_text": "⏸️ 無轉盤水位平穩（目前 +0.00）",
       "cup_week_label": null
     },
     {
@@ -295,7 +295,7 @@
       "open_line_str": "-0.25",
       "close_line_str": "-0.25",
       "open_odds_str": "1.95 / 1.85",
-      "close_odds_str": "1.90 / 1.90",
+      "close_odds_str": "1.88 / 1.93",
       "status_text": "⛔ 馬會未開讓球盤（已自動過濾）",
       "cup_week_label": null
     },
@@ -316,8 +316,8 @@
       "open_line_str": "3球",
       "close_line_str": "3球",
       "open_odds_str": "1.95 / 1.85",
-      "close_odds_str": "2.00 / 1.80",
-      "status_text": "⛔ 馬會大細盤口不同（3.5細 @ 1.56，已自動過濾）",
+      "close_odds_str": "1.98 / 1.83",
+      "status_text": "⏸️ 未達目標跌水門檻（目前 -0.02，需 ≤ -0.05 且 ≤ 1.85）",
       "cup_week_label": null
     },
     {
@@ -358,7 +358,7 @@
       "open_line_str": "3.75球",
       "close_line_str": "3.5球",
       "open_odds_str": "1.95 / 1.85",
-      "close_odds_str": "1.83 / 1.83",
+      "close_odds_str": "1.80 / 1.91",
       "status_text": "⛔ 大小球半格尾盤（3.5 球易抓歐盤失真，已自動過濾）",
       "cup_week_label": null
     },
@@ -379,7 +379,7 @@
       "open_line_str": "+0.25",
       "close_line_str": "0",
       "open_odds_str": "1.85 / 2.00",
-      "close_odds_str": "1.98 / 1.88",
+      "close_odds_str": "2.03 / 1.83",
       "status_text": "⛔ 非 S 級讓球（僅保留受讓方 +，已自動過濾）",
       "cup_week_label": null
     },
