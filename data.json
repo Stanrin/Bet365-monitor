@@ -1,6 +1,6 @@
 {
-  "updated_at_hkt": "2026-12-12 00:58",
-  "now_unix": 1797008332,
+  "updated_at_hkt": "2026-12-12 01:12",
+  "now_unix": 1797009172,
   "season": "2026-27",
   "leagues": [
     {
@@ -549,7 +549,7 @@
       "history": [
         {
           "is_closest": true,
-          "match_date": "2026-11-25",
+          "match_date": "2026-11-26",
           "home_zh": "保頓",
           "away_zh": "西布朗",
           "home_score": 1,
@@ -573,7 +573,7 @@
         },
         {
           "is_closest": false,
-          "match_date": "2026-12-08",
+          "match_date": "2026-12-09",
           "home_zh": "昆士柏流浪",
           "away_zh": "狼隊",
           "home_score": 0,
