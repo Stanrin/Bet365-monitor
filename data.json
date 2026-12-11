@@ -1,6 +1,6 @@
 {
-  "updated_at_hkt": "2026-12-11 08:57",
-  "now_unix": 1796950639,
+  "updated_at_hkt": "2026-12-11 09:12",
+  "now_unix": 1796951520,
   "season": "2026-27",
   "leagues": [
     {
@@ -113,11 +113,11 @@
         "pool": "HIL",
         "label": "2/2.5細",
         "hkjc_line": 2.25,
-        "hkjc_odds": 1.86,
+        "hkjc_odds": 1.85,
         "exact_line_match": true,
         "passes_min_odds": true,
-        "badge_text": "🇭🇰 馬會 2/2.5細 1.86 ✅",
-        "detail_text": "🇭🇰 馬會即時：2/2.5細 @ 1.86（✅ 對盤兼 ≥ 1.78）"
+        "badge_text": "🇭🇰 馬會 2/2.5細 1.85 ✅",
+        "detail_text": "🇭🇰 馬會即時：2/2.5細 @ 1.85（✅ 對盤兼 ≥ 1.78）"
       },
       "cup_week_label": null,
       "is_underdog": false,
@@ -135,7 +135,7 @@
       "odds_1h_before": 1.83,
       "late_badge_text": null,
       "late_warning_text": null,
-      "op_lag_warning": "⚠️ 馬會 (1.86) 高過 B365 (1.83)｜疑 OP 延遲，落注前必核真實 Bet365",
+      "op_lag_warning": null,
       "record_text": "（細球）贏盤 12 ｜ 贏半 0 ｜ 走盤 0 ｜ 輸半 0 ｜ 輸盤 2",
       "movement_title": "💰 Bet365 大細初盤 → 現盤走勢 (大 / 細)",
       "asian_lines": [
