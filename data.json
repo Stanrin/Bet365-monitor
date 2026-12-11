@@ -1,6 +1,6 @@
 {
-  "updated_at_hkt": "2026-12-11 08:26",
-  "now_unix": 1796948784,
+  "updated_at_hkt": "2026-12-11 08:42",
+  "now_unix": 1796949733,
   "season": "2026-27",
   "leagues": [
     {
@@ -131,8 +131,8 @@
       "close_traj_n": 6,
       "close_traj_label": "全歷史尾盤",
       "close_traj_is_same": false,
-      "late_odds_delta": null,
-      "odds_1h_before": null,
+      "late_odds_delta": 0,
+      "odds_1h_before": 1.83,
       "late_badge_text": null,
       "late_warning_text": null,
       "op_lag_warning": "⚠️ 馬會 (1.86) 高過 B365 (1.83)｜疑 OP 延遲，落注前必核真實 Bet365",
