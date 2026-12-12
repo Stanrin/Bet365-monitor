@@ -1,6 +1,6 @@
 {
-  "updated_at_hkt": "2026-12-12 23:59",
-  "now_unix": 1797091189,
+  "updated_at_hkt": "2026-12-13 00:13",
+  "now_unix": 1797092033,
   "season": "2026-27",
   "leagues": [
     {
@@ -85,33 +85,12 @@
     "unique_matches": 0,
     "ah_count": 0,
     "ou_count": 0,
-    "watchlist_count": 7,
-    "shifted_48h_excluded": 26,
+    "watchlist_count": 6,
+    "shifted_48h_excluded": 25,
     "total_finished_db": 3142
   },
   "items": [],
   "watchlist": [
-    {
-      "id": "W_OU_txljwYo3",
-      "market": "OU",
-      "league": "saudi_pro_league",
-      "league_name": "沙特職 Saudi Pro League",
-      "home_zh": "艾納斯",
-      "away_zh": "艾沙比",
-      "home_en": "Al Nassr",
-      "away_en": "Al Shabab",
-      "kickoff_unix": 1797091200,
-      "kickoff_hkt": "2026-12-13 00:00",
-      "direction_label": "細球 Under 3.5",
-      "win_rate_pct": 66.7,
-      "sample_size": 3,
-      "open_line_str": "3.5球",
-      "close_line_str": "3.5球",
-      "open_odds_str": "1.83 / 1.83",
-      "close_odds_str": "1.83 / 1.83",
-      "status_text": "⛔ 大小球半格尾盤（3.5 球易抓歐盤失真，已自動過濾）",
-      "cup_week_label": null
-    },
     {
       "id": "W_OU_jNgj3D4j",
       "market": "OU",
