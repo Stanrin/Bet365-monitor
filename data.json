@@ -1,6 +1,6 @@
 {
-  "updated_at_hkt": "2026-12-12 12:59",
-  "now_unix": 1797051591,
+  "updated_at_hkt": "2026-12-12 13:01",
+  "now_unix": 1797051713,
   "season": "2026-27",
   "leagues": [
     {
@@ -85,8 +85,8 @@
     "unique_matches": 1,
     "ah_count": 0,
     "ou_count": 1,
-    "watchlist_count": 5,
-    "shifted_48h_excluded": 27,
+    "watchlist_count": 7,
+    "shifted_48h_excluded": 29,
     "total_finished_db": 3125
   },
   "items": [
@@ -383,6 +383,48 @@
       "close_line_str": "2.5球",
       "open_odds_str": "2.00 / 1.85",
       "close_odds_str": "1.80 / 2.00",
+      "status_text": "⛔ 大小球半格尾盤（2.5 球易抓歐盤失真，已自動過濾）",
+      "cup_week_label": null
+    },
+    {
+      "id": "W_AH_GvpxHDzn",
+      "market": "AH",
+      "league": "j1_league",
+      "league_name": "日職 J1 League",
+      "home_zh": "京都不死鳥",
+      "away_zh": "千葉市原",
+      "home_en": "Kyoto",
+      "away_en": "Chiba",
+      "kickoff_unix": 1797138000,
+      "kickoff_hkt": "2026-12-13 13:00",
+      "direction_label": "客隊 千葉市原 (+0.25)",
+      "win_rate_pct": 71.4,
+      "sample_size": 4,
+      "open_line_str": "-0.25",
+      "close_line_str": "-0.25",
+      "open_odds_str": "1.78 / 2.03",
+      "close_odds_str": "1.78 / 2.03",
+      "status_text": "⏸️ 無轉盤水位平穩（目前 +0.00）",
+      "cup_week_label": null
+    },
+    {
+      "id": "W_OU_4rk0B94N",
+      "market": "OU",
+      "league": "j1_league",
+      "league_name": "日職 J1 League",
+      "home_zh": "岡山綠雉",
+      "away_zh": "柏雷素爾",
+      "home_en": "Okayama",
+      "away_en": "Kashiwa Reysol",
+      "kickoff_unix": 1797138000,
+      "kickoff_hkt": "2026-12-13 13:00",
+      "direction_label": "細球 Under 2.5",
+      "win_rate_pct": 63.6,
+      "sample_size": 11,
+      "open_line_str": "2.5球",
+      "close_line_str": "2.5球",
+      "open_odds_str": "1.85 / 1.95",
+      "close_odds_str": "1.85 / 1.95",
       "status_text": "⛔ 大小球半格尾盤（2.5 球易抓歐盤失真，已自動過濾）",
       "cup_week_label": null
     }
