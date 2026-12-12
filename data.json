@@ -1,6 +1,6 @@
 {
-  "updated_at_hkt": "2026-12-12 21:09",
-  "now_unix": 1797080997,
+  "updated_at_hkt": "2026-12-12 21:43",
+  "now_unix": 1797083028,
   "season": "2026-27",
   "leagues": [
     {
@@ -86,7 +86,7 @@
     "ah_count": 0,
     "ou_count": 1,
     "watchlist_count": 6,
-    "shifted_48h_excluded": 24,
+    "shifted_48h_excluded": 26,
     "total_finished_db": 3138
   },
   "items": [
@@ -131,8 +131,8 @@
       "close_traj_n": 2,
       "close_traj_label": "同走勢跌水尾盤",
       "close_traj_is_same": true,
-      "late_odds_delta": null,
-      "odds_1h_before": null,
+      "late_odds_delta": 0,
+      "odds_1h_before": 1.85,
       "late_badge_text": null,
       "late_warning_text": null,
       "op_lag_warning": null,
