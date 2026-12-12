@@ -1,6 +1,6 @@
 {
-  "updated_at_hkt": "2026-12-12 22:58",
-  "now_unix": 1797087526,
+  "updated_at_hkt": "2026-12-12 23:00",
+  "now_unix": 1797087608,
   "season": "2026-27",
   "leagues": [
     {
@@ -81,205 +81,15 @@
     }
   ],
   "summary": {
-    "total_alerts": 1,
-    "unique_matches": 1,
+    "total_alerts": 0,
+    "unique_matches": 0,
     "ah_count": 0,
-    "ou_count": 1,
+    "ou_count": 0,
     "watchlist_count": 6,
-    "shifted_48h_excluded": 26,
+    "shifted_48h_excluded": 22,
     "total_finished_db": 3138
   },
-  "items": [
-    {
-      "id": "OU_vDqPRn4E",
-      "match_id": "vDqPRn4E",
-      "market": "OU",
-      "market_label": "入球大細",
-      "league": "championship",
-      "league_name": "英冠 Championship",
-      "season": "2026-27",
-      "home_zh": "錫菲聯",
-      "away_zh": "般尼",
-      "home_en": "Sheffield Utd",
-      "away_en": "Burnley",
-      "kickoff_unix": 1797087600,
-      "kickoff_hkt": "2026-12-12 23:00",
-      "match_date": "2026-12-12",
-      "alert_side": "UNDER",
-      "hkjc_id": "FB0552",
-      "hkjc_quote": {
-        "hkjc_id": "50082188",
-        "front_end_id": "FB0552",
-        "pool": "HIL",
-        "label": "2.5/3細",
-        "hkjc_line": 2.75,
-        "hkjc_odds": 1.88,
-        "exact_line_match": true,
-        "passes_min_odds": true,
-        "badge_text": "🇭🇰 馬會 2.5/3細 1.88 ✅",
-        "detail_text": "🇭🇰 馬會即時：2.5/3細 @ 1.88（✅ 對盤兼 ≥ 1.78）"
-      },
-      "cup_week_label": null,
-      "is_underdog": false,
-      "stake_tier": "S",
-      "direction_label": "細球 Under 2.75",
-      "cur_main_target_odds": 1.85,
-      "stats_title": "📊 同聯賽歷史大細勝率 (2026-27 純 OddsPortal 初盤)",
-      "win_rate_pct": 66.7,
-      "sample_size": 5,
-      "close_traj_pct": 0,
-      "close_traj_n": 2,
-      "close_traj_label": "同走勢跌水尾盤",
-      "close_traj_is_same": true,
-      "late_odds_delta": 0,
-      "odds_1h_before": 1.85,
-      "late_badge_text": null,
-      "late_warning_text": null,
-      "op_lag_warning": null,
-      "record_text": "（細球）贏盤 3 ｜ 贏半 0 ｜ 走盤 0 ｜ 輸半 1 ｜ 輸盤 1",
-      "movement_title": "💰 Bet365 大細初盤 → 現盤走勢 (大 / 細)",
-      "asian_lines": [
-        {
-          "line_str": "2球",
-          "close_a": "1.35",
-          "close_b": "3.10",
-          "open_a": "1.30",
-          "open_b": "3.45",
-          "is_close_main": false,
-          "is_open_main": false
-        },
-        {
-          "line_str": "2.25球",
-          "close_a": "1.55",
-          "close_b": "2.38",
-          "open_a": "1.50",
-          "open_b": "2.50",
-          "is_close_main": false,
-          "is_open_main": false
-        },
-        {
-          "line_str": "2.5球",
-          "close_a": "1.80",
-          "close_b": "2.00",
-          "open_a": "1.67",
-          "open_b": "2.20",
-          "is_close_main": false,
-          "is_open_main": false
-        },
-        {
-          "line_str": "2.75球",
-          "close_a": "2.00",
-          "close_b": "1.85",
-          "open_a": "1.88",
-          "open_b": "1.98",
-          "is_close_main": true,
-          "is_open_main": true
-        },
-        {
-          "line_str": "3.25球",
-          "close_a": "2.50",
-          "close_b": "1.50",
-          "open_a": "2.38",
-          "open_b": "1.55",
-          "is_close_main": false,
-          "is_open_main": false
-        },
-        {
-          "line_str": "3.5球",
-          "close_a": "3.00",
-          "close_b": "1.40",
-          "open_a": "2.75",
-          "open_b": "1.44",
-          "is_close_main": false,
-          "is_open_main": false
-        },
-        {
-          "line_str": "3.75球",
-          "close_a": "3.45",
-          "close_b": "1.30",
-          "open_a": "3.10",
-          "open_b": "1.35",
-          "is_close_main": false,
-          "is_open_main": false
-        }
-      ],
-      "open_line_str": "2.75球",
-      "close_line_str": "2.75球",
-      "close_main_odds_str": "2.00 / 1.85",
-      "line_shifted": false,
-      "shift_direction": "NONE",
-      "line_summary": "主盤口：2.75球（未轉盤）",
-      "open_odds_str": "1.88 / 1.98",
-      "close_odds_str": "2.00 / 1.85",
-      "move_tag": "📉 目標方向跌水 -0.13（市場資金同向）",
-      "move_type": "drop",
-      "move_delta": -0.13,
-      "oddsportal_url": "https://www.oddsportal.com/football/h2h/burnley-z3dmTMMO/sheffield-utd-MeKPSerA/#vDqPRn4E",
-      "bet365_query": "Sheffield",
-      "history": [
-        {
-          "is_closest": true,
-          "match_date": "2026-11-25",
-          "home_zh": "保頓",
-          "away_zh": "西布朗",
-          "home_score": 1,
-          "away_score": 3,
-          "total_goals": 4,
-          "move_label": "尾盤2.03/1.83(大+0.15)",
-          "outcome": "輸盤",
-          "outcome_prefix": "細球"
-        },
-        {
-          "is_closest": true,
-          "match_date": "2026-11-07",
-          "home_zh": "昆士柏流浪",
-          "away_zh": "林肯城",
-          "home_score": 2,
-          "away_score": 1,
-          "total_goals": 3,
-          "move_label": "尾盤2.03/1.83(大+0.15)",
-          "outcome": "輸半",
-          "outcome_prefix": "細球"
-        },
-        {
-          "is_closest": false,
-          "match_date": "2026-12-08",
-          "home_zh": "昆士柏流浪",
-          "away_zh": "狼隊",
-          "home_score": 0,
-          "away_score": 1,
-          "total_goals": 1,
-          "move_label": "尾盤轉2.5(1.80/2.00)",
-          "outcome": "贏盤",
-          "outcome_prefix": "細球"
-        },
-        {
-          "is_closest": false,
-          "match_date": "2026-11-28",
-          "home_zh": "米禾爾",
-          "away_zh": "般尼",
-          "home_score": 0,
-          "away_score": 1,
-          "total_goals": 1,
-          "move_label": "尾盤轉3(1.93/1.93)",
-          "outcome": "贏盤",
-          "outcome_prefix": "細球"
-        },
-        {
-          "is_closest": false,
-          "match_date": "2026-09-13",
-          "home_zh": "錫菲聯",
-          "away_zh": "狼隊",
-          "home_score": 0,
-          "away_score": 1,
-          "total_goals": 1,
-          "move_label": "尾盤轉2.5(1.85/2.00)",
-          "outcome": "贏盤",
-          "outcome_prefix": "細球"
-        }
-      ]
-    }
-  ],
+  "items": [],
   "watchlist": [
     {
       "id": "W_OU_txljwYo3",
