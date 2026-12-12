@@ -1,6 +1,6 @@
 {
-  "updated_at_hkt": "2026-12-12 17:18",
-  "now_unix": 1797067091,
+  "updated_at_hkt": "2026-12-12 17:33",
+  "now_unix": 1797068035,
   "season": "2026-27",
   "leagues": [
     {
@@ -113,11 +113,11 @@
         "pool": "HIL",
         "label": "2.5/3細",
         "hkjc_line": 2.75,
-        "hkjc_odds": 1.82,
+        "hkjc_odds": 1.88,
         "exact_line_match": true,
         "passes_min_odds": true,
-        "badge_text": "🇭🇰 馬會 2.5/3細 1.82 ✅",
-        "detail_text": "🇭🇰 馬會即時：2.5/3細 @ 1.82（✅ 對盤兼 ≥ 1.78）"
+        "badge_text": "🇭🇰 馬會 2.5/3細 1.88 ✅",
+        "detail_text": "🇭🇰 馬會即時：2.5/3細 @ 1.88（✅ 對盤兼 ≥ 1.78）"
       },
       "cup_week_label": null,
       "is_underdog": false,
