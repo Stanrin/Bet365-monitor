@@ -1,6 +1,6 @@
 {
-  "updated_at_hkt": "2026-12-12 23:00",
-  "now_unix": 1797087608,
+  "updated_at_hkt": "2026-12-12 23:21",
+  "now_unix": 1797088909,
   "season": "2026-27",
   "leagues": [
     {
@@ -85,8 +85,8 @@
     "unique_matches": 0,
     "ah_count": 0,
     "ou_count": 0,
-    "watchlist_count": 6,
-    "shifted_48h_excluded": 22,
+    "watchlist_count": 7,
+    "shifted_48h_excluded": 24,
     "total_finished_db": 3138
   },
   "items": [],
@@ -215,6 +215,27 @@
       "open_odds_str": "2.00 / 1.85",
       "close_odds_str": "1.98 / 1.88",
       "status_text": "⏸️ 未達目標跌水門檻（目前 +0.03，需 ≤ -0.05 且 ≤ 1.85）",
+      "cup_week_label": null
+    },
+    {
+      "id": "W_OU_SOQJJNe2",
+      "market": "OU",
+      "league": "la_liga",
+      "league_name": "西甲 La Liga",
+      "home_zh": "拉科魯尼亞",
+      "away_zh": "畢爾包",
+      "home_en": "Dep. A Coruna",
+      "away_en": "Ath Bilbao",
+      "kickoff_unix": 1797174900,
+      "kickoff_hkt": "2026-12-13 23:15",
+      "direction_label": "細球 Under 2.5",
+      "win_rate_pct": 71.4,
+      "sample_size": 14,
+      "open_line_str": "2.5球",
+      "close_line_str": "2.5球",
+      "open_odds_str": "2.00 / 1.80",
+      "close_odds_str": "1.91 / 1.91",
+      "status_text": "⛔ 大小球半格尾盤（2.5 球易抓歐盤失真，已自動過濾）",
       "cup_week_label": null
     }
   ]
