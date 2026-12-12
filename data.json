@@ -1,6 +1,6 @@
 {
-  "updated_at_hkt": "2026-12-12 21:43",
-  "now_unix": 1797083028,
+  "updated_at_hkt": "2026-12-12 22:14",
+  "now_unix": 1797084882,
   "season": "2026-27",
   "leagues": [
     {
@@ -85,8 +85,8 @@
     "unique_matches": 1,
     "ah_count": 0,
     "ou_count": 1,
-    "watchlist_count": 6,
-    "shifted_48h_excluded": 26,
+    "watchlist_count": 7,
+    "shifted_48h_excluded": 27,
     "total_finished_db": 3138
   },
   "items": [
@@ -405,6 +405,27 @@
       "open_odds_str": "1.85 / 1.95",
       "close_odds_str": "1.85 / 1.95",
       "status_text": "⛔ 大小球半格尾盤（2.5 球易抓歐盤失真，已自動過濾）",
+      "cup_week_label": null
+    },
+    {
+      "id": "W_OU_Op5wFtYI",
+      "market": "OU",
+      "league": "premier_league",
+      "league_name": "英超 Premier League",
+      "home_zh": "阿仙奴",
+      "away_zh": "般尼茅夫",
+      "home_en": "Arsenal",
+      "away_en": "Bournemouth",
+      "kickoff_unix": 1797170400,
+      "kickoff_hkt": "2026-12-13 22:00",
+      "direction_label": "細球 Under 2.75",
+      "win_rate_pct": 61.5,
+      "sample_size": 7,
+      "open_line_str": "2.75球",
+      "close_line_str": "2.75球",
+      "open_odds_str": "2.00 / 1.85",
+      "close_odds_str": "1.98 / 1.88",
+      "status_text": "⏸️ 未達目標跌水門檻（目前 +0.03，需 ≤ -0.05 且 ≤ 1.85）",
       "cup_week_label": null
     }
   ]
