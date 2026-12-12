@@ -1,6 +1,6 @@
 {
-  "updated_at_hkt": "2026-12-12 22:23",
-  "now_unix": 1797085419,
+  "updated_at_hkt": "2026-12-12 22:25",
+  "now_unix": 1797085523,
   "season": "2026-27",
   "leagues": [
     {
@@ -85,8 +85,8 @@
     "unique_matches": 1,
     "ah_count": 0,
     "ou_count": 1,
-    "watchlist_count": 7,
-    "shifted_48h_excluded": 27,
+    "watchlist_count": 6,
+    "shifted_48h_excluded": 26,
     "total_finished_db": 3138
   },
   "items": [
@@ -281,27 +281,6 @@
     }
   ],
   "watchlist": [
-    {
-      "id": "W_OU_AZ6QMC1M",
-      "market": "OU",
-      "league": "saudi_pro_league",
-      "league_name": "沙特職 Saudi Pro League",
-      "home_zh": "伊蒂法克",
-      "away_zh": "艾哈森",
-      "home_en": "Al Ettifaq",
-      "away_en": "Al Hazem",
-      "kickoff_unix": 1797085500,
-      "kickoff_hkt": "2026-12-12 22:25",
-      "direction_label": "細球 Under 2.75",
-      "win_rate_pct": 85.7,
-      "sample_size": 4,
-      "open_line_str": "2.75球",
-      "close_line_str": "2.75球",
-      "open_odds_str": "1.95 / 1.85",
-      "close_odds_str": "1.98 / 1.83",
-      "status_text": "⏸️ 未達目標跌水門檻（目前 -0.02，需 ≤ -0.05 且 ≤ 1.85）",
-      "cup_week_label": null
-    },
     {
       "id": "W_OU_txljwYo3",
       "market": "OU",
