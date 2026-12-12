@@ -1,6 +1,6 @@
 {
-  "updated_at_hkt": "2026-12-12 19:59",
-  "now_unix": 1797076797,
+  "updated_at_hkt": "2026-12-12 20:04",
+  "now_unix": 1797077043,
   "season": "2026-27",
   "leagues": [
     {
@@ -85,8 +85,8 @@
     "unique_matches": 1,
     "ah_count": 0,
     "ou_count": 1,
-    "watchlist_count": 7,
-    "shifted_48h_excluded": 29,
+    "watchlist_count": 6,
+    "shifted_48h_excluded": 27,
     "total_finished_db": 3132
   },
   "items": [
@@ -281,27 +281,6 @@
     }
   ],
   "watchlist": [
-    {
-      "id": "W_OU_C82RWhAj",
-      "market": "OU",
-      "league": "bundesliga_2",
-      "league_name": "德乙 2. Bundesliga",
-      "home_zh": "哈化柏林",
-      "away_zh": "達斯泰特",
-      "home_en": "Hertha Berlin",
-      "away_en": "Darmstadt",
-      "kickoff_unix": 1797076800,
-      "kickoff_hkt": "2026-12-12 20:00",
-      "direction_label": "細球 Under 3.5",
-      "win_rate_pct": 100,
-      "sample_size": 5,
-      "open_line_str": "3.5球",
-      "close_line_str": "3.5球",
-      "open_odds_str": "1.91 / 1.80",
-      "close_odds_str": "1.91 / 1.80",
-      "status_text": "⛔ 大小球半格尾盤（3.5 球易抓歐盤失真，已自動過濾）",
-      "cup_week_label": null
-    },
     {
       "id": "W_OU_AZ6QMC1M",
       "market": "OU",
