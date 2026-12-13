@@ -1,6 +1,6 @@
 {
-  "updated_at_hkt": "2026-12-13 20:29",
-  "now_unix": 1797164993,
+  "updated_at_hkt": "2026-12-13 20:36",
+  "now_unix": 1797165367,
   "season": "2026-27",
   "leagues": [
     {
@@ -86,7 +86,7 @@
     "ah_count": 0,
     "ou_count": 0,
     "watchlist_count": 6,
-    "shifted_48h_excluded": 20,
+    "shifted_48h_excluded": 19,
     "total_finished_db": 3194
   },
   "items": [],
@@ -151,7 +151,7 @@
       "close_line_str": "3球",
       "open_odds_str": "1.83 / 2.03",
       "close_odds_str": "2.03 / 1.83",
-      "status_text": "⛔ 馬會大細盤口不同（2.5細 @ 2.35，已自動過濾）",
+      "status_text": "⛔ 馬會大細盤口不同（2.5細 @ 2.29，已自動過濾）",
       "cup_week_label": null
     },
     {
