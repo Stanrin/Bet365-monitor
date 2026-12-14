@@ -3,13 +3,13 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <meta name="theme-color" content="#064e3b" />
+  <meta name="theme-color" content="#0f172a" />
   <link rel="shortcut icon" href="./icon.ico" />
   <link rel="icon" type="image/svg+xml" href="./icon.svg" />
   <link rel="icon" type="image/png" sizes="192x192" href="./icon-192.png" />
   <link rel="apple-touch-icon" sizes="192x192" href="./icon-192.png" />
   <link rel="manifest" href="./manifest.json" />
-  <title>Bet365 初盤達標監察站｜19 大聯賽 (HKT)</title>
+  <title>球探 Bet365 監察站｜9 大聯賽 · 規則 (1) 專用</title>
   <style>
     :root {
       --bg: #0b0f19;
@@ -25,533 +25,125 @@
       --green-bg: rgba(34, 197, 94, 0.14);
       --amber: #f59e0b;
       --amber-bg: rgba(245, 158, 11, 0.16);
-      --blue: #38bdf8;
-      --blue-bg: rgba(56, 189, 248, 0.15);
       --purple: #a78bfa;
-      --purple-bg: rgba(167, 139, 250, 0.15);
+      --purple-bg: rgba(167, 139, 250, 0.16);
+      --blue: #38bdf8;
     }
     * { box-sizing: border-box; }
     body {
       margin: 0;
       font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Microsoft JhengHei", "PingFang HK", sans-serif;
-      background: radial-gradient(circle at top right, #17213a 0%, var(--bg) 52%);
+      background: radial-gradient(circle at top right, #17213a 0%, var(--bg) 55%);
       color: var(--text);
       min-height: 100vh;
     }
-    .container {
-      max-width: 1120px;
-      margin: 0 auto;
-      padding: 24px 16px 64px;
-    }
-    header {
-      display: flex;
-      flex-wrap: wrap;
-      justify-content: space-between;
-      align-items: center;
-      gap: 14px;
-      margin-bottom: 20px;
-    }
-    .title-group h1 {
-      margin: 0;
-      font-size: 1.5rem;
-      letter-spacing: 0.3px;
-      display: flex;
-      align-items: center;
-      gap: 10px;
-    }
-    .subtitle {
-      margin: 6px 0 0;
-      color: var(--muted);
-      font-size: 0.88rem;
-    }
-    .header-actions {
-      display: flex;
-      align-items: center;
-      gap: 10px;
-    }
-    .clock-pill {
-      background: var(--panel);
-      border: 1px solid var(--border);
-      padding: 8px 12px;
-      border-radius: 10px;
-      font-size: 0.85rem;
-      color: var(--muted);
-      font-variant-numeric: tabular-nums;
-    }
-    .btn {
-      background: #1e293b;
-      color: var(--text);
-      border: 1px solid var(--border);
-      padding: 8px 14px;
-      border-radius: 10px;
-      font-size: 0.88rem;
-      font-weight: 600;
-      cursor: pointer;
-      transition: all 0.15s ease;
-    }
+    .container { max-width: 1120px; margin: 0 auto; padding: 24px 16px 72px; }
+    header { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 14px; margin-bottom: 18px; }
+    .title-group h1 { margin: 0; font-size: 1.45rem; display: flex; align-items: center; gap: 8px; }
+    .subtitle { margin: 6px 0 0; color: var(--muted); font-size: 0.86rem; line-height: 1.45; }
+    .header-actions { display: flex; align-items: center; gap: 10px; flex-wrap: wrap; }
+    .clock-pill { background: var(--panel); border: 1px solid var(--border); padding: 8px 12px; border-radius: 10px; font-size: 0.84rem; color: var(--muted); font-variant-numeric: tabular-nums; }
+    .btn { background: #1e293b; color: var(--text); border: 1px solid var(--border); padding: 8px 14px; border-radius: 10px; font-size: 0.86rem; font-weight: 600; cursor: pointer; transition: all 0.15s ease; text-decoration: none; display: inline-flex; align-items: center; gap: 6px; }
     .btn:hover { background: #29364f; border-color: #3b4f7a; }
     .btn-primary { background: #2563eb; border-color: #3b82f6; }
     .btn-primary:hover { background: #1d4ed8; }
 
-    .kpi-grid {
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(170px, 1fr));
-      gap: 12px;
-      margin-bottom: 18px;
-    }
-    .kpi {
-      background: var(--panel);
-      border: 1px solid var(--border);
-      border-radius: 14px;
-      padding: 14px 16px;
-    }
+    .kpi-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(210px, 1fr)); gap: 12px; margin-bottom: 16px; }
+    .kpi { background: var(--panel); border: 1px solid var(--border); border-radius: 14px; padding: 14px 16px; }
     .kpi .label { color: var(--muted); font-size: 0.8rem; margin-bottom: 6px; }
     .kpi .val { font-size: 1.55rem; font-weight: 800; font-variant-numeric: tabular-nums; }
-    .kpi .sub { color: var(--muted); font-size: 0.76rem; margin-top: 4px; }
+    .kpi .sub { color: var(--muted); font-size: 0.77rem; margin-top: 5px; line-height: 1.4; }
+    .kpi-val-row { display: flex; align-items: baseline; flex-wrap: wrap; gap: 6px; }
+    .kpi-inline-tags { font-size: 0.82rem; font-weight: 700; color: #c4b5fd; line-height: 1.45; }
+    .kpi-tag-link { color: #c4b5fd; cursor: pointer; text-decoration: underline; text-decoration-style: dotted; text-underline-offset: 3px; }
+    .kpi-tag-link:hover { color: #ffffff; }
 
-    .rules-grid {
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
-      gap: 12px;
-      margin-bottom: 18px;
-    }
-    .rules-box {
-      background: linear-gradient(135deg, rgba(255, 77, 90, 0.12) 0%, rgba(19, 26, 42, 0.96) 65%);
-      border: 1px solid var(--red-border);
-      border-left: 4px solid var(--red);
+    .rule-banner {
+      background: linear-gradient(135deg, rgba(167, 139, 250, 0.14) 0%, rgba(19, 26, 42, 0.96) 70%);
+      border: 1px solid rgba(167, 139, 250, 0.42);
+      border-left: 4px solid var(--purple);
       border-radius: 14px;
       padding: 13px 16px;
-    }
-    .staking-box {
-      background: linear-gradient(135deg, rgba(34, 197, 94, 0.11) 0%, rgba(19, 26, 42, 0.96) 65%);
-      border: 1px solid rgba(34, 197, 94, 0.38);
-      border-left: 4px solid var(--green);
-      border-radius: 14px;
-      padding: 13px 16px;
-    }
-    .rules-title {
-      font-size: 0.92rem;
-      font-weight: 800;
-      color: var(--red);
-      margin-bottom: 6px;
-      display: flex;
-      align-items: center;
-      gap: 6px;
-    }
-    .staking-title {
-      font-size: 0.92rem;
-      font-weight: 800;
-      color: var(--green);
-      margin-bottom: 6px;
-      display: flex;
-      align-items: center;
-      gap: 6px;
-    }
-    .rules-list {
-      margin: 0;
-      padding-left: 18px;
-      display: flex;
-      flex-direction: column;
-      gap: 4px;
+      margin-bottom: 16px;
       font-size: 0.86rem;
+      line-height: 1.55;
       color: #e2e8f0;
-      line-height: 1.5;
     }
-    .rules-list strong { color: #ff6b76; }
-    .staking-list strong { color: #4ade80; }
-    .staking-list .warn { color: #fbbf24; font-weight: 800; }
-    .tier-s { color: #4ade80; font-weight: 800; }
-    .tier-a { color: #60a5fa; font-weight: 800; }
-    .tier-c { color: #fbbf24; font-weight: 800; }
-    .kpi-val-row { display: flex; align-items: baseline; flex-wrap: wrap; gap: 4px; }
-    .kpi-inline-tags { font-size: 0.84rem; font-weight: 700; color: var(--muted); line-height: 1.45; }
-    .kpi-tag-link { display: inline-block; cursor: pointer; text-decoration: underline; text-decoration-style: dotted; text-underline-offset: 3px; transition: opacity 0.15s; }
-    .kpi-tag-link:hover { opacity: 0.8; text-decoration-style: solid; }
-    #matchContainer { padding-bottom: 45vh; }
-    .card { scroll-margin-top: 20px; }
-    .card.jump-highlight { border-color: #38bdf8 !important; box-shadow: 0 0 0 3px rgba(56, 189, 248, 0.55), 0 0 26px rgba(56, 189, 248, 0.35) !important; background: #1c2c4d !important; transform: scale(1.008); }
-    .al-table { width: 100%; border-collapse: collapse; margin-top: 8px; font-size: 0.82rem; font-variant-numeric: tabular-nums; }
-    .al-table th { text-align: left; color: var(--muted); font-weight: 700; padding: 5px 8px; border-bottom: 1px solid var(--border); font-size: 0.76rem; }
-    .al-table td { padding: 5px 8px; border-bottom: 1px solid rgba(36, 48, 74, 0.55); color: #cbd5e1; }
-    .al-table tr.al-main td { background: rgba(16, 185, 129, 0.14); color: #ffffff; font-weight: 800; }
-    .al-tag { display: inline-block; font-size: 0.68rem; font-weight: 800; padding: 1px 5px; border-radius: 4px; margin-left: 5px; }
-    .al-tag-main { background: rgba(16, 185, 129, 0.25); color: #34d399; }
-    .al-tag-open { background: rgba(59, 130, 246, 0.22); color: #60a5fa; }
-    .b365-btn { display: inline-flex; align-items: center; gap: 6px; padding: 7px 13px; border-radius: 9px; background: #047857; border: 1px solid #10b981; color: #facc15; font-size: 0.84rem; font-weight: 800; text-decoration: none; cursor: pointer; }
-    .b365-btn:hover { background: #065f46; }
+    .rule-banner-title { font-weight: 800; color: #c4b5fd; font-size: 0.93rem; margin-bottom: 5px; }
+    .rule-banner ul { margin: 0; padding-left: 18px; }
+    .rule-banner strong { color: #4ade80; }
 
-    .controls {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 10px;
-      align-items: center;
-      background: var(--panel);
-      border: 1px solid var(--border);
-      border-radius: 14px;
-      padding: 12px;
-      margin-bottom: 18px;
-    }
-    .tabs { display: flex; gap: 6px; }
-    .tab {
-      background: transparent;
-      color: var(--muted);
-      border: 1px solid transparent;
-      padding: 7px 14px;
-      border-radius: 9px;
-      font-size: 0.88rem;
-      font-weight: 600;
-      cursor: pointer;
-    }
-    .tab.active {
-      background: #1f2b44;
-      color: var(--text);
-      border-color: #3b4f7a;
-    }
-    select, input[type="search"] {
-      background: #0e1422;
-      color: var(--text);
-      border: 1px solid var(--border);
-      border-radius: 9px;
-      padding: 7px 12px;
-      font-size: 0.88rem;
-      outline: none;
-    }
-    select:focus, input[type="search"]:focus { border-color: #3b82f6; }
-    input[type="search"] { flex: 1; min-width: 170px; }
-    .chip-toggle {
-      display: inline-flex;
-      align-items: center;
-      gap: 6px;
-      font-size: 0.84rem;
-      color: var(--muted);
-      cursor: pointer;
-      user-select: none;
-      padding: 6px 10px;
-      border-radius: 9px;
-      border: 1px solid var(--border);
-      background: #0e1422;
-    }
-    .chip-toggle input { accent-color: var(--amber); }
+    .controls { display: flex; flex-wrap: wrap; gap: 10px; align-items: center; background: var(--panel); border: 1px solid var(--border); border-radius: 14px; padding: 12px; margin-bottom: 16px; }
+    select, input[type="search"] { background: #0e1422; color: var(--text); border: 1px solid var(--border); border-radius: 9px; padding: 8px 12px; font-size: 0.88rem; outline: none; }
+    input[type="search"] { flex: 1; min-width: 180px; }
 
-    .date-divider {
-      font-size: 0.84rem;
-      font-weight: 700;
-      color: var(--muted);
-      letter-spacing: 0.4px;
-      margin: 18px 0 10px 4px;
-      display: flex;
-      align-items: center;
-      gap: 10px;
-    }
-    .date-divider::after {
-      content: "";
-      flex: 1;
-      height: 1px;
-      background: var(--border);
-    }
+    .date-divider { font-size: 0.84rem; font-weight: 700; color: var(--muted); margin: 18px 0 10px 4px; display: flex; align-items: center; gap: 10px; }
+    .date-divider::after { content: ""; flex: 1; height: 1px; background: var(--border); }
+    .match-list { display: flex; flex-direction: column; gap: 10px; }
 
-    .match-list {
-      display: flex;
-      flex-direction: column;
-      gap: 10px;
-    }
     .card {
       background: var(--panel);
-      border: 1px solid var(--border);
+      border: 1px solid rgba(167, 139, 250, 0.4);
       border-radius: 14px;
       padding: 15px 18px;
       cursor: pointer;
-      transition: transform 0.12s ease, background 0.15s ease, border-color 0.15s ease;
+      transition: all 0.14s ease;
       display: grid;
       grid-template-columns: 1fr auto;
       gap: 12px;
       align-items: center;
+      scroll-margin-top: 20px;
     }
-    .card:hover {
-      background: var(--panel-hover);
-      border-color: #3b5280;
-      transform: translateY(-1px);
-    }
-    .card-top {
-      display: flex;
-      flex-wrap: wrap;
-      align-items: center;
-      gap: 8px;
-      margin-bottom: 8px;
-    }
-    .badge {
-      display: inline-flex;
-      align-items: center;
-      padding: 3px 9px;
-      border-radius: 999px;
-      font-size: 0.74rem;
-      font-weight: 700;
-    }
-    .badge-ah { background: var(--blue-bg); color: var(--blue); }
+    .card:hover { background: var(--panel-hover); border-color: #a78bfa; transform: translateY(-1px); }
+    .card.jump-highlight { border-color: #38bdf8 !important; box-shadow: 0 0 0 3px rgba(56, 189, 248, 0.55) !important; }
+    .card-top { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; margin-bottom: 8px; }
+    .badge { display: inline-flex; align-items: center; padding: 3px 9px; border-radius: 999px; font-size: 0.74rem; font-weight: 700; }
     .badge-ou { background: var(--purple-bg); color: var(--purple); }
     .badge-league { background: #1e293b; color: #cbd5e1; }
     .badge-shift { background: var(--amber-bg); color: var(--amber); }
-    .badge-drop { background: var(--green-bg); color: var(--green); }
-    .badge-rise { background: var(--red-bg); color: #fca5a5; }
-    .ko-time {
-      color: var(--muted);
-      font-size: 0.82rem;
-      font-variant-numeric: tabular-nums;
-    }
-    .countdown {
-      color: #60a5fa;
-      font-size: 0.78rem;
-      font-weight: 600;
-    }
-    .teams {
-      font-size: 1.12rem;
-      font-weight: 800;
-      margin-bottom: 8px;
-      line-height: 1.35;
-    }
+    .badge-green { background: var(--green-bg); color: var(--green); }
+    .badge-red { background: var(--red-bg); color: #fca5a5; }
+    .ko-time { color: var(--muted); font-size: 0.82rem; font-variant-numeric: tabular-nums; }
+    .countdown { color: #60a5fa; font-size: 0.78rem; font-weight: 600; }
+    .teams { font-size: 1.12rem; font-weight: 800; margin-bottom: 8px; }
     .teams .vs { color: var(--muted); font-weight: 500; margin: 0 7px; font-size: 0.92rem; }
-    .direction-pill {
-      display: inline-flex;
-      align-items: center;
-      gap: 6px;
-      background: var(--red-bg);
-      border: 1px solid var(--red-border);
-      color: var(--red);
-      font-weight: 800;
-      font-size: 0.95rem;
-      padding: 5px 12px;
-      border-radius: 9px;
-    }
-    .card-right {
-      text-align: right;
-      display: flex;
-      flex-direction: column;
-      align-items: flex-end;
-      gap: 6px;
-      min-width: 120px;
-    }
-    .rate-big {
-      font-size: 1.45rem;
-      font-weight: 900;
-      color: var(--green);
-      font-variant-numeric: tabular-nums;
-      line-height: 1;
-    }
-    .sample-sub { color: var(--muted); font-size: 0.8rem; }
-    .odds-mini {
-      font-size: 0.8rem;
-      color: #cbd5e1;
-      font-variant-numeric: tabular-nums;
-      background: #0e1422;
-      padding: 3px 8px;
-      border-radius: 6px;
-      border: 1px solid var(--border);
-    }
+    .direction-pill { display: inline-flex; align-items: center; gap: 6px; background: var(--green-bg); border: 1px solid rgba(34, 197, 94, 0.45); color: #4ade80; font-weight: 800; font-size: 0.95rem; padding: 5px 12px; border-radius: 9px; }
+    .card-right { text-align: right; display: flex; flex-direction: column; align-items: flex-end; gap: 6px; min-width: 150px; }
+    .odds-big { font-size: 1.38rem; font-weight: 900; color: #4ade80; font-variant-numeric: tabular-nums; }
+    .odds-hk-sub { font-size: 0.8rem; color: var(--muted); font-weight: 600; }
+    .odds-mini { font-size: 0.8rem; color: #cbd5e1; font-variant-numeric: tabular-nums; background: #0e1422; padding: 4px 9px; border-radius: 6px; border: 1px solid var(--border); }
 
-    /* Modal */
-    .modal-backdrop {
-      position: fixed;
-      inset: 0;
-      background: rgba(3, 7, 18, 0.78);
-      backdrop-filter: blur(4px);
-      display: none;
-      align-items: center;
-      justify-content: center;
-      padding: 16px;
-      z-index: 100;
-    }
+    .empty { background: var(--panel); border: 1px dashed var(--border); border-radius: 14px; padding: 28px 18px; text-align: center; color: var(--muted); font-size: 0.92rem; }
+
+    .section-box { margin-top: 26px; background: rgba(19, 26, 42, 0.72); border: 1px solid var(--border); border-radius: 14px; padding: 16px; }
+    .section-head { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 10px; margin-bottom: 12px; }
+    .section-title { font-size: 1rem; font-weight: 800; }
+    .section-sub { font-size: 0.8rem; color: var(--muted); margin-top: 2px; }
+    .watch-list { display: flex; flex-direction: column; gap: 8px; }
+    .watch-card { background: #0f1625; border: 1px solid var(--border); border-radius: 11px; padding: 11px 14px; display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 10px; }
+    .watch-meta { display: flex; flex-wrap: wrap; align-items: center; gap: 7px; margin-bottom: 4px; }
+    .watch-teams { font-weight: 800; font-size: 0.96rem; }
+    .watch-reason { font-size: 0.82rem; color: #fbbf24; margin-top: 3px; font-weight: 600; }
+    .watch-right { text-align: right; font-size: 0.82rem; color: #cbd5e1; font-variant-numeric: tabular-nums; }
+
+    table.ledger { width: 100%; border-collapse: collapse; font-size: 0.83rem; font-variant-numeric: tabular-nums; }
+    table.ledger th { text-align: left; color: var(--muted); padding: 7px 8px; border-bottom: 1px solid var(--border); font-size: 0.77rem; }
+    table.ledger td { padding: 8px; border-bottom: 1px solid rgba(36, 48, 74, 0.55); }
+
+    .modal-backdrop { position: fixed; inset: 0; background: rgba(4, 7, 15, 0.78); backdrop-filter: blur(4px); display: none; align-items: center; justify-content: center; padding: 16px; z-index: 50; }
     .modal-backdrop.open { display: flex; }
-    .modal {
-      background: #111827;
-      border: 1px solid #2e3d5c;
-      border-radius: 18px;
-      width: 100%;
-      max-width: 640px;
-      max-height: 90vh;
-      overflow-y: auto;
-      padding: 22px;
-      box-shadow: 0 24px 60px rgba(0, 0, 0, 0.6);
-      position: relative;
-    }
-    .modal-close {
-      position: absolute;
-      top: 16px;
-      right: 16px;
-      background: #1e293b;
-      color: var(--text);
-      border: 1px solid var(--border);
-      width: 34px;
-      height: 34px;
-      border-radius: 10px;
-      font-size: 1.1rem;
-      cursor: pointer;
-    }
-    .modal-close:hover { background: #334155; }
-    .modal-header { padding-right: 40px; margin-bottom: 16px; }
-    .modal-title {
-      font-size: 1.32rem;
-      font-weight: 800;
-      margin: 8px 0 6px;
-    }
-    .modal-meta { color: var(--muted); font-size: 0.86rem; }
+    .modal { background: #121929; border: 1px solid #2e3e63; border-radius: 16px; max-width: 660px; width: 100%; max-height: 88vh; overflow-y: auto; padding: 20px; position: relative; }
+    .modal-close { position: absolute; top: 14px; right: 14px; background: #1e293b; border: 1px solid var(--border); color: var(--text); width: 32px; height: 32px; border-radius: 8px; cursor: pointer; font-weight: 800; }
+    .modal-title { font-size: 1.25rem; font-weight: 800; margin: 10px 0 4px; }
+    .modal-meta { color: var(--muted); font-size: 0.85rem; margin-bottom: 14px; }
+    .detail-box { background: #0d1320; border: 1px solid var(--border); border-radius: 12px; padding: 13px 15px; margin-bottom: 12px; font-size: 0.86rem; line-height: 1.6; }
+    .detail-box h3 { margin: 0 0 8px; font-size: 0.92rem; color: #c4b5fd; }
+    .hist-item { padding: 7px 0; border-bottom: 1px solid rgba(36, 48, 74, 0.5); font-size: 0.83rem; }
+    .hist-item:last-child { border-bottom: none; }
+    .hist-item.star { background: rgba(167, 139, 250, 0.08); padding: 7px 8px; border-radius: 7px; margin-bottom: 4px; }
+    .b365-btn { display: inline-flex; align-items: center; gap: 6px; padding: 8px 14px; border-radius: 9px; background: #047857; border: 1px solid #10b981; color: #facc15; font-size: 0.85rem; font-weight: 800; text-decoration: none; }
+    .titan-btn { display: inline-flex; align-items: center; gap: 6px; padding: 8px 14px; border-radius: 9px; background: #1e293b; border: 1px solid #475569; color: #93c5fd; font-size: 0.85rem; font-weight: 700; text-decoration: none; }
 
-    .detail-box {
-      background: #0b101d;
-      border: 1px solid var(--border);
-      border-radius: 13px;
-      padding: 14px 16px;
-      margin-bottom: 12px;
-    }
-    .detail-box h3 {
-      margin: 0 0 10px;
-      font-size: 0.94rem;
-      color: #e2e8f0;
-      font-weight: 700;
-    }
-    .detail-lines {
-      display: flex;
-      flex-direction: column;
-      gap: 7px;
-      font-size: 0.94rem;
-      line-height: 1.5;
-    }
-    .detail-strong { font-weight: 800; color: #fff; }
-    .progress-bar {
-      height: 7px;
-      background: #1e293b;
-      border-radius: 999px;
-      overflow: hidden;
-      margin-top: 8px;
-    }
-    .progress-fill {
-      height: 100%;
-      background: linear-gradient(90deg, #22c55e, #4ade80);
-      border-radius: 999px;
-    }
-    .direction-box {
-      background: var(--red-bg);
-      border: 1px solid var(--red-border);
-      border-radius: 12px;
-      padding: 12px 16px;
-      margin-bottom: 12px;
-    }
-    .direction-box .lbl { font-size: 0.8rem; color: #fca5a5; margin-bottom: 4px; font-weight: 700; }
-    .direction-box .val { font-size: 1.18rem; color: var(--red); font-weight: 900; }
-
-    .hist-controls {
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      margin-bottom: 10px;
-      gap: 8px;
-    }
-    .hist-item {
-      padding: 10px 12px;
-      border-radius: 10px;
-      background: #11192b;
-      border: 1px solid #1e2a42;
-      margin-bottom: 8px;
-      font-size: 0.88rem;
-      line-height: 1.5;
-    }
-    .hist-item.star {
-      border-color: rgba(245, 158, 11, 0.55);
-      background: rgba(245, 158, 11, 0.08);
-    }
-    .hist-sub { color: var(--muted); font-size: 0.83rem; margin-top: 2px; }
-    .modal-footer {
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      margin-top: 14px;
-      gap: 10px;
-    }
-    a.ext-link {
-      color: var(--blue);
-      text-decoration: none;
-      font-size: 0.86rem;
-      font-weight: 600;
-    }
-    a.ext-link:hover { text-decoration: underline; }
-    .empty {
-      text-align: center;
-      padding: 20px 16px;
-      color: var(--muted);
-      background: var(--panel);
-      border: 1px dashed var(--border);
-      border-radius: 14px;
-    }
-    .watch-section {
-      margin-top: 14px;
-      background: rgba(15, 23, 42, 0.55);
-      border: 1px dashed #334155;
-      border-radius: 14px;
-      padding: 14px 16px;
-    }
-    .watch-header {
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      flex-wrap: wrap;
-      gap: 8px;
-      margin-bottom: 12px;
-    }
-    .watch-title {
-      font-size: 0.95rem;
-      font-weight: 800;
-      color: #cbd5e1;
-      display: flex;
-      align-items: center;
-      gap: 8px;
-    }
-    .watch-sub {
-      font-size: 0.78rem;
-      color: var(--muted);
-    }
-    .watch-list {
-      display: flex;
-      flex-direction: column;
-      gap: 8px;
-    }
-    .watch-card {
-      background: #101726;
-      border: 1px solid #243047;
-      border-left: 3px solid #64748b;
-      border-radius: 10px;
-      padding: 10px 14px;
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      flex-wrap: wrap;
-      gap: 10px;
-    }
-    .watch-meta {
-      display: flex;
-      flex-wrap: wrap;
-      align-items: center;
-      gap: 6px;
-      margin-bottom: 4px;
-    }
-    .watch-teams {
-      font-size: 0.95rem;
-      font-weight: 700;
-      color: #e2e8f0;
-    }
-    .watch-reason {
-      font-size: 0.8rem;
-      color: #fbbf24;
-      margin-top: 4px;
-    }
-    .watch-right {
-      text-align: right;
-      font-size: 0.82rem;
-      color: var(--muted);
-    }
-    .watch-rate {
-      font-size: 1.05rem;
-      font-weight: 800;
-      color: #94a3b8;
-    }
     @media (max-width: 640px) {
       .card { grid-template-columns: 1fr; }
       .card-right { flex-direction: row; align-items: center; justify-content: space-between; width: 100%; }
@@ -562,57 +154,58 @@
   <div class="container">
     <header>
       <div class="title-group">
-        <h1>⚽ Bet365 初盤達標監察站（未來 24 小時）</h1>
-        <p class="subtitle">19 大聯賽 · S 級專用（受讓下盤 ＋ 純亞盤細球，自動排除半格歐盤與 A/C 級）· 馬會即時對盤 ≥ 1.78</p>
+        <h1>⚽ 球探 Bet365 監察站｜規則 (1) 專用</h1>
+        <p class="subtitle">100% 球探（Titan007）初尾盤數據 · 9 大聯賽（英超／西甲／意甲／德甲／法甲／葡超／英冠／蘇超／巴甲）· 15 分鐘同步 ＋ 1m20s 推送</p>
       </div>
       <div class="header-actions">
         <div class="clock-pill" id="clock">載入中...</div>
         <button class="btn btn-primary" id="refreshBtn">🔄 重新整理最新數據</button>
       </div>
     </header>
+
     <div id="refreshBanner" style="display:none;margin-bottom:14px;padding:10px 14px;border-radius:11px;background:#13213c;border:1px solid #2b4a82;color:#cbd5e1;font-size:0.86rem;"></div>
 
     <section class="kpi-grid">
-      <div class="kpi"><div class="label">未來 24h 達標提示</div><div class="val" id="kpiTotal">-</div><div class="sub" id="kpiUnique">涵蓋 - 場獨立賽事</div></div>
-      <div class="kpi"><div class="label">亞洲讓球 (AH)</div><div class="kpi-val-row"><div class="val" style="color:var(--blue)" id="kpiAh">-</div><div class="kpi-inline-tags" id="kpiAhTags"></div></div><div class="sub">按開波時間最近至最遠</div></div>
-      <div class="kpi"><div class="label">入球大細 (O/U)</div><div class="kpi-val-row"><div class="val" style="color:var(--purple)" id="kpiOu">-</div><div class="kpi-inline-tags" id="kpiOuTags"></div></div><div class="sub">按開波時間最近至最遠</div></div>
-      <div class="kpi" style="cursor:pointer" onclick="document.getElementById('watchlistContainer')?.scrollIntoView({behavior:'smooth'})"><div class="label">👀 24h S 級潛在觀察</div><div class="val" style="color:var(--amber)" id="kpiShifted">-</div><div class="sub" id="kpiHist">撳入去睇今晚幾點有機會</div></div>
+      <div class="kpi">
+        <div class="label">🎯 未來 24h 規則 (1) 達標</div>
+        <div class="kpi-val-row"><div class="val" style="color:var(--green)" id="kpiTotal">-</div><div class="kpi-inline-tags" id="kpiTags"></div></div>
+        <div class="sub">向細順轉剛好 2 格 (-0.50球) → 買細</div>
+      </div>
+      <div class="kpi" style="cursor:pointer" onclick="document.getElementById('watchlistSection')?.scrollIntoView({behavior:'smooth'})">
+        <div class="label">👀 24h 差 1 格潛在觀察</div>
+        <div class="val" style="color:var(--amber)" id="kpiWatch">-</div>
+        <div class="sub" id="kpiWatchSub">目前已跌 1 格 (-0.25球)，撳入去預備時間</div>
+      </div>
+      <div class="kpi" style="cursor:pointer" onclick="document.getElementById('ledgerSection')?.scrollIntoView({behavior:'smooth'})">
+        <div class="label">📜 1m20s 實盤推送帳本</div>
+        <div class="val" style="color:var(--purple)" id="kpiLive">-</div>
+        <div class="sub" id="kpiLiveSub">凍結規則後累積實戰紀錄</div>
+      </div>
+      <div class="kpi">
+        <div class="label">🗄️ 9 大聯賽 4 季球探庫</div>
+        <div class="val" style="color:var(--blue)" id="kpiDb">-</div>
+        <div class="sub" id="kpiDbSub">2023–2027 純球探 Bet365 歷史庫</div>
+      </div>
     </section>
 
-    <section class="rules-grid">
-      <div class="rules-box">
-        <div class="rules-title">🛑 STRICT RULES｜香港馬會落注鐵律</div>
-        <ul class="rules-list">
-          <li><strong>設死馬會最低賠率底線：低過 1.78 唔買！</strong>（讓球／大細劃一執行，低於 1.78 一律 Skip）</li>
-          <li><strong>盤口唔對等唔買：</strong>若 Bet365 順轉半格盤而馬會無開對應盤口或壓水過低，直接放過</li>
-          <li><strong>嚴守固定平注：</strong>切忌連輸追數加注，跑滿 50–100 場實盤先檢討</li>
-        </ul>
-      </div>
-      <div class="staking-box">
-        <div class="staking-title">🎯 人手注碼分級｜實戰優先次序</div>
-        <ul class="rules-list staking-list">
-          <li><span class="tier-s">⭐ S 級主力（優先）：讓球「受讓方 (+)」＋ 全 19 聯賽「細球 (UNDER)」</span>（正常平注本金 <span class="tier-s">1% – 1.5%</span>）</li>
-          <li><span class="tier-c">⛔ 已系統自動剔除：</span>全部 A/C 級（大球及讓球上盤）與大小球半格尾盤（1.5/2.5/3.5 歐盤失真），網站、Discord 與 signal_log 僅記錄 S 級</li>
-        </ul>
-      </div>
+    <section class="rule-banner">
+      <div class="rule-banner-title">📌 唯一凍結買入規則（100% 純球探 Bet365 數據，已徹底停用 OddsPortal 及舊初盤勝率過濾）</div>
+      <ul>
+        <li><strong>規則 (1)</strong>：9 大聯賽入面，Bet365（<code>companyID=8</code>）入球大細由<strong>初盤向細方向順轉剛好 2 格（<code>-0.50</code> 球）</strong> → <strong>買細（UNDER）</strong>，唔限水位。</li>
+        <li>只跌 1 格（<code>-0.25</code>）只列作下方觀察預警，唔買；跌 3 格或以上（<code>≤ -0.75</code>）超出範圍，亦唔買。</li>
+        <li>網站每 <strong>15 分鐘</strong>自動同步最新盤口；開波前 <strong>1 分 20 秒</strong> 再次直連球探核實仍為 <code>-0.50</code> 即推送 Discord 並寫入下方實盤帳本。</li>
+      </ul>
     </section>
 
     <section class="controls">
-      <div class="tabs" id="marketTabs">
-        <button class="tab active" data-market="ALL">全部</button>
-        <button class="tab" data-market="AH">亞洲讓球 (AH)</button>
-        <button class="tab" data-market="OU">入球大細 (O/U)</button>
-      </div>
-      <select id="leagueFilter"><option value="ALL">全部 19 聯賽</option></select>
+      <select id="leagueFilter"><option value="ALL">全部 9 大聯賽</option></select>
       <input type="search" id="searchInput" placeholder="搜尋中文或英文隊名..." />
-      <label class="chip-toggle">
-        <input type="checkbox" id="onlyActiveMove" />
-        只睇順方向轉盤 🔥
-      </label>
     </section>
 
     <main id="matchContainer"></main>
-    <section id="watchlistContainer"></section>
+    <section id="watchlistSection"></section>
+    <section id="all24hSection"></section>
+    <section id="ledgerSection"></section>
   </div>
 
   <div class="modal-backdrop" id="modalBackdrop">
@@ -624,14 +217,21 @@
 
   <script>
     let allData = null;
-    let currentMarket = "ALL";
-    let showAllHistory = false;
     let activeItem = null;
+    let showAll24h = false;
 
     function esc(s) {
       return String(s ?? "").replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;").replace(/"/g,"&quot;");
     }
-
+    function shortLeagueName(name) {
+      return String(name || "").split(" ")[0] || name || "";
+    }
+    function shortKoDateTime(hkt) {
+      const parts = String(hkt || "").split(" ");
+      if (parts.length < 2) return String(hkt || "");
+      const d = parts[0].split("-");
+      return (d.length === 3 ? d[1] + "/" + d[2] : parts[0]) + " " + parts[1];
+    }
     function formatCountdown(koUnix) {
       const diff = koUnix - Math.floor(Date.now() / 1000);
       if (diff <= 0) return "即將開波";
@@ -639,300 +239,254 @@
       if (mins < 60) return mins + " 分鐘後";
       const hrs = Math.floor(mins / 60);
       const remM = mins % 60;
-      if (hrs < 24) return hrs + " 小時 " + (remM > 0 ? remM + " 分後" : "後");
-      const days = Math.floor(hrs / 24);
-      return days + " 日 " + (hrs % 24) + " 小時後";
+      return hrs + " 小時" + (remM > 0 ? " " + remM + " 分後" : "後");
     }
 
-    function renderList() {
-      const container = document.getElementById("matchContainer");
+    function jumpToCard(id) {
+      let card = document.getElementById("card-" + id);
+      if (!card) {
+        document.getElementById("leagueFilter").value = "ALL";
+        document.getElementById("searchInput").value = "";
+        renderAll();
+        card = document.getElementById("card-" + id);
+      }
+      if (!card) return;
+      card.scrollIntoView({ behavior: "smooth", block: "start" });
+      card.classList.remove("jump-highlight");
+      void card.offsetWidth;
+      card.classList.add("jump-highlight");
+      setTimeout(() => card.classList.remove("jump-highlight"), 2200);
+    }
+
+    function renderAll() {
       if (!allData) return;
       const lg = document.getElementById("leagueFilter").value;
       const q = document.getElementById("searchInput").value.trim().toLowerCase();
-      const onlyMove = document.getElementById("onlyActiveMove").checked;
-
-      const filtered = allData.items.filter(it => {
-        if (currentMarket !== "ALL" && it.market !== currentMarket) return false;
+      const matchFilter = (it) => {
         if (lg !== "ALL" && it.league !== lg) return false;
-        if (onlyMove && it.shift_direction !== "WITH") return false;
         if (q) {
-          const hay = (it.home_zh + " " + it.away_zh + " " + it.home_en + " " + it.away_en + " " + it.league_name).toLowerCase();
+          const hay = ((it.home_zh || "") + " " + (it.away_zh || "") + " " + (it.home_en || "") + " " + (it.away_en || "") + " " + (it.league_name || "")).toLowerCase();
           if (!hay.includes(q)) return false;
         }
         return true;
-      });
+      };
 
-      if (filtered.length === 0) {
-        container.innerHTML = '<div class="empty">暫時未有符合篩選條件嘅達標賽事</div>';
-        renderWatchlist(lg, q);
-        return;
-      }
-
-      let html = "";
-      let lastDate = "";
-      for (const it of filtered) {
-        const d = (it.kickoff_hkt || it.match_date || "").slice(0, 10);
-        if (d !== lastDate) {
-          if (lastDate !== "") html += "</div>";
-          html += '<div class="date-divider">📅 ' + esc(d) + '（香港時間）</div><div class="match-list">';
-          lastDate = d;
-        }
-        const mktBadge = it.market === "AH"
-          ? '<span class="badge badge-ah">亞洲讓球 AH</span>'
-          : '<span class="badge badge-ou">入球大細 O/U</span>';
-        const shiftBadge = it.shift_direction === "WITH"
-          ? '<span class="badge badge-shift">🔥 順轉盤 ' + esc(it.open_line_str) + '→' + esc(it.close_line_str) + (it.cur_main_target_odds ? ' (水 ' + Number(it.cur_main_target_odds).toFixed(2) + ')' : '') + '</span>'
-          : "";
-        const moveBadge = it.shift_direction === "WITH"
-          ? ""
-          : it.move_type === "drop"
-          ? '<span class="badge badge-drop">📉 目標跌水 ' + Number(it.move_delta || 0).toFixed(2) + '</span>'
-          : it.move_type === "rise"
-          ? '<span class="badge badge-rise">📈 讓球無轉盤頂水 +' + Number(it.move_delta || 0).toFixed(2) + '</span>'
-          : "";
-
-        const lateBadge = it.late_badge_text
-          ? '<span class="badge badge-rise">' + esc(it.late_badge_text) + '</span>'
-          : "";
-        const hkjcBadge = it.hkjc_quote
-          ? '<span class="badge ' + (it.hkjc_quote.exact_line_match && it.hkjc_quote.passes_min_odds ? 'badge-drop' : 'badge-rise') + '">' + esc(it.hkjc_quote.badge_text) + '</span>'
-          : "";
-        const cupBadge = it.cup_week_label
-          ? '<span class="badge badge-rise">' + esc(it.cup_week_label) + '</span>'
-          : "";
-
-        const oddsMiniText = it.shift_direction === "WITH" && it.close_main_odds_str
-          ? "初(" + esc(it.open_line_str) + ") " + esc(it.open_odds_str) + " → 新(" + esc(it.close_line_str) + ") " + esc(it.close_main_odds_str)
-          : "初 " + esc(it.open_odds_str) + (it.close_odds_str ? " → 現 " + esc(it.close_odds_str) : "");
-
-        html += `
-          <div class="card" id="card-${esc(it.id)}" data-id="${esc(it.id)}">
-            <div>
-              <div class="card-top">
-                ${mktBadge}
-                <span class="badge badge-league">${esc(it.league_name)}</span>
-                <span class="ko-time">🕒 ${esc(it.kickoff_hkt)} HKT</span>
-                <span class="countdown">· ${esc(formatCountdown(it.kickoff_unix))}</span>
-                ${it.is_underdog ? '<span class="badge badge-drop">⭐ 受讓方優先</span>' : ""}
-                ${shiftBadge}
-                ${moveBadge}
-                ${hkjcBadge}
-                ${it.op_lag_warning ? '<span class="badge" style="background:rgba(239,68,68,0.16);border:1px solid rgba(239,68,68,0.45);color:#f87171;">⚠️ 疑OP延遲(馬會高水)</span>' : ""}
-                ${cupBadge}
-                ${lateBadge}
-              </div>
-              <div class="teams">${esc(it.home_zh)}<span class="vs">vs</span>${esc(it.away_zh)}</div>
-              <div class="direction-pill">🎯 ${esc(it.direction_label)}</div>
-            </div>
-            <div class="card-right">
+      // 1. Active Rule 1 Hits
+      const container = document.getElementById("matchContainer");
+      const activeList = (allData.items || []).filter(matchFilter);
+      if (activeList.length === 0) {
+        container.innerHTML = '<div class="empty">未來 24 小時暫未有「向細順轉剛好 2 格 (-0.50球)」嘅達標賽事（可留意下方差 1 格觀察名單）</div>';
+      } else {
+        let html = "";
+        let lastDate = "";
+        for (const it of activeList) {
+          const d = (it.kickoff_hkt || "").slice(0, 10);
+          if (d !== lastDate) {
+            if (lastDate !== "") html += "</div>";
+            html += '<div class="date-divider">📅 ' + esc(d) + '（香港時間）</div><div class="match-list">';
+            lastDate = d;
+          }
+          html += `
+            <div class="card" id="card-${esc(it.id)}" data-id="${esc(it.id)}">
               <div>
-                <div class="rate-big">${it.win_rate_pct.toFixed(1)}%</div>
-                <div class="sample-sub">初盤樣本 ${it.sample_size} 場</div>
+                <div class="card-top">
+                  <span class="badge badge-ou">規則 (1) · 大細球</span>
+                  <span class="badge badge-league">${esc(it.league_name)}</span>
+                  <span class="ko-time">🕒 ${esc(it.kickoff_hkt)} HKT</span>
+                  <span class="countdown">· ${esc(formatCountdown(it.kickoff_unix))}</span>
+                  <span class="badge badge-shift">🔥 向細順轉 2 格 ${esc(it.open_line_str)} → ${esc(it.close_line_str)}</span>
+                </div>
+                <div class="teams">${esc(it.home_zh)}<span class="vs">vs</span>${esc(it.away_zh)}</div>
+                <div class="direction-pill">🎯 ${esc(it.direction_label)}</div>
               </div>
-              <div class="odds-mini">${oddsMiniText}</div>
+              <div class="card-right">
+                <div>
+                  <div class="odds-big">${Number(it.close_under_dec).toFixed(2)}</div>
+                  <div class="odds-hk-sub">港賠 ${esc(it.close_under_hk)}</div>
+                </div>
+                <div class="odds-mini">初(${esc(it.open_line_str)}) ${esc(it.open_odds_str)} → 現(${esc(it.close_line_str)}) ${esc(it.close_odds_str)}</div>
+              </div>
             </div>
-          </div>
-        `;
-      }
-      if (lastDate !== "") html += "</div>";
-      container.innerHTML = html;
-
-      container.querySelectorAll(".card").forEach(el => {
-        el.addEventListener("click", () => {
-          const item = allData.items.find(x => x.id === el.dataset.id);
-          if (item) openModal(item);
-        });
-      });
-      renderWatchlist(lg, q);
-    }
-
-    function renderWatchlist(lg, q) {
-      const box = document.getElementById("watchlistContainer");
-      if (!box || !allData) return;
-      const raw = allData.watchlist || [];
-      const list = raw.filter(it => {
-        if (currentMarket !== "ALL" && it.market !== currentMarket) return false;
-        if (lg !== "ALL" && it.league !== lg) return false;
-        if (q) {
-          const hay = (it.home_zh + " " + it.away_zh + " " + it.home_en + " " + it.away_en + " " + it.league_name).toLowerCase();
-          if (!hay.includes(q)) return false;
+          `;
         }
-        return true;
-      });
-      if (list.length === 0) {
-        box.innerHTML = '<div class="watch-section"><div class="watch-header"><div class="watch-title">👀 未來 24h S 級潛在觀察名單（0 場）</div><div class="watch-sub">暫無初盤達標 S 級嘅待觀察賽事</div></div></div>';
-        return;
+        if (lastDate !== "") html += "</div>";
+        container.innerHTML = html;
+        container.querySelectorAll(".card").forEach(el => {
+          el.addEventListener("click", () => {
+            const item = (allData.items || []).find(x => x.id === el.dataset.id);
+            if (item) openModal(item);
+          });
+        });
       }
-      let rowsHtml = "";
-      for (const it of list) {
-        const mktBadge = it.market === "AH"
-          ? '<span class="badge badge-ah">讓球 AH</span>'
-          : '<span class="badge badge-ou">大細 O/U</span>';
-        const oddsLine = it.open_line_str !== it.close_line_str
-          ? "初(" + esc(it.open_line_str) + ") " + esc(it.open_odds_str) + " → 現(" + esc(it.close_line_str) + ") " + esc(it.close_odds_str || "-")
-          : "初(" + esc(it.open_line_str) + ") " + esc(it.open_odds_str) + (it.close_odds_str ? " → 現 " + esc(it.close_odds_str) : "");
-        rowsHtml += `
+
+      // 2. Watchlist (-0.25 1-step down & overshot <= -0.75)
+      const wBox = document.getElementById("watchlistSection");
+      const wList = (allData.watchlist || []).filter(matchFilter);
+      if (wList.length === 0) {
+        wBox.innerHTML = '<div class="section-box"><div class="section-head"><div><div class="section-title">👀 未來 24h 潛在觀察名單（0 場）</div><div class="section-sub">暫無已向細跌 1 格 (-0.25球) 嘅待達標賽事</div></div></div></div>';
+      } else {
+        const wRows = wList.map(it => `
           <div class="watch-card">
             <div>
               <div class="watch-meta">
-                <span class="badge" style="background:rgba(100,116,139,0.2);border:1px solid #475569;color:#cbd5e1;">👀 觀察中</span>
-                ${mktBadge}
+                <span class="badge ${it.is_one_step_away ? 'badge-shift' : 'badge-red'}">${it.is_one_step_away ? '👀 差 1 格達標' : '⛔ 已跌過龍'}</span>
                 <span class="badge badge-league">${esc(it.league_name)}</span>
                 <span class="ko-time">🕒 ${esc(it.kickoff_hkt)} HKT</span>
                 <span class="countdown">· ${esc(formatCountdown(it.kickoff_unix))}</span>
-                ${it.cup_week_label ? '<span class="badge badge-rise">' + esc(it.cup_week_label) + '</span>' : ""}
               </div>
-              <div class="watch-teams">${esc(it.home_zh)} vs ${esc(it.away_zh)} · <span style="color:#fca5a5;">${esc(it.direction_label)}</span></div>
-              <div class="watch-reason">${esc(it.status_text)}</div>
+              <div class="watch-teams">${esc(it.home_zh)} vs ${esc(it.away_zh)}</div>
+              <div class="watch-reason">${esc(it.direction_label)}</div>
             </div>
             <div class="watch-right">
-              <div class="watch-rate">${it.win_rate_pct.toFixed(1)}% <span style="font-size:0.78rem;font-weight:500;">(${it.sample_size} 場)</span></div>
-              <div>${oddsLine}</div>
+              <div>初(${esc(it.open_line_str)}) ${esc(it.open_odds_str)}</div>
+              <div style="margin-top:3px;font-weight:700;color:#eef2ff;">→ 現(${esc(it.close_line_str)}) ${esc(it.close_odds_str)} <span style="color:#94a3b8;">(港 ${esc(it.close_under_hk)})</span></div>
+              <div style="margin-top:4px;"><a href="${esc(it.titan_url)}" target="_blank" rel="noopener" style="color:#60a5fa;text-decoration:none;font-size:0.78rem;">📊 球探變盤表 ↗</a></div>
+            </div>
+          </div>
+        `).join("");
+        wBox.innerHTML = `
+          <div class="section-box">
+            <div class="section-head">
+              <div>
+                <div class="section-title">👀 未來 24h 潛在觀察名單（${wList.length} 場）</div>
+                <div class="section-sub">已向細跌 1 格（-0.25球）嘅賽事再跌 1 格即觸發規則 (1)，方便提早留意開波時間</div>
+              </div>
+            </div>
+            <div class="watch-list">${wRows}</div>
+          </div>
+        `;
+      }
+
+      // 3. Collapsible Full 24h 9-League O/U Board
+      const aBox = document.getElementById("all24hSection");
+      const aList = (allData.all_24h || []).filter(matchFilter);
+      const toggleLabel = showAll24h ? "收起未來 24h 全部賽程 ▲" : `展開未來 24h 全部 9 大聯賽大細盤走勢（共 ${aList.length} 場）▼`;
+      let tableHtml = "";
+      if (showAll24h && aList.length > 0) {
+        const trs = aList.map(m => {
+          let stBadge = '<span class="badge badge-league">未轉盤 (0)</span>';
+          if (!m.has_ou) stBadge = '<span class="badge badge-league">未開盤</span>';
+          else if (m.diff_cents === -50) stBadge = '<span class="badge badge-green">🎯 跌 2 格 (-0.50) 達標</span>';
+          else if (m.diff_cents === -25) stBadge = '<span class="badge badge-shift">👀 跌 1 格 (-0.25)</span>';
+          else if (m.diff_cents <= -75) stBadge = '<span class="badge badge-red">跌 ≥3 格 (' + (m.diff_cents / 100).toFixed(2) + ')</span>';
+          else if (m.diff_cents > 0) stBadge = '<span class="badge badge-red">向大升 +' + (m.diff_cents / 100).toFixed(2) + '</span>';
+          return `<tr>
+            <td>${esc(shortKoDateTime(m.kickoff_hkt))}</td>
+            <td>${esc(shortLeagueName(m.league_name))}</td>
+            <td><strong>${esc(m.home_zh)}</strong> vs <strong>${esc(m.away_zh)}</strong></td>
+            <td>${esc(m.open_line_str)} → <strong>${esc(m.close_line_str)}</strong></td>
+            <td>${esc(m.close_odds_str)}</td>
+            <td>${stBadge}</td>
+          </tr>`;
+        }).join("");
+        tableHtml = `<div style="overflow-x:auto;margin-top:12px;"><table class="ledger">
+          <thead><tr><th>開波(HKT)</th><th>聯賽</th><th>對賽</th><th>初盤 → 現盤</th><th>現盤大/細賠率</th><th>狀態</th></tr></thead>
+          <tbody>${trs}</tbody>
+        </table></div>`;
+      }
+      aBox.innerHTML = `
+        <div class="section-box">
+          <div class="section-head" style="margin-bottom:0;">
+            <div>
+              <div class="section-title">📋 未來 24h 9 大聯賽球探大細盤總覽（${aList.length} 場）</div>
+              <div class="section-sub">直接核對球探最新初盤與現盤狀態</div>
+            </div>
+            <button class="btn" id="toggleAll24hBtn">${esc(toggleLabel)}</button>
+          </div>
+          ${tableHtml}
+        </div>
+      `;
+      document.getElementById("toggleAll24hBtn")?.addEventListener("click", () => {
+        showAll24h = !showAll24h;
+        renderAll();
+      });
+
+      // 4. Frozen Signal Ledger (1m20s pushes)
+      const lBox = document.getElementById("ledgerSection");
+      const sigs = allData.signals || [];
+      if (sigs.length === 0) {
+        lBox.innerHTML = '<div class="section-box"><div class="section-head"><div><div class="section-title">📜 規則 (1) 1m20s 實盤推送紀錄（0 場）</div><div class="section-sub">已清空舊系統紀錄，由今日起只記錄開波前 1 分 20 秒觸發規則 (1) 嘅賽事</div></div></div></div>';
+      } else {
+        const sTrs = sigs.map(s => {
+          const scoreStr = (s.home_score != null && s.away_score != null) ? `${s.home_score}-${s.away_score}` : "待完場";
+          let resHtml = '<span style="color:var(--muted)">待結算</span>';
+          if (s.settled_outcome_zh) {
+            const c = s.profit_units > 0 ? "#4ade80" : (s.profit_units < 0 ? "#f87171" : "#cbd5e1");
+            const pStr = (s.profit_units >= 0 ? "+" : "") + Number(s.profit_units).toFixed(2) + "u";
+            resHtml = `<strong style="color:${c}">${esc(s.settled_outcome_zh)} (${pStr})</strong>`;
+          }
+          return `<tr>
+            <td>${esc(shortKoDateTime(s.kickoff_hkt))}</td>
+            <td>${esc(shortLeagueName(s.league_name))}</td>
+            <td><strong>${esc(s.home_zh)}</strong> vs <strong>${esc(s.away_zh)}</strong></td>
+            <td>${esc(s.open_line)}球 → <strong>細 ${esc(s.close_line)}球</strong></td>
+            <td>${Number(s.close_under).toFixed(2)} <span style="color:var(--muted)">(港 ${(Number(s.close_under)-1).toFixed(2)})</span></td>
+            <td>${esc(scoreStr)}</td>
+            <td>${resHtml}</td>
+          </tr>`;
+        }).join("");
+        lBox.innerHTML = `
+          <div class="section-box">
+            <div class="section-head">
+              <div>
+                <div class="section-title">📜 規則 (1) 1m20s 實盤推送紀錄（共 ${sigs.length} 場）</div>
+                <div class="section-sub">只記錄開波前 1 分 20 秒確認仍為 -0.50 球並推送至 Discord 嘅實戰場次</div>
+              </div>
+            </div>
+            <div style="overflow-x:auto;">
+              <table class="ledger">
+                <thead><tr><th>開波(HKT)</th><th>聯賽</th><th>對賽</th><th>盤口變動</th><th>1m20s 細水</th><th>完場比數</th><th>結算</th></tr></thead>
+                <tbody>${sTrs}</tbody>
+              </table>
             </div>
           </div>
         `;
       }
-      box.innerHTML = `
-        <div class="watch-section">
-          <div class="watch-header">
-            <div class="watch-title">👀 未來 24h S 級潛在觀察名單（${list.length} 場）</div>
-            <div class="watch-sub">初盤已達標但暫未過臨場門檻，僅供預備時間（唔好直接落注）</div>
-          </div>
-          <div class="watch-list">${rowsHtml}</div>
-        </div>
-      `;
     }
 
     function openModal(it) {
       activeItem = it;
-      showAllHistory = false;
-      renderModalContent();
-      document.getElementById("modalBackdrop").classList.add("open");
-    }
-
-    function renderModalContent() {
-      const it = activeItem;
-      if (!it) return;
-      const mktBadge = it.market === "AH"
-        ? '<span class="badge badge-ah">亞洲讓球 AH</span>'
-        : '<span class="badge badge-ou">入球大細 O/U</span>';
-
-      const closeLineHtml = it.close_odds_str
-        ? `<div>${it.shift_direction === "WITH" ? "原盤（" + esc(it.open_line_str) + "）現價" : "現盤"}：<span class="detail-strong">${esc(it.close_odds_str)}</span>（${esc(it.move_tag)}）</div>`
-        : `<div>現盤：暫未有最新水位</div>`;
-      const lateWarnHtml = it.late_warning_text
-        ? `<div style="margin-top:6px;padding:7px 10px;border-radius:8px;background:rgba(245,158,11,0.14);border:1px solid rgba(245,158,11,0.35);color:#fbbf24;font-weight:700;">${esc(it.late_warning_text)}</div>`
-        : "";
-      const hkjcBoxHtml = it.hkjc_quote
-        ? `<div style="margin-top:6px;padding:7px 10px;border-radius:8px;background:${it.hkjc_quote.exact_line_match && it.hkjc_quote.passes_min_odds ? 'rgba(34,197,94,0.12);border:1px solid rgba(34,197,94,0.35);color:#4ade80' : 'rgba(245,158,11,0.14);border:1px solid rgba(245,158,11,0.35);color:#fbbf24'};font-weight:700;">${esc(it.hkjc_quote.detail_text)}</div>`
-        : "";
-      const opLagHtml = it.op_lag_warning
-        ? `<div style="margin-top:6px;padding:7px 10px;border-radius:8px;background:rgba(239,68,68,0.14);border:1px solid rgba(239,68,68,0.45);color:#f87171;font-weight:700;">${esc(it.op_lag_warning)}</div>`
-        : "";
-
-      const starList = (it.history || []).filter(h => h.is_closest);
-      const shownHist = showAllHistory ? (it.history || []) : (starList.length > 0 ? starList : (it.history || []));
-      const histHtml = shownHist.length === 0
-        ? '<div class="hist-sub">暫無歷史尾盤對照數據</div>'
-        : shownHist.map(h => `
-            <div class="hist-item ${h.is_closest ? "star" : ""}">
-              <div>${h.is_closest ? "⭐ " : "• "}<code>${esc(h.match_date)}</code> <strong>${esc(h.home_zh)} ${h.home_score}-${h.away_score} ${esc(h.away_zh)}</strong>${it.market === "OU" ? "（" + h.total_goals + "球）" : ""}</div>
-              <div class="hist-sub">${esc(h.move_label)} → ${esc(h.outcome_prefix)} <strong>${esc(h.outcome)}</strong></div>
-            </div>
-          `).join("");
-
-      const toggleBtnText = showAllHistory
-        ? "只睇 ⭐ 最似走勢（" + starList.length + " 場）"
-        : "顯示全部同初盤歷史（" + (it.history || []).length + " 場）";
-
-      const alRows = (it.asian_lines || []).map(l => {
-        const tags = (l.is_close_main ? '<span class="al-tag al-tag-main">現主盤</span>' : '') + (l.is_open_main ? '<span class="al-tag al-tag-open">初盤</span>' : '');
-        return `<tr class="${l.is_close_main ? 'al-main' : ''}"><td>${esc(l.line_str)}${tags}</td><td><strong>${esc(l.close_a)}</strong> <span style="color:var(--muted);font-weight:400;">(初 ${esc(l.open_a)})</span></td><td><strong>${esc(l.close_b)}</strong> <span style="color:var(--muted);font-weight:400;">(初 ${esc(l.open_b)})</span></td></tr>`;
-      }).join("");
-      const alHeaderA = it.market === "AH" ? "主隊 " + esc(it.home_zh) : "大球 Over";
-      const alHeaderB = it.market === "AH" ? "客隊 " + esc(it.away_zh) : "細球 Under";
-      const alBoxHtml = alRows
-        ? `<div class="detail-box">
-            <h3>🟢 Bet365 Asian Lines 即時全線盤口（每 15 分鐘同步）</h3>
-            <table class="al-table">
-              <thead><tr><th>盤口</th><th>${alHeaderA}</th><th>${alHeaderB}</th></tr></thead>
-              <tbody>${alRows}</tbody>
-            </table>
-          </div>`
-        : "";
+      const histHtml = (it.history || []).length === 0
+        ? '<div style="color:var(--muted)">暫無歷史同類紀錄</div>'
+        : (it.history || []).slice(0, 20).map(h => {
+            const c = h.profit > 0 ? "#4ade80" : (h.profit < 0 ? "#f87171" : "#cbd5e1");
+            return `<div class="hist-item ${h.is_same_pair ? 'star' : ''}">
+              <div>${h.is_same_pair ? '⭐ ' : '• '}<code>${esc(h.match_date)}</code> [${esc(h.season)}] <strong>${esc(h.home_zh)} ${h.home_score}-${h.away_score} ${esc(h.away_zh)}</strong>（共 ${h.total_goals} 球）</div>
+              <div style="color:var(--muted);margin-top:2px;">${esc(h.move_label)} → 買細 <strong style="color:${c}">${esc(h.outcome_zh)} (${h.profit>=0?'+':''}${Number(h.profit).toFixed(2)}u)</strong></div>
+            </div>`;
+          }).join("");
 
       document.getElementById("modalBody").innerHTML = `
-        <div class="modal-header">
-          <div style="display:flex;gap:8px;flex-wrap:wrap;align-items:center;">
-            ${mktBadge}
-            <span class="badge badge-league">${esc(it.league_name)}</span>
-            ${it.cup_week_label ? '<span class="badge badge-rise">' + esc(it.cup_week_label) + '</span>' : ""}
-          </div>
-          <div class="modal-title">${esc(it.home_zh)} vs ${esc(it.away_zh)}</div>
-          <div class="modal-meta">🕒 開賽時間：${esc(it.kickoff_hkt)} HKT（${esc(formatCountdown(it.kickoff_unix))}）</div>
+        <div>
+          <span class="badge badge-ou">規則 (1) · 向細順轉剛好 2 格</span>
+          <span class="badge badge-league">${esc(it.league_name)}</span>
         </div>
+        <div class="modal-title">${esc(it.home_zh)} vs ${esc(it.away_zh)}</div>
+        <div class="modal-meta">🕒 開波時間：${esc(it.kickoff_hkt)} HKT（${esc(formatCountdown(it.kickoff_unix))}）</div>
 
-        <div class="direction-box">
-          <div class="lbl">🎯 觸發方向</div>
-          <div class="val">${esc(it.direction_label)}</div>
-        </div>
-
-        <div class="detail-box">
-          <h3>${esc(it.stats_title)}</h3>
-          <div class="detail-lines">
-            <div>初盤勝率：<span class="detail-strong">${it.win_rate_pct.toFixed(1)}%</span>（樣本 <span class="detail-strong">${it.sample_size}</span> 場）</div>
-            <div>戰績：${esc(it.record_text)}</div>
-          </div>
-          <div class="progress-bar"><div class="progress-fill" style="width:${Math.min(100, it.win_rate_pct)}%"></div></div>
+        <div class="detail-box" style="border-color:rgba(34,197,94,0.45);">
+          <h3 style="color:#4ade80;">🎯 買入方向：${esc(it.direction_label)}</h3>
+          <div>• <strong>球探 Bet365 初盤</strong>：<code>${esc(it.open_line_str)}</code>（${esc(it.open_odds_str)}）${it.open_time ? ' <span style="color:var(--muted)">[' + esc(it.open_time) + ']</span>' : ''}</div>
+          <div>• <strong>球探 Bet365 現盤</strong>：<code>${esc(it.close_line_str)}</code>（${esc(it.close_odds_str)}，細水港賠 <strong>${esc(it.close_under_hk)}</strong>）${it.close_time ? ' <span style="color:var(--muted)">[' + esc(it.close_time) + ']</span>' : ''}</div>
+          ${it.first_hit_at ? '<div>• <strong>首次跌夠 2 格時間</strong>：' + esc(it.first_hit_at) + ' HKT</div>' : ''}
         </div>
 
         <div class="detail-box">
-          <h3>${esc(it.movement_title)}</h3>
-          <div class="detail-lines">
-            <div>${esc(it.line_summary)}</div>
-            <div>初盤：<span class="detail-strong">${esc(it.open_odds_str)}</span></div>
-            ${closeLineHtml}
-            ${hkjcBoxHtml}
-            ${opLagHtml}
-            ${lateWarnHtml}
-          </div>
+          <h3>📊 同聯賽 4 季（2023–2027）大細跌剛好 2 格歷史參考（最近 ${it.hist_n} 場）</h3>
+          <div style="margin-bottom:8px;">歷史買細表現：<strong>${it.hist_roi_pct >= 0 ? '+' : ''}${it.hist_roi_pct}% ROI</strong> ｜ ${esc(it.hist_record_text)}</div>
+          <div>${histHtml}</div>
         </div>
 
-        ${alBoxHtml}
-
-        <div class="detail-box">
-          <div class="hist-controls">
-            <h3 style="margin:0;">⭐ 同聯賽歷史相同初盤（最似走勢）</h3>
-            ${(it.history || []).length > starList.length ? '<button class="btn" id="toggleHistBtn" style="padding:5px 10px;font-size:0.78rem;">' + esc(toggleBtnText) + '</button>' : ""}
-          </div>
-          ${histHtml}
-        </div>
-
-        <div class="modal-footer" style="flex-wrap:wrap;gap:8px;">
-          <div style="display:flex;gap:10px;flex-wrap:wrap;align-items:center;">
-            <a class="b365-btn" id="openBet365Btn" href="https://www.bet365.com/#/AX/K%5E${encodeURIComponent(it.bet365_query || it.home_en || '')}/" target="_blank" rel="noopener">🟢 開啟 Bet365 賠率頁 ↗</a>
-            <a class="ext-link" href="${esc(it.oddsportal_url)}" target="_blank" rel="noopener">🔗 OddsPortal 賠率頁 ↗</a>
+        <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:10px;margin-top:14px;">
+          <div style="display:flex;gap:10px;flex-wrap:wrap;">
+            <a class="b365-btn" href="https://www.bet365.com/#/AX/K%5E${encodeURIComponent(it.bet365_query || '')}/" target="_blank" rel="noopener">🟢 開啟 Bet365 ↗</a>
+            <a class="titan-btn" href="${esc(it.titan_url)}" target="_blank" rel="noopener">📊 球探 Bet365 大細變盤表 ↗</a>
           </div>
           <button class="btn" id="modalDoneBtn">關閉</button>
         </div>
       `;
-
-      const b365Btn = document.getElementById("openBet365Btn");
-      if (b365Btn) {
-        b365Btn.addEventListener("click", () => {
-          const query = it.bet365_query || it.home_en || "";
-          try { navigator.clipboard.writeText(query); } catch {}
-        });
-      }
-
-      const toggleBtn = document.getElementById("toggleHistBtn");
-      if (toggleBtn) {
-        toggleBtn.addEventListener("click", () => {
-          showAllHistory = !showAllHistory;
-          renderModalContent();
-        });
-      }
-      document.getElementById("modalDoneBtn").addEventListener("click", closeModal);
+      document.getElementById("modalDoneBtn")?.addEventListener("click", closeModal);
+      document.getElementById("modalBackdrop").classList.add("open");
     }
 
     function closeModal() {
@@ -941,19 +495,18 @@
     }
 
     let refreshPollTimer = null;
-
     function updateRefreshBanner(st) {
       const banner = document.getElementById("refreshBanner");
       const btn = document.getElementById("refreshBtn");
       if (!st) return;
       if (st.running) {
         btn.disabled = true;
-        btn.textContent = "⏳ 重抓中...";
+        btn.textContent = "⏳ 球探同步中...";
         banner.style.display = "block";
-        banner.textContent = "⏳ " + (st.message || "正從 OddsPortal 即時重抓未來 24 小時賠率...");
+        banner.textContent = "⏳ " + (st.message || "正在從球探更新...");
       } else {
         btn.disabled = false;
-        btn.textContent = "🔄 即時重抓 24h 賠率";
+        btn.textContent = "🔄 即時重抓球探 24h";
         if (st.message) {
           banner.style.display = "block";
           banner.textContent = st.message;
@@ -982,113 +535,66 @@
             }
           } catch {}
         }, 1800);
-      } catch (e) {
+      } catch {
         btn.disabled = false;
-        btn.textContent = "🔄 即時重抓 24h 賠率";
+        btn.textContent = "🔄 即時重抓球探 24h";
       }
-    }
-
-    function shortLeagueName(name) {
-      return String(name || "").split(" ")[0] || name || "";
-    }
-    function shortKoDateTime(hkt) {
-      const parts = String(hkt || "").split(" ");
-      if (parts.length < 2) return String(hkt || "");
-      const d = parts[0].split("-");
-      const md = d.length === 3 ? d[1] + "/" + d[2] : parts[0];
-      return md + " " + parts[1];
-    }
-    function tierClass(tier) {
-      return tier === "S" ? "tier-s" : tier === "A" ? "tier-a" : "tier-c";
-    }
-    function jumpToMatchCard(id) {
-      let card = document.getElementById("card-" + id);
-      if (!card) {
-        currentMarket = "ALL";
-        document.getElementById("marketTabs").querySelectorAll(".tab").forEach(b => {
-          b.classList.toggle("active", b.dataset.market === "ALL");
-        });
-        document.getElementById("leagueFilter").value = "ALL";
-        document.getElementById("searchInput").value = "";
-        document.getElementById("onlyActiveMove").checked = false;
-        renderList();
-        card = document.getElementById("card-" + id);
-      }
-      if (!card) return;
-      card.scrollIntoView({ behavior: "smooth", block: "start" });
-      card.classList.remove("jump-highlight");
-      void card.offsetWidth;
-      card.classList.add("jump-highlight");
-      setTimeout(() => card.classList.remove("jump-highlight"), 2200);
     }
 
     async function loadData() {
       try {
         const res = await fetch("./data.json?t=" + Date.now(), { cache: "no-store" });
         allData = await res.json();
+        const s = allData.summary;
         document.getElementById("clock").textContent = "更新於 " + allData.updated_at_hkt + " HKT";
-        document.getElementById("kpiTotal").textContent = allData.summary.total_alerts;
-        document.getElementById("kpiUnique").textContent = "涵蓋 " + allData.summary.unique_matches + " 場獨立賽事";
-        document.getElementById("kpiAh").textContent = allData.summary.ah_count;
-        document.getElementById("kpiOu").textContent = allData.summary.ou_count;
-        const ahItems = (allData.items || []).filter(x => x.market === "AH");
-        const ouItems = (allData.items || []).filter(x => x.market === "OU");
-        document.getElementById("kpiAhTags").innerHTML = ahItems.length
-          ? "（" + ahItems.map(x => {
-              const dt = shortKoDateTime(x.kickoff_hkt);
-              return '<a href="#card-' + esc(x.id) + '" class="kpi-tag-link ' + tierClass(x.stake_tier) + '" data-jump-id="' + esc(x.id) + '">' + esc((dt ? dt + " " : "") + shortLeagueName(x.league_name)) + "</a>";
-            }).join("、") + "）"
-          : "";
-        document.getElementById("kpiOuTags").innerHTML = ouItems.length
-          ? "（" + ouItems.map(x => {
-              const dt = shortKoDateTime(x.kickoff_hkt);
-              return '<a href="#card-' + esc(x.id) + '" class="kpi-tag-link ' + tierClass(x.stake_tier) + '" data-jump-id="' + esc(x.id) + '">' + esc((dt ? dt + " " : "") + shortLeagueName(x.league_name) + (x.alert_side === "UNDER" ? "細球" : "大球")) + "</a>";
-            }).join("、") + "）"
+        document.getElementById("kpiTotal").textContent = s.total_alerts;
+        document.getElementById("kpiTags").innerHTML = (allData.items || []).length
+          ? "（" + allData.items.map(x => '<a class="kpi-tag-link" data-jump="' + esc(x.id) + '">' + esc(shortKoDateTime(x.kickoff_hkt) + " " + shortLeagueName(x.league_name) + "細") + "</a>").join("、") + "）"
           : "";
         document.querySelectorAll(".kpi-tag-link").forEach(el => {
           el.addEventListener("click", (e) => {
             e.preventDefault();
-            e.stopPropagation();
-            jumpToMatchCard(el.dataset.jumpId);
+            jumpToCard(el.dataset.jump);
           });
         });
-        document.getElementById("kpiShifted").textContent = allData.summary.watchlist_count ?? 0;
-        document.getElementById("kpiHist").textContent = "僅計 S 級待達標｜樣本庫 " + allData.summary.total_finished_db.toLocaleString() + " 場";
+
+        document.getElementById("kpiWatch").textContent = s.watch_1step_count;
+        document.getElementById("kpiWatchSub").textContent = "差 1 格 (-0.25球)｜未來 24h 共 " + s.upcoming_24h_total + " 場賽程";
+
+        if (s.live_settled > 0) {
+          const sign = s.live_net_units >= 0 ? "+" : "";
+          document.getElementById("kpiLive").textContent = sign + s.live_net_units.toFixed(2) + "u";
+          document.getElementById("kpiLiveSub").textContent = `已結算 ${s.live_settled} 場（${s.live_wins}贏/${s.live_losses}輸/${s.live_pushes}走 · ROI ${sign}${s.live_roi_pct}%）`;
+        } else {
+          document.getElementById("kpiLive").textContent = s.live_signals_total + " 場";
+          document.getElementById("kpiLiveSub").textContent = "新規則 (1) 實盤追蹤中（待首場完場結算）";
+        }
+
+        document.getElementById("kpiDb").textContent = s.total_finished_db.toLocaleString();
+        document.getElementById("kpiDbSub").textContent = "4 季完場庫（含 " + s.hist_rule1_total + " 場規則 1 歷史樣本）";
+
         // static mode
 
         const sel = document.getElementById("leagueFilter");
         const prev = sel.value;
-        sel.innerHTML = '<option value="ALL">全部 19 聯賽</option>' +
-          allData.leagues.map(l => '<option value="' + esc(l.key) + '">' + esc(l.name) + '</option>').join("");
+        sel.innerHTML = '<option value="ALL">全部 9 大聯賽</option>' +
+          (allData.leagues || []).map(l => '<option value="' + esc(l.key) + '">' + esc(l.name) + '</option>').join("");
         sel.value = prev || "ALL";
 
-        renderList();
-        if (activeItem) {
-          const fresh = allData.items.find(x => x.id === activeItem.id);
-          if (fresh) { activeItem = fresh; renderModalContent(); }
-        }
+        renderAll();
       } catch (e) {
         document.getElementById("matchContainer").innerHTML = '<div class="empty">讀取資料失敗：' + esc(e) + '</div>';
       }
     }
 
     document.getElementById("refreshBtn").addEventListener("click", async () => { const b = document.getElementById("refreshBtn"); b.disabled = true; b.textContent = "⏳ 讀取中..."; await loadData(); b.disabled = false; b.textContent = "🔄 重新整理最新數據"; });
-    document.getElementById("leagueFilter").addEventListener("change", renderList);
-    document.getElementById("searchInput").addEventListener("input", renderList);
-    document.getElementById("onlyActiveMove").addEventListener("change", renderList);
+    document.getElementById("leagueFilter").addEventListener("change", renderAll);
+    document.getElementById("searchInput").addEventListener("input", renderAll);
     document.getElementById("modalClose").addEventListener("click", closeModal);
     document.getElementById("modalBackdrop").addEventListener("click", (e) => {
       if (e.target.id === "modalBackdrop") closeModal();
     });
     document.addEventListener("keydown", (e) => { if (e.key === "Escape") closeModal(); });
-    document.getElementById("marketTabs").querySelectorAll(".tab").forEach(btn => {
-      btn.addEventListener("click", () => {
-        document.getElementById("marketTabs").querySelectorAll(".tab").forEach(b => b.classList.remove("active"));
-        btn.classList.add("active");
-        currentMarket = btn.dataset.market;
-        renderList();
-      });
-    });
 
     loadData();
     setInterval(loadData, 60000);
