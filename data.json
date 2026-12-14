@@ -1,6 +1,6 @@
 {
-  "updated_at_hkt": "2026-12-14 03:59",
-  "now_unix": 1797191983,
+  "updated_at_hkt": "2026-12-14 10:00",
+  "now_unix": 1797213647,
   "season": "2026-27",
   "leagues": [
     {
@@ -85,7 +85,7 @@
     "unique_matches": 1,
     "ah_count": 1,
     "ou_count": 0,
-    "watchlist_count": 3,
+    "watchlist_count": 4,
     "shifted_48h_excluded": 7,
     "total_finished_db": 3194
   },
@@ -247,27 +247,6 @@
   ],
   "watchlist": [
     {
-      "id": "W_AH_WKsSOyMM",
-      "market": "AH",
-      "league": "laliga2",
-      "league_name": "西乙 LaLiga2",
-      "home_zh": "華拉度列",
-      "away_zh": "特內里費",
-      "home_en": "Valladolid",
-      "away_en": "Tenerife",
-      "kickoff_unix": 1797192000,
-      "kickoff_hkt": "2026-12-14 04:00",
-      "direction_label": "客隊 特內里費 (+0.75)",
-      "win_rate_pct": 75,
-      "sample_size": 4,
-      "open_line_str": "-0.5",
-      "close_line_str": "-0.75",
-      "open_odds_str": "2.03 / 1.78",
-      "close_odds_str": "2.03 / 1.78",
-      "status_text": "⛔ 逆方向轉盤（已排除）",
-      "cup_week_label": null
-    },
-    {
       "id": "W_OU_fBf70i1D",
       "market": "OU",
       "league": "liga_mx",
@@ -307,6 +286,48 @@
       "open_odds_str": "1.91 / 1.80",
       "close_odds_str": "1.83 / 1.83",
       "status_text": "⛔ 大小球半格尾盤（3.5 球易抓歐盤失真，已自動過濾）",
+      "cup_week_label": null
+    },
+    {
+      "id": "W_OU_4O8BPDqL",
+      "market": "OU",
+      "league": "la_liga",
+      "league_name": "西甲 La Liga",
+      "home_zh": "愛斯賓奴",
+      "away_zh": "切爾達",
+      "home_en": "Espanyol",
+      "away_en": "Celta Vigo",
+      "kickoff_unix": 1797278400,
+      "kickoff_hkt": "2026-12-15 04:00",
+      "direction_label": "細球 Under 2.25",
+      "win_rate_pct": 71.4,
+      "sample_size": 14,
+      "open_line_str": "2.5球",
+      "close_line_str": "2.25球",
+      "open_odds_str": "2.00 / 1.80",
+      "close_odds_str": "1.85 / 2.00",
+      "status_text": "⛔ 大細順轉盤新主盤高水（2.00 > 1.95，已排除）",
+      "cup_week_label": null
+    },
+    {
+      "id": "W_OU_YcmJRJHO",
+      "market": "OU",
+      "league": "premier_league",
+      "league_name": "英超 Premier League",
+      "home_zh": "侯城",
+      "away_zh": "熱刺",
+      "home_en": "Hull",
+      "away_en": "Tottenham",
+      "kickoff_unix": 1797278400,
+      "kickoff_hkt": "2026-12-15 04:00",
+      "direction_label": "細球 Under 2.5",
+      "win_rate_pct": 76.9,
+      "sample_size": 8,
+      "open_line_str": "2.75球",
+      "close_line_str": "2.5球",
+      "open_odds_str": "1.85 / 2.00",
+      "close_odds_str": "1.80 / 2.00",
+      "status_text": "⛔ 大小球半格尾盤（2.5 球易抓歐盤失真，已自動過濾）",
       "cup_week_label": null
     }
   ]
