@@ -1,6 +1,6 @@
 {
-  "updated_at_hkt": "2026-12-14 18:50",
-  "now_unix": 1797245411,
+  "updated_at_hkt": "2026-12-14 19:03",
+  "now_unix": 1797246219,
   "leagues": [
     {
       "key": "premier_league",
@@ -676,9 +676,9 @@
       "open_line_str": "2.5/3球",
       "close_line_str": "2.5球",
       "open_odds_str": "大 1.85 / 細 2.00",
-      "close_odds_str": "大 1.98 / 細 1.88",
-      "close_under_dec": 1.88,
-      "close_under_hk": "0.88",
+      "close_odds_str": "大 1.95 / 細 1.90",
+      "close_under_dec": 1.9,
+      "close_under_hk": "0.90",
       "hkjc_target_badge": "⛔ 馬會 FB0467 無同盤（僅開 2.5細 @ 1.92 · 唔好落）",
       "titan_url": "https://vip.titan007.com/changeDetail/overunder.aspx?id=3003994&companyID=8&l=0"
     }
@@ -745,9 +745,9 @@
       "open_line_str": "2.5/3球",
       "close_line_str": "2.5球",
       "open_odds_str": "大 1.85 / 細 2.00",
-      "close_odds_str": "大 1.98 / 細 1.88",
-      "close_under_dec": 1.88,
-      "close_under_hk": "0.88",
+      "close_odds_str": "大 1.95 / 細 1.90",
+      "close_under_dec": 1.9,
+      "close_under_hk": "0.90",
       "b365_ge_188": true,
       "hkjc_badge": "🇭🇰 馬會 FB0467 同盤 2.5細 @ 1.92 ✅",
       "hkjc_action": "BET",
