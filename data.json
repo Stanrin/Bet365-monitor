@@ -1,6 +1,6 @@
 {
-  "updated_at_hkt": "2026-12-14 13:34",
-  "now_unix": 1797226475,
+  "updated_at_hkt": "2026-12-14 18:07",
+  "now_unix": 1797242849,
   "leagues": [
     {
       "key": "premier_league",
@@ -23,12 +23,12 @@
       "name": "法甲 Ligue 1"
     },
     {
-      "key": "liga_portugal",
-      "name": "葡超 Liga Portugal"
-    },
-    {
       "key": "championship",
       "name": "英冠 Championship"
+    },
+    {
+      "key": "liga_portugal",
+      "name": "葡超 Liga Portugal"
     },
     {
       "key": "scottish_prem",
@@ -52,7 +52,16 @@
     "live_pushes": 0,
     "live_losses": 0,
     "live_net_units": 0,
-    "live_roi_pct": null
+    "live_roi_pct": null,
+    "obs188_total": 0,
+    "obs188_settled": 0,
+    "obs188_net_units": 0,
+    "obs188_roi_pct": null,
+    "hkjc_bet_total": 0,
+    "hkjc_bet_settled": 0,
+    "hkjc_bet_net_units": 0,
+    "hkjc_bet_roi_pct": null,
+    "hkjc_skip_no_line": 0
   },
   "items": [
     {
@@ -72,12 +81,53 @@
       "open_line_str": "3/3.5球",
       "close_line_str": "2.5/3球",
       "open_odds_str": "大 1.93 / 細 1.93",
-      "close_odds_str": "大 1.95 / 細 1.90",
+      "close_odds_str": "大 1.93 / 細 1.93",
       "open_time": "11-29 23:43",
-      "close_time": "12-14 13:16",
+      "close_time": "12-14 17:09",
       "first_hit_at": "2026-12-14 13:34",
-      "close_under_dec": 1.9,
-      "close_under_hk": "0.90",
+      "close_under_dec": 1.93,
+      "close_under_hk": "0.93",
+      "b365_ge_188": true,
+      "hkjc": {
+        "found_match": true,
+        "hkjc_id": "50081812",
+        "front_end_id": "FB0512",
+        "same_line": true,
+        "hkjc_line": 2.75,
+        "hkjc_line_str": "2.5/3球",
+        "hkjc_under_odds": 1.92,
+        "hkjc_over_odds": 1.78,
+        "odds_ge_180": true,
+        "action": "BET",
+        "badge_text": "🇭🇰 馬會 FB0512 同盤 2.5/3細 @ 1.92 ✅",
+        "detail_text": "🇭🇰 馬會即時（FB0512）：**同盤 2.5/3球 細 @ 1.92**（✅ 已開同一條盤且 ≥ 1.80）",
+        "all_lines": [
+          {
+            "condition": "2.5",
+            "line": 2.5,
+            "main": true,
+            "status": "AVAILABLE",
+            "over": 1.61,
+            "under": 2.17
+          },
+          {
+            "condition": "2.5/3.0",
+            "line": 2.75,
+            "main": false,
+            "status": "AVAILABLE",
+            "over": 1.78,
+            "under": 1.92
+          },
+          {
+            "condition": "3.5",
+            "line": 3.5,
+            "main": false,
+            "status": "AVAILABLE",
+            "over": 2.62,
+            "under": 1.42
+          }
+        ]
+      },
       "hist_n": 40,
       "hist_roi_pct": 19.5,
       "hist_record_text": "贏 22 ｜ 贏半 3 ｜ 走 0 ｜ 輸半 1 ｜ 輸 14（淨利 +7.8u）",
@@ -629,6 +679,7 @@
       "close_odds_str": "大 1.98 / 細 1.88",
       "close_under_dec": 1.88,
       "close_under_hk": "0.88",
+      "hkjc_target_badge": "⛔ 馬會 FB0467 無同盤（僅開 2.5細 @ 1.92 · 唔好落）",
       "titan_url": "https://vip.titan007.com/changeDetail/overunder.aspx?id=3003994&companyID=8&l=0"
     }
   ],
@@ -644,13 +695,16 @@
       "home_en": "Atalanta",
       "away_en": "Genoa",
       "has_ou": true,
-      "diff_cents": 0,
+      "diff_cents": 25,
       "open_line_str": "2.5/3球",
-      "close_line_str": "2.5/3球",
+      "close_line_str": "3球",
       "open_odds_str": "大 1.90 / 細 1.95",
-      "close_odds_str": "大 1.90 / 細 1.95",
-      "close_under_dec": 1.95,
-      "close_under_hk": "0.95",
+      "close_odds_str": "大 2.03 / 細 1.78",
+      "close_under_dec": 1.78,
+      "close_under_hk": "0.78",
+      "b365_ge_188": false,
+      "hkjc_badge": "⛔ 馬會 FB0543 無同盤（僅開 2.5細 @ 2.19 · 唔好落）",
+      "hkjc_action": "SKIP_NO_LINE",
       "titan_url": "https://vip.titan007.com/changeDetail/overunder.aspx?id=2993895&companyID=8&l=0"
     },
     {
@@ -668,9 +722,12 @@
       "open_line_str": "3/3.5球",
       "close_line_str": "2.5/3球",
       "open_odds_str": "大 1.93 / 細 1.93",
-      "close_odds_str": "大 1.95 / 細 1.90",
-      "close_under_dec": 1.9,
-      "close_under_hk": "0.90",
+      "close_odds_str": "大 1.93 / 細 1.93",
+      "close_under_dec": 1.93,
+      "close_under_hk": "0.93",
+      "b365_ge_188": true,
+      "hkjc_badge": "🇭🇰 馬會 FB0512 同盤 2.5/3細 @ 1.92 ✅",
+      "hkjc_action": "BET",
       "titan_url": "https://vip.titan007.com/changeDetail/overunder.aspx?id=2993899&companyID=8&l=0"
     },
     {
@@ -691,6 +748,9 @@
       "close_odds_str": "大 1.98 / 細 1.88",
       "close_under_dec": 1.88,
       "close_under_hk": "0.88",
+      "b365_ge_188": true,
+      "hkjc_badge": "🇭🇰 馬會 FB0467 同盤 2.5細 @ 1.92 ✅",
+      "hkjc_action": "BET",
       "titan_url": "https://vip.titan007.com/changeDetail/overunder.aspx?id=3003994&companyID=8&l=0"
     },
     {
@@ -708,9 +768,12 @@
       "open_line_str": "2/2.5球",
       "close_line_str": "2/2.5球",
       "open_odds_str": "大 1.80 / 細 2.05",
-      "close_odds_str": "大 1.90 / 細 1.95",
-      "close_under_dec": 1.95,
-      "close_under_hk": "0.95",
+      "close_odds_str": "大 1.93 / 細 1.93",
+      "close_under_dec": 1.93,
+      "close_under_hk": "0.93",
+      "b365_ge_188": true,
+      "hkjc_badge": "🇭🇰 馬會 FB0510 同盤 2/2.5細 @ 1.86 ✅",
+      "hkjc_action": "BET",
       "titan_url": "https://vip.titan007.com/changeDetail/overunder.aspx?id=3013796&companyID=8&l=0"
     },
     {
@@ -728,9 +791,12 @@
       "open_line_str": "3球",
       "close_line_str": "3/3.5球",
       "open_odds_str": "大 1.83 / 細 2.03",
-      "close_odds_str": "大 2.00 / 細 1.85",
-      "close_under_dec": 1.85,
-      "close_under_hk": "0.85",
+      "close_odds_str": "大 1.95 / 細 1.90",
+      "close_under_dec": 1.9,
+      "close_under_hk": "0.90",
+      "b365_ge_188": true,
+      "hkjc_badge": "🇭🇰 馬會 FB0544 同盤 3/3.5細 @ 1.77 ⚠️ (<1.80)",
+      "hkjc_action": "LOW_ODDS",
       "titan_url": "https://vip.titan007.com/changeDetail/overunder.aspx?id=3023549&companyID=8&l=0"
     }
   ],
