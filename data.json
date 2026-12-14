@@ -1,6 +1,6 @@
 {
-  "updated_at_hkt": "2026-12-14 20:48",
-  "now_unix": 1797252521,
+  "updated_at_hkt": "2026-12-14 21:03",
+  "now_unix": 1797253417,
   "leagues": [
     {
       "key": "premier_league",
@@ -83,7 +83,7 @@
       "open_odds_str": "大 1.93 / 細 1.93",
       "close_odds_str": "大 1.88 / 細 1.98",
       "open_time": "11-29 23:43",
-      "close_time": "12-14 20:14",
+      "close_time": "12-14 20:58",
       "first_hit_at": "2026-12-14 13:34",
       "close_under_dec": 1.98,
       "close_under_hk": "0.98",
@@ -695,14 +695,14 @@
       "home_en": "Atalanta",
       "away_en": "Genoa",
       "has_ou": true,
-      "diff_cents": 25,
+      "diff_cents": 0,
       "open_line_str": "2.5/3球",
-      "close_line_str": "3球",
+      "close_line_str": "2.5/3球",
       "open_odds_str": "大 1.90 / 細 1.95",
-      "close_odds_str": "大 2.05 / 細 1.80",
-      "close_under_dec": 1.8,
-      "close_under_hk": "0.80",
-      "b365_ge_188": false,
+      "close_odds_str": "大 1.80 / 細 2.05",
+      "close_under_dec": 2.05,
+      "close_under_hk": "1.05",
+      "b365_ge_188": true,
       "hkjc_badge": "⛔ 馬會 FB0543 無同盤（僅開 2.5細 @ 2.25 · 唔好落）",
       "hkjc_action": "SKIP_NO_LINE",
       "titan_url": "https://vip.titan007.com/changeDetail/overunder.aspx?id=2993895&companyID=8&l=0"
