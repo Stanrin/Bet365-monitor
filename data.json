@@ -1,6 +1,6 @@
 {
-  "updated_at_hkt": "2026-12-14 18:41",
-  "now_unix": 1797244872,
+  "updated_at_hkt": "2026-12-14 18:50",
+  "now_unix": 1797245411,
   "leagues": [
     {
       "key": "premier_league",
@@ -81,12 +81,12 @@
       "open_line_str": "3/3.5球",
       "close_line_str": "2.5/3球",
       "open_odds_str": "大 1.93 / 細 1.93",
-      "close_odds_str": "大 1.90 / 細 1.95",
+      "close_odds_str": "大 1.88 / 細 1.98",
       "open_time": "11-29 23:43",
-      "close_time": "12-14 18:39",
+      "close_time": "12-14 18:43",
       "first_hit_at": "2026-12-14 13:34",
-      "close_under_dec": 1.95,
-      "close_under_hk": "0.95",
+      "close_under_dec": 1.98,
+      "close_under_hk": "0.98",
       "b365_ge_188": true,
       "hkjc": {
         "found_match": true,
@@ -722,9 +722,9 @@
       "open_line_str": "3/3.5球",
       "close_line_str": "2.5/3球",
       "open_odds_str": "大 1.93 / 細 1.93",
-      "close_odds_str": "大 1.90 / 細 1.95",
-      "close_under_dec": 1.95,
-      "close_under_hk": "0.95",
+      "close_odds_str": "大 1.88 / 細 1.98",
+      "close_under_dec": 1.98,
+      "close_under_hk": "0.98",
       "b365_ge_188": true,
       "hkjc_badge": "🇭🇰 馬會 FB0512 同盤 2.5/3細 @ 1.92 ✅",
       "hkjc_action": "BET",
