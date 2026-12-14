@@ -1,6 +1,6 @@
 {
-  "updated_at_hkt": "2026-12-15 03:12",
-  "now_unix": 1797275540,
+  "updated_at_hkt": "2026-12-15 03:27",
+  "now_unix": 1797276440,
   "leagues": [
     {
       "key": "premier_league",
@@ -84,7 +84,7 @@
       "open_odds_str": "大 1.93 / 細 1.93",
       "close_odds_str": "大 1.85 / 細 2.00",
       "open_time": "11-29 23:43",
-      "close_time": "12-15 03:01",
+      "close_time": "12-15 03:16",
       "first_hit_at": "2026-12-14 13:34",
       "close_under_dec": 2,
       "close_under_hk": "1.00",
@@ -769,9 +769,9 @@
       "open_line_str": "3球",
       "close_line_str": "3/3.5球",
       "open_odds_str": "大 1.83 / 細 2.03",
-      "close_odds_str": "大 1.88 / 細 1.98",
-      "close_under_dec": 1.98,
-      "close_under_hk": "0.98",
+      "close_odds_str": "大 1.98 / 細 1.88",
+      "close_under_dec": 1.88,
+      "close_under_hk": "0.88",
       "b365_ge_188": true,
       "hkjc_badge": "🇭🇰 馬會 FB0544 同盤 3/3.5細 @ 1.88 ✅",
       "hkjc_action": "BET",
