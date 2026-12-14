@@ -144,9 +144,99 @@
     .b365-btn { display: inline-flex; align-items: center; gap: 6px; padding: 8px 14px; border-radius: 9px; background: #047857; border: 1px solid #10b981; color: #facc15; font-size: 0.85rem; font-weight: 800; text-decoration: none; }
     .titan-btn { display: inline-flex; align-items: center; gap: 6px; padding: 8px 14px; border-radius: 9px; background: #1e293b; border: 1px solid #475569; color: #93c5fd; font-size: 0.85rem; font-weight: 700; text-decoration: none; }
 
+    .top-tabs {
+      display: flex;
+      gap: 10px;
+      margin-bottom: 18px;
+      background: #0e1422;
+      border: 1px solid var(--border);
+      padding: 6px;
+      border-radius: 14px;
+      flex-wrap: wrap;
+    }
+    .tab-btn {
+      flex: 1;
+      min-width: 200px;
+      background: transparent;
+      color: var(--muted);
+      border: 1px solid transparent;
+      border-radius: 10px;
+      padding: 10px 16px;
+      font-size: 0.93rem;
+      font-weight: 800;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      transition: all 0.15s ease;
+    }
+    .tab-btn:hover { color: var(--text); background: rgba(255,255,255,0.04); }
+    .tab-btn.active {
+      background: linear-gradient(135deg, #2563eb 0%, #7c3aed 100%);
+      color: #ffffff;
+      border-color: rgba(167, 139, 250, 0.55);
+      box-shadow: 0 4px 14px rgba(37, 99, 235, 0.28);
+    }
+    .tab-count {
+      background: rgba(15, 23, 42, 0.55);
+      padding: 2px 8px;
+      border-radius: 999px;
+      font-size: 0.76rem;
+      font-variant-numeric: tabular-nums;
+    }
+
+    .scope-pills { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 14px; }
+    .scope-pill {
+      background: var(--panel);
+      color: var(--muted);
+      border: 1px solid var(--border);
+      border-radius: 999px;
+      padding: 7px 14px;
+      font-size: 0.83rem;
+      font-weight: 700;
+      cursor: pointer;
+      transition: all 0.14s ease;
+    }
+    .scope-pill:hover { color: var(--text); border-color: #475569; }
+    .scope-pill.active {
+      background: rgba(167, 139, 250, 0.2);
+      color: #e9d5ff;
+      border-color: #a78bfa;
+    }
+
+    .water-tier-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 10px;
+      margin-bottom: 16px;
+    }
+    .water-tier-card {
+      background: #0e1525;
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 11px 14px;
+      font-size: 0.82rem;
+      line-height: 1.5;
+    }
+    .res-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 4px;
+      padding: 4px 10px;
+      border-radius: 8px;
+      font-weight: 800;
+      font-size: 0.81rem;
+      white-space: nowrap;
+    }
+    .res-win { background: rgba(34, 197, 94, 0.16); color: #4ade80; border: 1px solid rgba(34, 197, 94, 0.4); }
+    .res-push { background: rgba(148, 163, 184, 0.16); color: #cbd5e1; border: 1px solid rgba(148, 163, 184, 0.35); }
+    .res-loss { background: rgba(255, 77, 90, 0.15); color: #fca5a5; border: 1px solid rgba(255, 77, 90, 0.4); }
+
     @media (max-width: 640px) {
       .card { grid-template-columns: 1fr; }
       .card-right { flex-direction: row; align-items: center; justify-content: space-between; width: 100%; }
+      .tab-btn { min-width: 140px; font-size: 0.85rem; padding: 9px 10px; }
     }
   </style>
 </head>
@@ -165,6 +255,16 @@
 
     <div id="refreshBanner" style="display:none;margin-bottom:14px;padding:10px 14px;border-radius:11px;background:#13213c;border:1px solid #2b4a82;color:#cbd5e1;font-size:0.86rem;"></div>
 
+    <nav class="top-tabs" aria-label="主分頁切換">
+      <button class="tab-btn active" id="tabBtnLive" type="button">
+        📡 未來 24h 即時監察 <span class="tab-count" id="tabCountLive">0</span>
+      </button>
+      <button class="tab-btn" id="tabBtnResults" type="button">
+        📊 達標賽果與終盤紀錄 <span class="tab-count" id="tabCountResults">今季 -</span>
+      </button>
+    </nav>
+
+    <div id="tabLivePanel">
     <section class="kpi-grid">
       <div class="kpi">
         <div class="label">🎯 未來 24h 規則 (1) 達標</div>
@@ -181,10 +281,10 @@
         <div class="val" style="color:var(--purple)" id="kpiLive">-</div>
         <div class="sub" id="kpiLiveSub">凍結規則後累積實戰紀錄</div>
       </div>
-      <div class="kpi">
-        <div class="label">🗄️ 9 大聯賽 4 季球探庫</div>
+      <div class="kpi" style="cursor:pointer" onclick="switchTab('RESULTS')">
+        <div class="label">📊 達標完場賽果庫（撳入去睇）</div>
         <div class="val" style="color:var(--blue)" id="kpiDb">-</div>
-        <div class="sub" id="kpiDbSub">2023–2027 純球探 Bet365 歷史庫</div>
+        <div class="sub" id="kpiDbSub">逐場查閱輸贏、比數與終盤水位 ↗</div>
       </div>
     </section>
 
@@ -207,6 +307,50 @@
     <section id="watchlistSection"></section>
     <section id="all24hSection"></section>
     <section id="ledgerSection"></section>
+    </div>
+
+    <div id="tabResultsPanel" style="display:none;">
+      <div class="scope-pills" id="resScopePills">
+        <button type="button" class="scope-pill active" data-scope="2026-27">🔥 今季達標 (2026-27)</button>
+        <button type="button" class="scope-pill" data-scope="LIVE_ONLY">📡 1m20s 實盤推送</button>
+        <button type="button" class="scope-pill" data-scope="2025-26">2025-26 季</button>
+        <button type="button" class="scope-pill" data-scope="2024-25">2024-25 季</button>
+        <button type="button" class="scope-pill" data-scope="2023-24">2023-24 季</button>
+        <button type="button" class="scope-pill" data-scope="ALL">📚 全部 4 季總覽</button>
+      </div>
+
+      <section class="controls">
+        <select id="resLeagueFilter"><option value="ALL">全部 9 大聯賽</option></select>
+        <select id="resWaterFilter">
+          <option value="ALL">全部終盤細水</option>
+          <option value="GE_188">終盤細水 ≥ 1.88 (港 ≥ 0.88)</option>
+          <option value="LT_188">終盤細水 &lt; 1.88 (港 &lt; 0.88)</option>
+          <option value="HIGH_195">高水 ≥ 1.95 (港 ≥ 0.95)</option>
+          <option value="MID_185_194">中水 1.85 – 1.94 (港 0.85–0.94)</option>
+          <option value="LOW_185">低水 &lt; 1.85 (港 &lt; 0.85)</option>
+        </select>
+        <select id="resLineFilter">
+          <option value="ALL">全部終盤盤口</option>
+          <option value="LE_2">終盤 ≤ 2球</option>
+          <option value="EQ_225">終盤 2/2.5球 (2.25)</option>
+          <option value="EQ_250">終盤 2.5球</option>
+          <option value="EQ_275">終盤 2.5/3球 (2.75)</option>
+          <option value="EQ_300">終盤 3球</option>
+          <option value="GE_325">終盤 ≥ 3/3.5球 (3.25+)</option>
+        </select>
+        <select id="resOutcomeFilter">
+          <option value="ALL">全部輸贏賽果</option>
+          <option value="WIN">只睇贏 (贏盤 + 贏半)</option>
+          <option value="PUSH">只睇走盤</option>
+          <option value="LOSS">只睇輸 (輸盤 + 輸半)</option>
+        </select>
+        <input type="search" id="resSearchInput" placeholder="搜尋主客隊名..." />
+      </section>
+
+      <section class="kpi-grid" id="resKpiGrid"></section>
+      <section class="water-tier-grid" id="resWaterTiers"></section>
+      <section class="section-box" style="margin-top:0;" id="resTableSection"></section>
+    </div>
   </div>
 
   <div class="modal-backdrop" id="modalBackdrop">
@@ -220,6 +364,229 @@
     let allData = null;
     let activeItem = null;
     let showAll24h = false;
+    let activeTab = (location.hash === "#results") ? "RESULTS" : "LIVE";
+    let resScope = "2026-27";
+
+    function switchTab(tab) {
+      activeTab = tab === "RESULTS" ? "RESULTS" : "LIVE";
+      document.getElementById("tabLivePanel").style.display = activeTab === "LIVE" ? "block" : "none";
+      document.getElementById("tabResultsPanel").style.display = activeTab === "RESULTS" ? "block" : "none";
+      document.getElementById("tabBtnLive").classList.toggle("active", activeTab === "LIVE");
+      document.getElementById("tabBtnResults").classList.toggle("active", activeTab === "RESULTS");
+      if (activeTab === "RESULTS") {
+        history.replaceState(null, "", "#results");
+        renderResultsTab();
+      } else {
+        history.replaceState(null, "", location.pathname + location.search);
+      }
+    }
+
+    function calcStats(list) {
+      let w = 0, hw = 0, p = 0, hl = 0, l = 0, net = 0, sumU = 0, n = 0;
+      for (const r of list) {
+        if (r.is_pending) continue;
+        n++;
+        if (r.outcome === "Win") w++;
+        else if (r.outcome === "Half Win") hw++;
+        else if (r.outcome === "Push") p++;
+        else if (r.outcome === "Half Loss") hl++;
+        else l++;
+        net += Number(r.profit || 0);
+        sumU += Number(r.close_under || 0);
+      }
+      const decN = w + hw + hl + l;
+      const wr = decN > 0 ? (((w + hw) / decN) * 100).toFixed(1) : "0.0";
+      const roi = n > 0 ? ((net / n) * 100).toFixed(1) : "0.0";
+      const avgU = n > 0 ? (sumU / n) : 0;
+      return { n, w, hw, p, hl, l, net, wr, roi, avgU };
+    }
+
+    function renderResultsTab() {
+      if (!allData) return;
+      const raw = allData.rule1_results || [];
+      const lg = document.getElementById("resLeagueFilter").value;
+      const wf = document.getElementById("resWaterFilter").value;
+      const lf = document.getElementById("resLineFilter").value;
+      const of = document.getElementById("resOutcomeFilter").value;
+      const q = document.getElementById("resSearchInput").value.trim().toLowerCase();
+
+      // Base scope filter (for water-tier comparison before water dropdown narrows it)
+      const scopeFiltered = raw.filter(r => {
+        if (resScope === "LIVE_ONLY" && !r.is_live_signal) return false;
+        if (resScope !== "ALL" && resScope !== "LIVE_ONLY" && r.season_group !== resScope) return false;
+        if (lg !== "ALL" && r.league !== lg) return false;
+        if (lf !== "ALL") {
+          const cl = Number(r.close_line);
+          if (lf === "LE_2" && !(cl <= 2.001)) return false;
+          if (lf === "EQ_225" && Math.abs(cl - 2.25) > 0.01) return false;
+          if (lf === "EQ_250" && Math.abs(cl - 2.50) > 0.01) return false;
+          if (lf === "EQ_275" && Math.abs(cl - 2.75) > 0.01) return false;
+          if (lf === "EQ_300" && Math.abs(cl - 3.00) > 0.01) return false;
+          if (lf === "GE_325" && !(cl >= 3.24)) return false;
+        }
+        if (q) {
+          const hay = ((r.home_zh || "") + " " + (r.away_zh || "") + " " + (r.home_en || "") + " " + (r.away_en || "") + " " + (r.league_name || "")).toLowerCase();
+          if (!hay.includes(q)) return false;
+        }
+        return true;
+      });
+
+      const filtered = scopeFiltered.filter(r => {
+        const cu = Number(r.close_under);
+        if (wf === "GE_188" && !(cu >= 1.88 - 1e-6)) return false;
+        if (wf === "LT_188" && !(cu < 1.88 - 1e-6)) return false;
+        if (wf === "HIGH_195" && !(cu >= 1.95 - 1e-6)) return false;
+        if (wf === "MID_185_194" && !(cu >= 1.85 - 1e-6 && cu < 1.95 - 1e-6)) return false;
+        if (wf === "LOW_185" && !(cu < 1.85 - 1e-6)) return false;
+        if (of === "WIN" && !(r.outcome === "Win" || r.outcome === "Half Win")) return false;
+        if (of === "PUSH" && r.outcome !== "Push") return false;
+        if (of === "LOSS" && !(r.outcome === "Loss" || r.outcome === "Half Loss")) return false;
+        return true;
+      });
+
+      const st = calcStats(filtered);
+      const ge188St = calcStats(scopeFiltered.filter(r => Number(r.close_under) >= 1.88 - 1e-6));
+      const lt188St = calcStats(scopeFiltered.filter(r => Number(r.close_under) < 1.88 - 1e-6));
+      const netColor = st.net > 0 ? "var(--green)" : (st.net < 0 ? "var(--red)" : "var(--text)");
+      const netSign = st.net >= 0 ? "+" : "";
+
+      document.getElementById("resKpiGrid").innerHTML = `
+        <div class="kpi">
+          <div class="label">📋 符合條件達標場數</div>
+          <div class="val">${st.n} 場</div>
+          <div class="sub">贏 ${st.w} ｜ 贏半 ${st.hw} ｜ 走 ${st.p} ｜ 輸半 ${st.hl} ｜ 輸 ${st.l}</div>
+        </div>
+        <div class="kpi">
+          <div class="label">🎯 買細勝率（不計走盤）</div>
+          <div class="val" style="color:var(--blue)">${st.wr}%</div>
+          <div class="sub">共 ${st.w + st.hw} 場贏盤/贏半 vs ${st.l + st.hl} 場輸盤/輸半</div>
+        </div>
+        <div class="kpi">
+          <div class="label">💰 終盤細水結算淨利 &amp; ROI</div>
+          <div class="val" style="color:${netColor}">${netSign}${st.net.toFixed(2)}u</div>
+          <div class="sub">單場固定 1u 平注 · <strong>ROI ${netSign}${st.roi}%</strong></div>
+        </div>
+        <div class="kpi">
+          <div class="label">💧 終盤細水均值 &amp; 1.88 對照</div>
+          <div class="val" style="color:var(--purple)">${st.n ? st.avgU.toFixed(2) : "-"} <span style="font-size:0.9rem;color:var(--muted);font-weight:600;">(港 ${st.n ? (st.avgU - 1).toFixed(2) : "-"})</span></div>
+          <div class="sub">≥1.88：${ge188St.n}場 (${ge188St.net>=0?'+':''}${ge188St.roi}%) ｜ &lt;1.88：${lt188St.n}場 (${lt188St.net>=0?'+':''}${lt188St.roi}%)</div>
+        </div>
+      `;
+
+      // 3-tier closing water breakdown cards
+      const tLow = calcStats(scopeFiltered.filter(r => Number(r.close_under) < 1.85 - 1e-6));
+      const tMid = calcStats(scopeFiltered.filter(r => Number(r.close_under) >= 1.85 - 1e-6 && Number(r.close_under) < 1.95 - 1e-6));
+      const tHigh = calcStats(scopeFiltered.filter(r => Number(r.close_under) >= 1.95 - 1e-6));
+      const fmtTier = (title, sub, obj) => {
+        const c = obj.net > 0 ? "#4ade80" : (obj.net < 0 ? "#f87171" : "#cbd5e1");
+        const sg = obj.net >= 0 ? "+" : "";
+        return `<div class="water-tier-card">
+          <div style="font-weight:800;color:#e2e8f0;">${title} <span style="color:var(--muted);font-weight:600;">(${sub})</span></div>
+          <div style="margin-top:4px;">場數：<strong>${obj.n}</strong> ｜ 勝率：<strong>${obj.wr}%</strong> ｜ 淨利：<strong style="color:${c}">${sg}${obj.net.toFixed(2)}u (${sg}${obj.roi}%)</strong></div>
+        </div>`;
+      };
+      document.getElementById("resWaterTiers").innerHTML =
+        fmtTier("💧 低水終盤 (< 1.85)", "港水 < 0.85", tLow) +
+        fmtTier("⚖️ 中水終盤 (1.85 – 1.94)", "港水 0.85 – 0.94", tMid) +
+        fmtTier("🔥 高水終盤 (≥ 1.95)", "港水 ≥ 0.95", tHigh);
+
+      // Compute chronological cumulative units (oldest -> newest, then display newest -> oldest)
+      const chron = [...filtered].reverse();
+      let runU = 0;
+      const cumMap = new Map();
+      for (const r of chron) {
+        runU += Number(r.profit || 0);
+        cumMap.set(r.titan_id, runU);
+      }
+
+      const secBox = document.getElementById("resTableSection");
+      if (filtered.length === 0) {
+        secBox.innerHTML = '<div class="empty" style="border:none;padding:22px 12px;">目前篩選條件下未有完場達標紀錄（如揀咗「1m20s 實盤推送」，今晚首場完場後就會自動出現並結算）</div>';
+        return;
+      }
+
+      const rowsHtml = filtered.map(r => {
+        const resCls = r.is_pending
+          ? "res-push"
+          : ((r.outcome === "Win" || r.outcome === "Half Win")
+              ? "res-win"
+              : (r.outcome === "Push" ? "res-push" : "res-loss"));
+        const pSign = r.profit > 0 ? "+" : "";
+        const cumVal = cumMap.get(r.titan_id) || 0;
+        const cumColor = r.is_pending ? "var(--muted)" : (cumVal > 0 ? "#4ade80" : (cumVal < 0 ? "#f87171" : "#94a3b8"));
+        const scoreCell = r.is_pending
+          ? '<div style="color:#60a5fa;font-weight:700;">⏳ 待完場</div>'
+          : `<div style="font-weight:900;font-size:0.95rem;">${r.home_score} - ${r.away_score}</div><div style="font-size:0.74rem;color:var(--muted);">${r.ht_str ? '半 ' + esc(r.ht_str) + ' · ' : ''}共 ${r.total_goals} 球</div>`;
+        const resPillHtml = r.is_pending
+          ? '<span class="res-pill res-push">⏳ 待結算</span>'
+          : `<span class="res-pill ${resCls}">${esc(r.outcome_zh)} ${pSign}${Number(r.profit).toFixed(2)}u</span>`;
+        const cumCellHtml = r.is_pending ? "-" : `${cumVal >= 0 ? "+" : ""}${cumVal.toFixed(2)}u`;
+        const wd = Number(r.water_delta || 0);
+        const wdHtml = Math.abs(wd) < 0.005
+          ? '<span style="color:var(--muted)">水不變</span>'
+          : (wd < 0
+              ? `<span style="color:#38bdf8">↘ ${wd.toFixed(2)}</span>`
+              : `<span style="color:#fbbf24">↗ +${wd.toFixed(2)}</span>`);
+        const liveTag = r.is_live_signal ? ' <span class="badge badge-ou">📡 實盤</span>' : '';
+        const hkjcNote = (r.is_live_signal && r.hkjc_same_line && r.hkjc_odds)
+          ? `<div style="margin-top:2px;font-size:0.75rem;color:#4ade80;">🇭🇰 馬會同盤 @ ${Number(r.hkjc_odds).toFixed(2)}</div>`
+          : '';
+
+        return `<tr>
+          <td style="white-space:nowrap;">
+            <div><strong>${esc(shortKoDateTime(r.kickoff_hkt))}</strong></div>
+            <div style="font-size:0.74rem;color:var(--muted);">${esc((r.kickoff_hkt || "").slice(0, 4))} · ${esc(r.season_group)}</div>
+          </td>
+          <td style="white-space:nowrap;"><span class="badge badge-league">${esc(r.league_short)}</span>${liveTag}</td>
+          <td>
+            <div style="font-weight:800;">${esc(r.home_zh)} <span style="color:var(--muted);font-weight:500;">vs</span> ${esc(r.away_zh)}</div>
+            ${(r.home_en || r.away_en) ? '<div style="font-size:0.74rem;color:var(--muted);">' + esc(r.home_en) + ' vs ' + esc(r.away_en) + '</div>' : ''}
+          </td>
+          <td style="white-space:nowrap;">${scoreCell}</td>
+          <td style="white-space:nowrap;">
+            <div><span style="color:var(--muted)">${esc(r.open_line_str)}</span> → <strong style="color:#e9d5ff">細 ${esc(r.close_line_str)}</strong></div>
+            <div style="font-size:0.74rem;color:var(--muted);">跌剛好 2 格 (-0.5)</div>
+          </td>
+          <td style="white-space:nowrap;">
+            <div>終細 <strong style="font-size:0.95rem;color:#4ade80;">${Number(r.close_under).toFixed(2)}</strong> <span style="color:var(--muted)">(港 ${esc(r.close_under_hk)})</span> · 大 <span style="color:#cbd5e1">${Number(r.close_over).toFixed(2)}</span></div>
+            <div style="font-size:0.75rem;color:var(--muted);">初細 ${Number(r.open_under).toFixed(2)} (${wdHtml}) ${r.ge_188 ? '<span class="badge badge-ou" style="padding:1px 6px;font-size:0.68rem;">≥1.88</span>' : ''}</div>
+            ${hkjcNote}
+          </td>
+          <td style="white-space:nowrap;">${resPillHtml}</td>
+          <td style="white-space:nowrap;font-weight:800;color:${cumColor};">${cumCellHtml}</td>
+          <td style="white-space:nowrap;">
+            <a href="${esc(r.titan_url)}" target="_blank" rel="noopener" style="color:#60a5fa;text-decoration:none;font-size:0.8rem;font-weight:700;">📊 變盤 ↗</a>
+          </td>
+        </tr>`;
+      }).join("");
+
+      secBox.innerHTML = `
+        <div class="section-head">
+          <div>
+            <div class="section-title">📊 規則 (1) 逐場達標賽果與終盤水位明細（共 ${filtered.length} 場，最新至最舊）</div>
+            <div class="section-sub">所有賠率均為球探 Bet365（companyID=8）賽前初盤與終盤（尾盤）；「累積 u」由該範圍最舊一場起順序累加</div>
+          </div>
+        </div>
+        <div style="overflow-x:auto;">
+          <table class="ledger">
+            <thead>
+              <tr>
+                <th>開波(HKT)</th>
+                <th>聯賽</th>
+                <th>對賽</th>
+                <th>完場比數</th>
+                <th>初盤 → 終盤</th>
+                <th>終盤細水 (港水) / 初盤對比</th>
+                <th>買細輸贏</th>
+                <th>累積 u</th>
+                <th>球探</th>
+              </tr>
+            </thead>
+            <tbody>${rowsHtml}</tbody>
+          </table>
+        </div>
+      `;
+    }
 
     function esc(s) {
       return String(s ?? "").replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;").replace(/"/g,"&quot;");
@@ -616,22 +983,49 @@
           document.getElementById("kpiLiveSub").textContent = "新規則 (1) 實盤追蹤中（待首場完場結算）";
         }
 
-        document.getElementById("kpiDb").textContent = s.total_finished_db.toLocaleString();
-        document.getElementById("kpiDbSub").textContent = "4 季完場庫（含 " + s.hist_rule1_total + " 場規則 1 歷史樣本）";
+        document.getElementById("kpiDb").textContent = (s.current_season_r1_total ?? 0) + " 場 (今季)";
+        document.getElementById("kpiDbSub").textContent = "4 季共 " + s.hist_rule1_total + " 場達標 · 撳此逐場睇輸贏與終盤水 ↗";
+
+        document.getElementById("tabCountLive").textContent = s.total_alerts;
+        document.getElementById("tabCountResults").textContent = "今季 " + (s.current_season_r1_total ?? 0) + " / 總 " + (s.hist_rule1_total ?? 0);
 
         // static mode
 
+        const leagueOpts = '<option value="ALL">全部 9 大聯賽</option>' +
+          (allData.leagues || []).map(l => '<option value="' + esc(l.key) + '">' + esc(l.name) + '</option>').join("");
+
         const sel = document.getElementById("leagueFilter");
         const prev = sel.value;
-        sel.innerHTML = '<option value="ALL">全部 9 大聯賽</option>' +
-          (allData.leagues || []).map(l => '<option value="' + esc(l.key) + '">' + esc(l.name) + '</option>').join("");
+        sel.innerHTML = leagueOpts;
         sel.value = prev || "ALL";
 
+        const rSel = document.getElementById("resLeagueFilter");
+        const rPrev = rSel.value;
+        rSel.innerHTML = leagueOpts;
+        rSel.value = rPrev || "ALL";
+
         renderAll();
+        renderResultsTab();
+        switchTab(activeTab);
       } catch (e) {
         document.getElementById("matchContainer").innerHTML = '<div class="empty">讀取資料失敗：' + esc(e) + '</div>';
       }
     }
+
+    document.getElementById("tabBtnLive").addEventListener("click", () => switchTab("LIVE"));
+    document.getElementById("tabBtnResults").addEventListener("click", () => switchTab("RESULTS"));
+    document.querySelectorAll("#resScopePills .scope-pill").forEach(btn => {
+      btn.addEventListener("click", () => {
+        resScope = btn.dataset.scope || "2026-27";
+        document.querySelectorAll("#resScopePills .scope-pill").forEach(b => b.classList.toggle("active", b === btn));
+        renderResultsTab();
+      });
+    });
+    document.getElementById("resLeagueFilter").addEventListener("change", renderResultsTab);
+    document.getElementById("resWaterFilter").addEventListener("change", renderResultsTab);
+    document.getElementById("resLineFilter").addEventListener("change", renderResultsTab);
+    document.getElementById("resOutcomeFilter").addEventListener("change", renderResultsTab);
+    document.getElementById("resSearchInput").addEventListener("input", renderResultsTab);
 
     document.getElementById("refreshBtn").addEventListener("click", async () => { const b = document.getElementById("refreshBtn"); b.disabled = true; b.textContent = "⏳ 讀取中..."; await loadData(); b.disabled = false; b.textContent = "🔄 重新整理最新數據"; });
     document.getElementById("leagueFilter").addEventListener("change", renderAll);
