@@ -1,6 +1,6 @@
 {
-  "updated_at_hkt": "2026-12-15 01:12",
-  "now_unix": 1797268342,
+  "updated_at_hkt": "2026-12-15 01:27",
+  "now_unix": 1797269241,
   "leagues": [
     {
       "key": "premier_league",
@@ -96,36 +96,36 @@
         "same_line": true,
         "hkjc_line": 2.75,
         "hkjc_line_str": "2.5/3球",
-        "hkjc_under_odds": 1.97,
-        "hkjc_over_odds": 1.74,
+        "hkjc_under_odds": 2.02,
+        "hkjc_over_odds": 1.7,
         "odds_ge_180": true,
         "action": "BET",
-        "badge_text": "🇭🇰 馬會 FB0512 同盤 2.5/3細 @ 1.97 ✅",
-        "detail_text": "🇭🇰 馬會即時（FB0512）：**同盤 2.5/3球 細 @ 1.97**（✅ 已開同一條盤且 ≥ 1.80）",
+        "badge_text": "🇭🇰 馬會 FB0512 同盤 2.5/3細 @ 2.02 ✅",
+        "detail_text": "🇭🇰 馬會即時（FB0512）：**同盤 2.5/3球 細 @ 2.02**（✅ 已開同一條盤且 ≥ 1.80）",
         "all_lines": [
           {
             "condition": "2.5",
             "line": 2.5,
             "main": true,
             "status": "AVAILABLE",
-            "over": 1.58,
-            "under": 2.22
+            "over": 1.55,
+            "under": 2.29
           },
           {
             "condition": "2.5/3.0",
             "line": 2.75,
             "main": false,
             "status": "AVAILABLE",
-            "over": 1.74,
-            "under": 1.97
+            "over": 1.7,
+            "under": 2.02
           },
           {
             "condition": "3.5",
             "line": 3.5,
             "main": false,
             "status": "AVAILABLE",
-            "over": 2.58,
-            "under": 1.44
+            "over": 2.48,
+            "under": 1.47
           }
         ]
       },
@@ -727,7 +727,7 @@
       "close_under_dec": 2.05,
       "close_under_hk": "1.05",
       "b365_ge_188": true,
-      "hkjc_badge": "🇭🇰 馬會 FB0512 同盤 2.5/3細 @ 1.97 ✅",
+      "hkjc_badge": "🇭🇰 馬會 FB0512 同盤 2.5/3細 @ 2.02 ✅",
       "hkjc_action": "BET",
       "titan_url": "https://vip.titan007.com/changeDetail/overunder.aspx?id=2993899&companyID=8&l=0"
     },
@@ -769,9 +769,9 @@
       "open_line_str": "2/2.5球",
       "close_line_str": "2/2.5球",
       "open_odds_str": "大 1.80 / 細 2.05",
-      "close_odds_str": "大 1.83 / 細 2.03",
-      "close_under_dec": 2.03,
-      "close_under_hk": "1.03",
+      "close_odds_str": "大 1.80 / 細 2.05",
+      "close_under_dec": 2.05,
+      "close_under_hk": "1.05",
       "b365_ge_188": true,
       "hkjc_badge": "🇭🇰 馬會 FB0510 同盤 2/2.5細 @ 1.86 ✅",
       "hkjc_action": "BET",
@@ -792,9 +792,9 @@
       "open_line_str": "3球",
       "close_line_str": "3/3.5球",
       "open_odds_str": "大 1.83 / 細 2.03",
-      "close_odds_str": "大 1.88 / 細 1.98",
-      "close_under_dec": 1.98,
-      "close_under_hk": "0.98",
+      "close_odds_str": "大 1.90 / 細 1.95",
+      "close_under_dec": 1.95,
+      "close_under_hk": "0.95",
       "b365_ge_188": true,
       "hkjc_badge": "🇭🇰 馬會 FB0544 同盤 3/3.5細 @ 1.77 ⚠️ (<1.80)",
       "hkjc_action": "LOW_ODDS",
