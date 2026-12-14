@@ -1,11 +1,11 @@
 {
-  "id": "./?app=v2",
-  "name": "Bet365 初盤達標監察站",
-  "short_name": "Bet365 監察站",
-  "start_url": "./?app=v2",
+  "id": "./?app=v3",
+  "name": "球探 Bet365 規則(1) 監察站",
+  "short_name": "球探規則1",
+  "start_url": "./?app=v3",
   "display": "standalone",
-  "background_color": "#0b101d",
-  "theme_color": "#064e3b",
+  "background_color": "#0b0f19",
+  "theme_color": "#0f172a",
   "icons": [
     {
       "src": "./icon-192.png",
