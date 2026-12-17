@@ -1,6 +1,6 @@
 {
-  "updated_at_hkt": "2026-12-18 01:27",
-  "now_unix": 1797528458,
+  "updated_at_hkt": "2026-12-18 01:42",
+  "now_unix": 1797529362,
   "leagues": [
     {
       "key": "premier_league",
@@ -43,7 +43,7 @@
     "total_alerts": 0,
     "watch_1step_count": 0,
     "watchlist_total": 0,
-    "upcoming_24h_total": 0,
+    "upcoming_24h_total": 1,
     "total_finished_db": 11221,
     "hist_rule1_total": 409,
     "current_season_r1_total": 65,
@@ -66,7 +66,31 @@
   },
   "items": [],
   "watchlist": [],
-  "all_24h": [],
+  "all_24h": [
+    {
+      "titan_id": 2993909,
+      "league": "serie_a",
+      "league_name": "意甲 Serie A",
+      "kickoff_unix": 1797615000,
+      "kickoff_hkt": "2026-12-19 01:30",
+      "home_zh": "費辛隆尼",
+      "away_zh": "拉素",
+      "home_en": "Frosinone",
+      "away_en": "Lazio",
+      "has_ou": true,
+      "diff_cents": 0,
+      "open_line_str": "3.5球",
+      "close_line_str": "3.5球",
+      "open_odds_str": "大 1.93 / 細 1.93",
+      "close_odds_str": "大 1.83 / 細 2.03",
+      "close_under_dec": 2.03,
+      "close_under_hk": "1.03",
+      "b365_ge_188": true,
+      "hkjc_badge": "🇭🇰 馬會 FB0685 同盤 3.5細 @ 1.85 ✅",
+      "hkjc_action": "BET",
+      "titan_url": "https://vip.titan007.com/changeDetail/overunder.aspx?id=2993909&companyID=8&l=0"
+    }
+  ],
   "signals": [
     {
       "signal_key": "2993899|RULE_1",
