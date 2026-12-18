@@ -1,6 +1,6 @@
 {
-  "updated_at_hkt": "2026-12-19 04:27",
-  "now_unix": 1797625662,
+  "updated_at_hkt": "2026-12-19 04:42",
+  "now_unix": 1797626564,
   "leagues": [
     {
       "key": "premier_league",
@@ -41,9 +41,9 @@
   ],
   "summary": {
     "total_alerts": 0,
-    "watch_1step_count": 8,
-    "watchlist_total": 8,
-    "upcoming_24h_total": 33,
+    "watch_1step_count": 9,
+    "watchlist_total": 9,
+    "upcoming_24h_total": 34,
     "total_finished_db": 11222,
     "hist_rule1_total": 409,
     "current_season_r1_total": 65,
@@ -257,6 +257,30 @@
       "close_under_hk": "0.98",
       "hkjc_target_badge": "⛔ 馬會 FB0731 無同盤（僅開 2.5細 @ 1.72 · 唔好落）",
       "titan_url": "https://vip.titan007.com/changeDetail/overunder.aspx?id=3023557&companyID=8&l=0"
+    },
+    {
+      "id": "W_3023558",
+      "titan_id": 3023558,
+      "league": "liga_portugal",
+      "league_name": "葡超 Liga Portugal",
+      "home_zh": "阿洛卡",
+      "away_zh": "卡薩比亞",
+      "home_en": "FC Arouca",
+      "away_en": "Casa Pia AC",
+      "kickoff_unix": 1797712200,
+      "kickoff_hkt": "2026-12-20 04:30",
+      "diff_cents": -25,
+      "steps_down": 1,
+      "is_one_step_away": true,
+      "direction_label": "已向細跌 1 格（再跌 1 格至 2球 即達標）",
+      "open_line_str": "2.5球",
+      "close_line_str": "2/2.5球",
+      "open_odds_str": "大 1.83 / 細 2.03",
+      "close_odds_str": "大 1.88 / 細 1.98",
+      "close_under_dec": 1.98,
+      "close_under_hk": "0.98",
+      "hkjc_target_badge": "⛔ 馬會 FB0737 無同盤（僅開 2.5細 @ 1.78 · 唔好落）",
+      "titan_url": "https://vip.titan007.com/changeDetail/overunder.aspx?id=3023558&companyID=8&l=0"
     }
   ],
   "all_24h": [
@@ -1018,6 +1042,29 @@
       "hkjc_badge": "🇭🇰 馬會 FB0736 同盤 4.5細 @ 1.83 ✅",
       "hkjc_action": "BET",
       "titan_url": "https://vip.titan007.com/changeDetail/overunder.aspx?id=3013806&companyID=8&l=0"
+    },
+    {
+      "titan_id": 3023558,
+      "league": "liga_portugal",
+      "league_name": "葡超 Liga Portugal",
+      "kickoff_unix": 1797712200,
+      "kickoff_hkt": "2026-12-20 04:30",
+      "home_zh": "阿洛卡",
+      "away_zh": "卡薩比亞",
+      "home_en": "FC Arouca",
+      "away_en": "Casa Pia AC",
+      "has_ou": true,
+      "diff_cents": -25,
+      "open_line_str": "2.5球",
+      "close_line_str": "2/2.5球",
+      "open_odds_str": "大 1.83 / 細 2.03",
+      "close_odds_str": "大 1.88 / 細 1.98",
+      "close_under_dec": 1.98,
+      "close_under_hk": "0.98",
+      "b365_ge_188": true,
+      "hkjc_badge": "⛔ 馬會 FB0737 無同盤（僅開 2.5細 @ 1.78 · 唔好落）",
+      "hkjc_action": "SKIP_NO_LINE",
+      "titan_url": "https://vip.titan007.com/changeDetail/overunder.aspx?id=3023558&companyID=8&l=0"
     }
   ],
   "signals": [
