@@ -1,6 +1,6 @@
 {
-  "updated_at_hkt": "2026-12-19 05:27",
-  "now_unix": 1797629276,
+  "updated_at_hkt": "2026-12-19 05:42",
+  "now_unix": 1797630165,
   "leagues": [
     {
       "key": "premier_league",
@@ -44,7 +44,7 @@
     "watch_1step_count": 9,
     "watchlist_total": 9,
     "upcoming_24h_total": 34,
-    "total_finished_db": 11222,
+    "total_finished_db": 11223,
     "hist_rule1_total": 409,
     "current_season_r1_total": 65,
     "live_signals_total": 2,
