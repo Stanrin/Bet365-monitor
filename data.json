@@ -1,6 +1,6 @@
 {
-  "updated_at_hkt": "2026-12-20 03:59",
-  "now_unix": 1797710361,
+  "updated_at_hkt": "2026-12-20 04:12",
+  "now_unix": 1797711155,
   "leagues": [
     {
       "key": "premier_league",
@@ -585,29 +585,6 @@
   ],
   "all_24h": [
     {
-      "titan_id": 3013806,
-      "league": "la_liga",
-      "league_name": "西甲 LaLiga",
-      "kickoff_unix": 1797710400,
-      "kickoff_hkt": "2026-12-20 04:00",
-      "home_zh": "巴塞隆拿",
-      "away_zh": "皇家蘇斯達",
-      "home_en": "FC Barcelona",
-      "away_en": "Real Sociedad",
-      "has_ou": true,
-      "diff_cents": 0,
-      "open_line_str": "4/4.5球",
-      "close_line_str": "4/4.5球",
-      "open_odds_str": "大 1.95 / 細 1.90",
-      "close_odds_str": "大 1.88 / 細 1.98",
-      "close_under_dec": 1.98,
-      "close_under_hk": "0.98",
-      "b365_ge_188": true,
-      "hkjc_badge": "⛔ 馬會 FB0736 無同盤（僅開 4.5細 @ 1.74 · 唔好落）",
-      "hkjc_action": "SKIP_NO_LINE",
-      "titan_url": "https://vip.titan007.com/changeDetail/overunder.aspx?id=3013806&companyID=8&l=0"
-    },
-    {
       "titan_id": 3023558,
       "league": "liga_portugal",
       "league_name": "葡超 Liga Portugal",
@@ -1089,6 +1066,29 @@
       "hkjc_badge": "🇭🇰 馬會 FB0807 同盤 3/3.5細 @ 1.68 ⚠️ (<1.80)",
       "hkjc_action": "LOW_ODDS",
       "titan_url": "https://vip.titan007.com/changeDetail/overunder.aspx?id=2993907&companyID=8&l=0"
+    },
+    {
+      "titan_id": 3013805,
+      "league": "la_liga",
+      "league_name": "西甲 LaLiga",
+      "kickoff_unix": 1797796800,
+      "kickoff_hkt": "2026-12-21 04:00",
+      "home_zh": "拉科魯尼亞",
+      "away_zh": "皇家馬德里",
+      "home_en": "Deportivo La Coruna",
+      "away_en": "Real Madrid",
+      "has_ou": true,
+      "diff_cents": 0,
+      "open_line_str": "3.5球",
+      "close_line_str": "3.5球",
+      "open_odds_str": "大 1.98 / 細 1.88",
+      "close_odds_str": "大 1.85 / 細 2.00",
+      "close_under_dec": 2,
+      "close_under_hk": "1.00",
+      "b365_ge_188": true,
+      "hkjc_badge": "🇭🇰 馬會 FB0805 同盤 3.5細 @ 1.87 ✅",
+      "hkjc_action": "BET",
+      "titan_url": "https://vip.titan007.com/changeDetail/overunder.aspx?id=3013805&companyID=8&l=0"
     }
   ],
   "signals": [
