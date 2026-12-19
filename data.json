@@ -1,6 +1,6 @@
 {
-  "updated_at_hkt": "2026-12-19 08:12",
-  "now_unix": 1797639164,
+  "updated_at_hkt": "2026-12-19 08:27",
+  "now_unix": 1797640060,
   "leagues": [
     {
       "key": "premier_league",
@@ -552,9 +552,9 @@
       "open_line_str": "3球",
       "close_line_str": "3球",
       "open_odds_str": "大 1.93 / 細 1.93",
-      "close_odds_str": "大 1.93 / 細 1.93",
-      "close_under_dec": 1.93,
-      "close_under_hk": "0.93",
+      "close_odds_str": "大 1.90 / 細 1.95",
+      "close_under_dec": 1.95,
+      "close_under_hk": "0.95",
       "b365_ge_188": true,
       "hkjc_badge": "⛔ 馬會 FB0755 無同盤（僅開 2.5細 @ 2.33 · 唔好落）",
       "hkjc_action": "SKIP_NO_LINE",
