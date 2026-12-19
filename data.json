@@ -1,6 +1,6 @@
 {
-  "updated_at_hkt": "2026-12-19 22:42",
-  "now_unix": 1797691365,
+  "updated_at_hkt": "2026-12-19 22:57",
+  "now_unix": 1797692262,
   "leagues": [
     {
       "key": "premier_league",
@@ -1652,7 +1652,7 @@
       "close_under_dec": 1.98,
       "close_under_hk": "0.98",
       "b365_ge_188": true,
-      "hkjc_badge": "⛔ 馬會 FB1004 無同盤（僅開 3.5細 @ 1.59 · 唔好落）",
+      "hkjc_badge": "⛔ 馬會 FB1004 無同盤（僅開 3.5細 @ 1.61 · 唔好落）",
       "hkjc_action": "SKIP_NO_LINE",
       "titan_url": "https://vip.titan007.com/changeDetail/overunder.aspx?id=3003999&companyID=8&l=0"
     },
@@ -1698,7 +1698,7 @@
       "close_under_dec": 1.9,
       "close_under_hk": "0.90",
       "b365_ge_188": true,
-      "hkjc_badge": "⛔ 馬會 FB1005 無同盤（僅開 3.5細 @ 1.88 · 唔好落）",
+      "hkjc_badge": "⛔ 馬會 FB1005 無同盤（僅開 3.5細 @ 1.91 · 唔好落）",
       "hkjc_action": "SKIP_NO_LINE",
       "titan_url": "https://vip.titan007.com/changeDetail/overunder.aspx?id=3004006&companyID=8&l=0"
     },
