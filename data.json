@@ -1,6 +1,6 @@
 {
-  "updated_at_hkt": "2026-12-19 19:27",
-  "now_unix": 1797679669,
+  "updated_at_hkt": "2026-12-19 19:42",
+  "now_unix": 1797680567,
   "leagues": [
     {
       "key": "premier_league",
@@ -43,7 +43,7 @@
     "total_alerts": 0,
     "watch_1step_count": 10,
     "watchlist_total": 10,
-    "upcoming_24h_total": 34,
+    "upcoming_24h_total": 35,
     "total_finished_db": 11225,
     "hist_rule1_total": 410,
     "current_season_r1_total": 66,
@@ -396,8 +396,8 @@
       "close_under_dec": 1.83,
       "close_under_hk": "0.83",
       "b365_ge_188": false,
-      "hkjc_badge": "🇭🇰 馬會 FB0811 同盤 2.5/3細 @ 1.74 ⚠️ (<1.80)",
-      "hkjc_action": "LOW_ODDS",
+      "hkjc_badge": "🇭🇰 馬會 FB0811 同盤 2.5/3細 @ 1.81 ✅",
+      "hkjc_action": "BET",
       "titan_url": "https://vip.titan007.com/changeDetail/overunder.aspx?id=3008411&companyID=8&l=0"
     },
     {
@@ -1089,6 +1089,29 @@
       "hkjc_badge": "⛔ 馬會 FB0737 無同盤（僅開 2.5細 @ 1.71 · 唔好落）",
       "hkjc_action": "SKIP_NO_LINE",
       "titan_url": "https://vip.titan007.com/changeDetail/overunder.aspx?id=3023558&companyID=8&l=0"
+    },
+    {
+      "titan_id": 2993908,
+      "league": "serie_a",
+      "league_name": "意甲 Serie A",
+      "kickoff_unix": 1797766200,
+      "kickoff_hkt": "2026-12-20 19:30",
+      "home_zh": "費倫天拿",
+      "away_zh": "博洛尼亞",
+      "home_en": "Fiorentina",
+      "away_en": "Bologna",
+      "has_ou": true,
+      "diff_cents": 0,
+      "open_line_str": "2.5球",
+      "close_line_str": "2.5球",
+      "open_odds_str": "大 1.93 / 細 1.93",
+      "close_odds_str": "大 1.98 / 細 1.88",
+      "close_under_dec": 1.88,
+      "close_under_hk": "0.88",
+      "b365_ge_188": true,
+      "hkjc_badge": "🇭🇰 馬會 FB0740 同盤 2.5細 @ 1.79 ⚠️ (<1.80)",
+      "hkjc_action": "LOW_ODDS",
+      "titan_url": "https://vip.titan007.com/changeDetail/overunder.aspx?id=2993908&companyID=8&l=0"
     }
   ],
   "signals": [
