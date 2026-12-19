@@ -1,6 +1,6 @@
 {
-  "updated_at_hkt": "2026-12-20 02:27",
-  "now_unix": 1797704855,
+  "updated_at_hkt": "2026-12-20 02:42",
+  "now_unix": 1797705755,
   "leagues": [
     {
       "key": "premier_league",
@@ -43,7 +43,7 @@
     "total_alerts": 1,
     "watch_1step_count": 6,
     "watchlist_total": 6,
-    "upcoming_24h_total": 21,
+    "upcoming_24h_total": 22,
     "total_finished_db": 11225,
     "hist_rule1_total": 410,
     "current_season_r1_total": 66,
@@ -1066,6 +1066,29 @@
       "hkjc_badge": "🇭🇰 馬會 FB0802 同盤 2.5細 @ 1.73 ⚠️ (<1.80)",
       "hkjc_action": "LOW_ODDS",
       "titan_url": "https://vip.titan007.com/changeDetail/overunder.aspx?id=3023560&companyID=8&l=0"
+    },
+    {
+      "titan_id": 3018910,
+      "league": "bundesliga",
+      "league_name": "德甲 Bundesliga",
+      "kickoff_unix": 1797791400,
+      "kickoff_hkt": "2026-12-21 02:30",
+      "home_zh": "史浩克零四",
+      "away_zh": "慕遜加柏",
+      "home_en": "Schalke 04",
+      "away_en": "Borussia Monchengladbach",
+      "has_ou": true,
+      "diff_cents": 0,
+      "open_line_str": "3球",
+      "close_line_str": "3球",
+      "open_odds_str": "大 2.00 / 細 1.85",
+      "close_odds_str": "大 1.98 / 細 1.88",
+      "close_under_dec": 1.88,
+      "close_under_hk": "0.88",
+      "b365_ge_188": true,
+      "hkjc_badge": "⛔ 馬會 FB0751 無同盤（僅開 2.5細 @ 2.35 · 唔好落）",
+      "hkjc_action": "SKIP_NO_LINE",
+      "titan_url": "https://vip.titan007.com/changeDetail/overunder.aspx?id=3018910&companyID=8&l=0"
     }
   ],
   "signals": [
