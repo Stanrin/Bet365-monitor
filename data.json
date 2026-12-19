@@ -1,6 +1,6 @@
 {
-  "updated_at_hkt": "2026-12-19 23:14",
-  "now_unix": 1797693261,
+  "updated_at_hkt": "2026-12-19 23:27",
+  "now_unix": 1797694060,
   "leagues": [
     {
       "key": "premier_league",
@@ -237,29 +237,6 @@
   ],
   "all_24h": [
     {
-      "titan_id": 3013811,
-      "league": "la_liga",
-      "league_name": "西甲 LaLiga",
-      "kickoff_unix": 1797693300,
-      "kickoff_hkt": "2026-12-19 23:15",
-      "home_zh": "華倫西亞",
-      "away_zh": "愛斯賓奴",
-      "home_en": "Valencia",
-      "away_en": "RCD Espanyol",
-      "has_ou": true,
-      "diff_cents": 0,
-      "open_line_str": "2/2.5球",
-      "close_line_str": "2/2.5球",
-      "open_odds_str": "大 1.80 / 細 2.05",
-      "close_odds_str": "大 1.88 / 細 1.98",
-      "close_under_dec": 1.98,
-      "close_under_hk": "0.98",
-      "b365_ge_188": true,
-      "hkjc_badge": "⛔ 馬會 FB0717 無同盤（僅開 2.5細 @ 1.70 · 唔好落）",
-      "hkjc_action": "SKIP_NO_LINE",
-      "titan_url": "https://vip.titan007.com/changeDetail/overunder.aspx?id=3013811&companyID=8&l=0"
-    },
-    {
       "titan_id": 2993905,
       "league": "serie_a",
       "league_name": "意甲 Serie A",
@@ -393,7 +370,7 @@
       "close_under_dec": 2,
       "close_under_hk": "1.00",
       "b365_ge_188": true,
-      "hkjc_badge": "🇭🇰 馬會 FB0734 同盤 2.5/3細 @ 1.97 ✅",
+      "hkjc_badge": "🇭🇰 馬會 FB0734 同盤 2.5/3細 @ 2.00 ✅",
       "hkjc_action": "BET",
       "titan_url": "https://vip.titan007.com/changeDetail/overunder.aspx?id=2993906&companyID=8&l=0"
     },
@@ -672,6 +649,29 @@
       "hkjc_badge": "⛔ 馬會 FB0809 無同盤（僅開 3.5細 @ 1.60 · 唔好落）",
       "hkjc_action": "SKIP_NO_LINE",
       "titan_url": "https://vip.titan007.com/changeDetail/overunder.aspx?id=3018907&companyID=8&l=0"
+    },
+    {
+      "titan_id": 3013804,
+      "league": "la_liga",
+      "league_name": "西甲 LaLiga",
+      "kickoff_unix": 1797779700,
+      "kickoff_hkt": "2026-12-20 23:15",
+      "home_zh": "切爾達",
+      "away_zh": "馬德里體育會",
+      "home_en": "Celta Vigo",
+      "away_en": "Atletico Madrid",
+      "has_ou": true,
+      "diff_cents": 0,
+      "open_line_str": "2.5球",
+      "close_line_str": "2.5球",
+      "open_odds_str": "大 1.98 / 細 1.88",
+      "close_odds_str": "大 2.00 / 細 1.85",
+      "close_under_dec": 1.85,
+      "close_under_hk": "0.85",
+      "b365_ge_188": false,
+      "hkjc_badge": "🇭🇰 馬會 FB0745 同盤 2.5細 @ 1.85 ✅",
+      "hkjc_action": "BET",
+      "titan_url": "https://vip.titan007.com/changeDetail/overunder.aspx?id=3013804&companyID=8&l=0"
     }
   ],
   "signals": [
