@@ -1,6 +1,6 @@
 {
-  "updated_at_hkt": "2026-12-19 19:57",
-  "now_unix": 1797681467,
+  "updated_at_hkt": "2026-12-19 20:12",
+  "now_unix": 1797682372,
   "leagues": [
     {
       "key": "premier_league",
@@ -43,7 +43,7 @@
     "total_alerts": 0,
     "watch_1step_count": 10,
     "watchlist_total": 10,
-    "upcoming_24h_total": 35,
+    "upcoming_24h_total": 36,
     "total_finished_db": 11225,
     "hist_rule1_total": 410,
     "current_season_r1_total": 66,
@@ -1112,6 +1112,29 @@
       "hkjc_badge": "🇭🇰 馬會 FB0740 同盤 2.5細 @ 1.79 ⚠️ (<1.80)",
       "hkjc_action": "LOW_ODDS",
       "titan_url": "https://vip.titan007.com/changeDetail/overunder.aspx?id=2993908&companyID=8&l=0"
+    },
+    {
+      "titan_id": 3002142,
+      "league": "scottish_prem",
+      "league_name": "蘇超 Scottish Prem",
+      "kickoff_unix": 1797768000,
+      "kickoff_hkt": "2026-12-20 20:00",
+      "home_zh": "鴨巴甸",
+      "away_zh": "些路迪",
+      "home_en": "Aberdeen",
+      "away_en": "Celtic FC",
+      "has_ou": true,
+      "diff_cents": 0,
+      "open_line_str": "3/3.5球",
+      "close_line_str": "3/3.5球",
+      "open_odds_str": "大 1.93 / 細 1.93",
+      "close_odds_str": "大 1.93 / 細 1.93",
+      "close_under_dec": 1.93,
+      "close_under_hk": "0.93",
+      "b365_ge_188": true,
+      "hkjc_badge": "🇭🇰 馬會 FB0719 同盤 3/3.5細 @ 1.78 ⚠️ (<1.80)",
+      "hkjc_action": "LOW_ODDS",
+      "titan_url": "https://vip.titan007.com/changeDetail/overunder.aspx?id=3002142&companyID=8&l=0"
     }
   ],
   "signals": [
