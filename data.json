@@ -1,6 +1,6 @@
 {
-  "updated_at_hkt": "2026-12-20 04:42",
-  "now_unix": 1797712955,
+  "updated_at_hkt": "2026-12-20 04:57",
+  "now_unix": 1797713855,
   "leagues": [
     {
       "key": "premier_league",
@@ -96,36 +96,36 @@
         "same_line": false,
         "hkjc_line": 2.5,
         "hkjc_line_str": "2.5球",
-        "hkjc_under_odds": 1.64,
-        "hkjc_over_odds": 2.12,
+        "hkjc_under_odds": 1.59,
+        "hkjc_over_odds": 2.2,
         "odds_ge_180": false,
         "action": "SKIP_NO_LINE",
-        "badge_text": "⛔ 馬會 FB0746 無同盤（僅開 2.5細 @ 1.64 · 唔好落）",
-        "detail_text": "🇭🇰 馬會即時（FB0746）：**⛔ 無同一條盤，唔好落！**（Bet365 為 2球，馬會僅開 2.5細@1.64 / 2/2.5細@1.81 / 3.5細@1.23）",
+        "badge_text": "⛔ 馬會 FB0746 無同盤（僅開 2.5細 @ 1.59 · 唔好落）",
+        "detail_text": "🇭🇰 馬會即時（FB0746）：**⛔ 無同一條盤，唔好落！**（Bet365 為 2球，馬會僅開 2.5細@1.59 / 2/2.5細@1.75 / 3.5細@1.21）",
         "all_lines": [
           {
             "condition": "2.5",
             "line": 2.5,
             "main": true,
             "status": "AVAILABLE",
-            "over": 2.12,
-            "under": 1.64
+            "over": 2.2,
+            "under": 1.59
           },
           {
             "condition": "2.0/2.5",
             "line": 2.25,
             "main": false,
             "status": "AVAILABLE",
-            "over": 1.89,
-            "under": 1.81
+            "over": 1.95,
+            "under": 1.75
           },
           {
             "condition": "3.5",
             "line": 3.5,
             "main": false,
             "status": "AVAILABLE",
-            "over": 3.65,
-            "under": 1.23
+            "over": 3.8,
+            "under": 1.21
           }
         ]
       },
@@ -832,7 +832,7 @@
       "close_under_dec": 2.03,
       "close_under_hk": "1.03",
       "b365_ge_188": true,
-      "hkjc_badge": "⛔ 馬會 FB0746 無同盤（僅開 2.5細 @ 1.64 · 唔好落）",
+      "hkjc_badge": "⛔ 馬會 FB0746 無同盤（僅開 2.5細 @ 1.59 · 唔好落）",
       "hkjc_action": "SKIP_NO_LINE",
       "titan_url": "https://vip.titan007.com/changeDetail/overunder.aspx?id=3023562&companyID=8&l=0"
     },
