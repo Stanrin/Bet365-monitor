@@ -1,6 +1,6 @@
 {
-  "updated_at_hkt": "2026-12-19 08:42",
-  "now_unix": 1797640968,
+  "updated_at_hkt": "2026-12-19 08:57",
+  "now_unix": 1797641859,
   "leagues": [
     {
       "key": "premier_league",
@@ -345,10 +345,10 @@
       "open_line_str": "2.5/3球",
       "close_line_str": "2.5/3球",
       "open_odds_str": "大 1.98 / 細 1.88",
-      "close_odds_str": "大 1.98 / 細 1.88",
-      "close_under_dec": 1.88,
-      "close_under_hk": "0.88",
-      "b365_ge_188": true,
+      "close_odds_str": "大 2.00 / 細 1.85",
+      "close_under_dec": 1.85,
+      "close_under_hk": "0.85",
+      "b365_ge_188": false,
       "hkjc_badge": "🇭🇰 馬會 FB0813 同盤 2.5/3細 @ 1.66 ⚠️ (<1.80)",
       "hkjc_action": "LOW_ODDS",
       "titan_url": "https://vip.titan007.com/changeDetail/overunder.aspx?id=3008408&companyID=8&l=0"
