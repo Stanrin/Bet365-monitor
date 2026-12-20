@@ -1,6 +1,6 @@
 {
-  "updated_at_hkt": "2026-12-21 03:45",
-  "now_unix": 1797795953,
+  "updated_at_hkt": "2026-12-21 03:51",
+  "now_unix": 1797796293,
   "leagues": [
     {
       "key": "premier_league",
@@ -46,6 +46,7 @@
     "upcoming_24h_total": 3,
     "total_finished_db": 17860,
     "hist_rule1_total": 451,
+    "oos_rule1_total": 381,
     "current_season_r1_total": 70,
     "live_signals_total": 5,
     "live_settled": 5,
@@ -86,7 +87,7 @@
       "close_under_dec": 1.85,
       "close_under_hk": "0.85",
       "b365_ge_188": false,
-      "hkjc_badge": "🇭🇰 馬會 FB0805 同盤 3.5/4細 @ 1.83 ✅ (共開3盤)",
+      "hkjc_badge": "🇭🇰 馬會 FB0805 同盤 3.5/4細 @ 1.85 ✅ (共開3盤)",
       "hkjc_action": "BET",
       "titan_url": "https://vip.titan007.com/changeDetail/overunder.aspx?id=3013805&companyID=8&l=0"
     },
@@ -105,9 +106,9 @@
       "open_line_str": "2/2.5球",
       "close_line_str": "2/2.5球",
       "open_odds_str": "大 1.95 / 細 1.90",
-      "close_odds_str": "大 1.95 / 細 1.90",
-      "close_under_dec": 1.9,
-      "close_under_hk": "0.90",
+      "close_odds_str": "大 1.98 / 細 1.88",
+      "close_under_dec": 1.88,
+      "close_under_hk": "0.88",
       "b365_ge_188": true,
       "hkjc_badge": "⛔ 馬會 FB0750 無 2/2.5球 同盤（已查全 3 盤：2.5細@1.68、2.5/3細@1.52、3.5細@1.24 · 唔好落）",
       "hkjc_action": "SKIP_NO_LINE",
