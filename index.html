@@ -316,7 +316,9 @@
         <button type="button" class="scope-pill" data-scope="2025-26">2025-26 季</button>
         <button type="button" class="scope-pill" data-scope="2024-25">2024-25 季</button>
         <button type="button" class="scope-pill" data-scope="2023-24">2023-24 季</button>
-        <button type="button" class="scope-pill" data-scope="ALL">📚 全部 4 季總覽</button>
+        <button type="button" class="scope-pill" data-scope="2022-23">2022-23 季</button>
+        <button type="button" class="scope-pill" data-scope="2021-22">2021-22 季</button>
+        <button type="button" class="scope-pill" data-scope="ALL">📚 全部球季總覽</button>
       </div>
 
       <section class="controls">
@@ -383,6 +385,8 @@
 
     function calcStats(list) {
       let w = 0, hw = 0, p = 0, hl = 0, l = 0, net = 0, sumU = 0, n = 0;
+      let hkN = 0, hkNet = 0, hkRealN = 0, hkSumU = 0;
+      let hk180N = 0, hk180Net = 0;
       for (const r of list) {
         if (r.is_pending) continue;
         n++;
@@ -393,12 +397,25 @@
         else l++;
         net += Number(r.profit || 0);
         sumU += Number(r.close_under || 0);
+        if (r.hkjc_eff_profit != null && r.hkjc_eff_source !== "NO_LINE") {
+          hkN++;
+          hkNet += Number(r.hkjc_eff_profit);
+          hkSumU += Number(r.hkjc_eff_under || 0);
+          if (r.hkjc_eff_source === "REAL") hkRealN++;
+          if (r.hkjc_eff_ge_180) {
+            hk180N++;
+            hk180Net += Number(r.hkjc_eff_profit);
+          }
+        }
       }
       const decN = w + hw + hl + l;
       const wr = decN > 0 ? (((w + hw) / decN) * 100).toFixed(1) : "0.0";
       const roi = n > 0 ? ((net / n) * 100).toFixed(1) : "0.0";
       const avgU = n > 0 ? (sumU / n) : 0;
-      return { n, w, hw, p, hl, l, net, wr, roi, avgU };
+      const hkRoi = hkN > 0 ? ((hkNet / hkN) * 100).toFixed(1) : "0.0";
+      const hkAvgU = hkN > 0 ? (hkSumU / hkN) : 0;
+      const hk180Roi = hk180N > 0 ? ((hk180Net / hk180N) * 100).toFixed(1) : "0.0";
+      return { n, w, hw, p, hl, l, net, wr, roi, avgU, hkN, hkNet, hkRoi, hkRealN, hkAvgU, hk180N, hk180Net, hk180Roi };
     }
 
     function renderResultsTab() {
@@ -449,6 +466,9 @@
       const lt188St = calcStats(scopeFiltered.filter(r => Number(r.close_under) < 1.88 - 1e-6));
       const netColor = st.net > 0 ? "var(--green)" : (st.net < 0 ? "var(--red)" : "var(--text)");
       const netSign = st.net >= 0 ? "+" : "";
+      const hkColor = st.hkNet > 0 ? "var(--green)" : (st.hkNet < 0 ? "var(--red)" : "var(--text)");
+      const hkSign = st.hkNet >= 0 ? "+" : "";
+      const hk180Sign = st.hk180Net >= 0 ? "+" : "";
 
       document.getElementById("resKpiGrid").innerHTML = `
         <div class="kpi">
@@ -462,12 +482,17 @@
           <div class="sub">共 ${st.w + st.hw} 場贏盤/贏半 vs ${st.l + st.hl} 場輸盤/輸半</div>
         </div>
         <div class="kpi">
-          <div class="label">💰 終盤細水結算淨利 &amp; ROI</div>
+          <div class="label">💰 Bet365 終盤細水淨利 &amp; ROI</div>
           <div class="val" style="color:${netColor}">${netSign}${st.net.toFixed(2)}u</div>
-          <div class="sub">單場固定 1u 平注 · <strong>ROI ${netSign}${st.roi}%</strong></div>
+          <div class="sub">固定 1u 平注 · <strong>ROI ${netSign}${st.roi}%</strong>（均水 ${st.n ? st.avgU.toFixed(2) : "-"}）</div>
+        </div>
+        <div class="kpi" style="border-color:rgba(245,158,11,0.45);">
+          <div class="label">🇭🇰 馬會終盤細水淨利 &amp; ROI</div>
+          <div class="val" style="color:${hkColor}">${hkSign}${st.hkNet.toFixed(2)}u <span style="font-size:0.95rem;">(${hkSign}${st.hkRoi}%)</span></div>
+          <div class="sub">馬會均水 ${st.hkN ? st.hkAvgU.toFixed(2) : "-"}（含實盤 ${st.hkRealN}場 ＋ 過去 8.22% 抽水折算）｜只買 ≥1.80：${st.hk180N}場 <strong>${hk180Sign}${st.hk180Net.toFixed(2)}u (${hk180Sign}${st.hk180Roi}%)</strong></div>
         </div>
         <div class="kpi">
-          <div class="label">💧 終盤細水均值 &amp; 1.88 對照</div>
+          <div class="label">💧 B365 細水 1.88 觀察對照</div>
           <div class="val" style="color:var(--purple)">${st.n ? st.avgU.toFixed(2) : "-"} <span style="font-size:0.9rem;color:var(--muted);font-weight:600;">(港 ${st.n ? (st.avgU - 1).toFixed(2) : "-"})</span></div>
           <div class="sub">≥1.88：${ge188St.n}場 (${ge188St.net>=0?'+':''}${ge188St.roi}%) ｜ &lt;1.88：${lt188St.n}場 (${lt188St.net>=0?'+':''}${lt188St.roi}%)</div>
         </div>
@@ -528,9 +553,14 @@
               ? `<span style="color:#38bdf8">↘ ${wd.toFixed(2)}</span>`
               : `<span style="color:#fbbf24">↗ +${wd.toFixed(2)}</span>`);
         const liveTag = r.is_live_signal ? ' <span class="badge badge-ou">📡 實盤</span>' : '';
-        const hkjcNote = (r.is_live_signal && r.hkjc_same_line && r.hkjc_odds)
-          ? `<div style="margin-top:2px;font-size:0.75rem;color:#4ade80;">🇭🇰 馬會同盤 @ ${Number(r.hkjc_odds).toFixed(2)}</div>`
-          : '';
+        let hkjcNote = '';
+        if (r.hkjc_eff_source === "NO_LINE") {
+          hkjcNote = '<div style="margin-top:2px;font-size:0.75rem;color:#fca5a5;">🇭🇰 馬會無同盤 (唔落)</div>';
+        } else if (r.hkjc_eff_under != null) {
+          const isReal = r.hkjc_eff_source === "REAL";
+          const hkP = r.hkjc_eff_profit != null ? ` (${r.hkjc_eff_profit >= 0 ? "+" : ""}${Number(r.hkjc_eff_profit).toFixed(2)}u)` : "";
+          hkjcNote = `<div style="margin-top:2px;font-size:0.75rem;color:${isReal ? '#4ade80' : '#fbbf24'};">🇭🇰 馬會${isReal ? '實盤' : '折算'} @ ${Number(r.hkjc_eff_under).toFixed(2)}${hkP}</div>`;
+        }
 
         return `<tr>
           <td style="white-space:nowrap;">
@@ -655,7 +685,7 @@
             lastDate = d;
           }
           const hkjc = it.hkjc || {};
-          const hkjcBadgeCls = hkjc.action === "BET" ? "badge-green" : (hkjc.action === "LOW_ODDS" ? "badge-shift" : "badge-red");
+          const hkjcBadgeCls = hkjc.action === "BET" ? "badge-green" : ((hkjc.action === "LOW_ODDS" || hkjc.action === "PAUSED") ? "badge-shift" : "badge-red");
           const obsBadge = it.b365_ge_188
             ? '<span class="badge badge-ou">📝 觀察：B365 ≥ 1.88</span>'
             : '<span class="badge badge-league">📝 觀察：B365 &lt; 1.88</span>';
