@@ -1,6 +1,6 @@
 {
-  "updated_at_hkt": "2026-12-20 21:42",
-  "now_unix": 1797774158,
+  "updated_at_hkt": "2026-12-20 21:49",
+  "now_unix": 1797774598,
   "leagues": [
     {
       "key": "premier_league",
@@ -93,6 +93,8 @@
         "found_match": true,
         "hkjc_id": "50082256",
         "front_end_id": "FB0746",
+        "pool_status": "SELLINGSTARTED",
+        "selling_stopped": false,
         "same_line": false,
         "hkjc_line": 2.5,
         "hkjc_line_str": "2.5球",
@@ -100,8 +102,8 @@
         "hkjc_over_odds": 2.2,
         "odds_ge_180": false,
         "action": "SKIP_NO_LINE",
-        "badge_text": "⛔ 馬會 FB0746 無同盤（僅開 2.5細 @ 1.59 · 唔好落）",
-        "detail_text": "🇭🇰 馬會即時（FB0746）：**⛔ 無同一條盤，唔好落！**（Bet365 為 2球，馬會僅開 2.5細@1.59 / 2/2.5細@1.75 / 3.5細@1.21）",
+        "badge_text": "⛔ 馬會 FB0746 無 2球 同盤（已查全 3 盤：2.5細@1.59、2/2.5細@1.75、3.5細@1.21 · 唔好落）",
+        "detail_text": "🇭🇰 馬會即時（FB0746）：**⛔ 已核對全部 3 條盤均無 2球，唔好落！**（馬會全開：2.5細@1.59、2/2.5細@1.75、3.5細@1.21）",
         "all_lines": [
           {
             "condition": "2.5",
@@ -459,7 +461,7 @@
       "close_odds_str": "大 1.88 / 細 1.98",
       "close_under_dec": 1.98,
       "close_under_hk": "0.98",
-      "hkjc_target_badge": "⛔ 馬會 FB0743 無同盤（僅開 2.5細 @ 1.68 · 唔好落）",
+      "hkjc_target_badge": "⛔ 馬會 FB0743 無 2球 同盤（已查全 3 盤：2.5細@1.68、2/2.5細@1.90、3.5細@1.22 · 唔好落）",
       "titan_url": "https://vip.titan007.com/changeDetail/overunder.aspx?id=2993913&companyID=8&l=0"
     },
     {
@@ -483,7 +485,7 @@
       "close_odds_str": "大 1.85 / 細 2.00",
       "close_under_dec": 2,
       "close_under_hk": "1.00",
-      "hkjc_target_badge": "⛔ 馬會 FB0744 無同盤（僅開 2.5細 @ 1.95 · 唔好落）",
+      "hkjc_target_badge": "⛔ 馬會 FB0744 無 2/2.5球 同盤（已查全 3 盤：2.5細@1.95、2.5/3細@1.75、3.5細@1.34 · 唔好落）",
       "titan_url": "https://vip.titan007.com/changeDetail/overunder.aspx?id=2993914&companyID=8&l=0"
     },
     {
@@ -507,7 +509,7 @@
       "close_odds_str": "大 1.88 / 細 1.98",
       "close_under_dec": 1.98,
       "close_under_hk": "0.98",
-      "hkjc_target_badge": "⛔ 馬會 FB0772 無同盤（僅開 2.5細 @ 1.75 · 唔好落）",
+      "hkjc_target_badge": "⛔ 馬會 FB0772 無 2球 同盤（已查全 3 盤：2.5細@1.75、2.5/3細@1.58、3.5細@1.28 · 唔好落）",
       "titan_url": "https://vip.titan007.com/changeDetail/overunder.aspx?id=3004007&companyID=8&l=0"
     },
     {
@@ -531,7 +533,7 @@
       "close_odds_str": "大 2.00 / 細 1.85",
       "close_under_dec": 1.85,
       "close_under_hk": "0.85",
-      "hkjc_target_badge": "⛔ 馬會 FB0728 無同盤（僅開 2.5細 @ 1.70 · 唔好落）",
+      "hkjc_target_badge": "⛔ 馬會 FB0728 無 2球 同盤（已查全 3 盤：2.5細@1.70、2.5/3細@1.52、3.5細@1.24 · 唔好落）",
       "titan_url": "https://vip.titan007.com/changeDetail/overunder.aspx?id=3004008&companyID=8&l=0"
     },
     {
@@ -555,7 +557,7 @@
       "close_odds_str": "大 2.00 / 細 1.85",
       "close_under_dec": 1.85,
       "close_under_hk": "0.85",
-      "hkjc_target_badge": "⛔ 馬會 FB0809 無同盤（僅開 3.5細 @ 1.56 · 唔好落）",
+      "hkjc_target_badge": "⛔ 馬會 FB0809 無 2.5/3球 同盤（已查全 3 盤：3.5細@1.56、3/3.5細@1.71、4.5細@1.21 · 唔好落）",
       "titan_url": "https://vip.titan007.com/changeDetail/overunder.aspx?id=3018907&companyID=8&l=0"
     },
     {
@@ -579,7 +581,7 @@
       "close_odds_str": "大 1.93 / 細 1.93",
       "close_under_dec": 1.93,
       "close_under_hk": "0.93",
-      "hkjc_target_badge": "⛔ 馬會 FB0745 無同盤（僅開 2.5細 @ 1.71 · 唔好落）",
+      "hkjc_target_badge": "⛔ 馬會 FB0745 無 2球 同盤（已查全 3 盤：2.5細@1.71、2.5/3細@1.53、3.5細@1.24 · 唔好落）",
       "titan_url": "https://vip.titan007.com/changeDetail/overunder.aspx?id=3013804&companyID=8&l=0"
     },
     {
@@ -603,7 +605,7 @@
       "close_odds_str": "大 1.85 / 細 2.00",
       "close_under_dec": 2,
       "close_under_hk": "1.00",
-      "hkjc_target_badge": "⛔ 馬會 FB0802 無同盤（僅開 2.5細 @ 1.73 · 唔好落）",
+      "hkjc_target_badge": "⛔ 馬會 FB0802 無 2球 同盤（已查全 3 盤：2.5細@1.73、2.5/3細@1.57、3.5細@1.27 · 唔好落）",
       "titan_url": "https://vip.titan007.com/changeDetail/overunder.aspx?id=3023560&companyID=8&l=0"
     }
   ],
@@ -627,7 +629,7 @@
       "close_under_dec": 1.98,
       "close_under_hk": "0.98",
       "b365_ge_188": true,
-      "hkjc_badge": "🇭🇰 馬會 FB0743 同盤 2/2.5細 @ 1.90 ✅",
+      "hkjc_badge": "🇭🇰 馬會 FB0743 同盤 2/2.5細 @ 1.90 ✅ (共開3盤)",
       "hkjc_action": "BET",
       "titan_url": "https://vip.titan007.com/changeDetail/overunder.aspx?id=2993913&companyID=8&l=0"
     },
@@ -650,7 +652,7 @@
       "close_under_dec": 2,
       "close_under_hk": "1.00",
       "b365_ge_188": true,
-      "hkjc_badge": "🇭🇰 馬會 FB0744 同盤 2.5細 @ 1.95 ✅",
+      "hkjc_badge": "🇭🇰 馬會 FB0744 同盤 2.5細 @ 1.95 ✅ (共開3盤)",
       "hkjc_action": "BET",
       "titan_url": "https://vip.titan007.com/changeDetail/overunder.aspx?id=2993914&companyID=8&l=0"
     },
@@ -673,7 +675,7 @@
       "close_under_dec": 2.03,
       "close_under_hk": "1.03",
       "b365_ge_188": true,
-      "hkjc_badge": "⛔ 馬會 FB0771 無同盤（僅開 3.5細 @ 1.62 · 唔好落）",
+      "hkjc_badge": "⛔ 馬會 FB0771 無 3球 同盤（已查全 3 盤：3.5細@1.62、3/3.5細@1.77、4.5細@1.23 · 唔好落）",
       "hkjc_action": "SKIP_NO_LINE",
       "titan_url": "https://vip.titan007.com/changeDetail/overunder.aspx?id=3004002&companyID=8&l=0"
     },
@@ -696,7 +698,7 @@
       "close_under_dec": 1.98,
       "close_under_hk": "0.98",
       "b365_ge_188": true,
-      "hkjc_badge": "⛔ 馬會 FB0772 無同盤（僅開 2.5細 @ 1.75 · 唔好落）",
+      "hkjc_badge": "⛔ 馬會 FB0772 無 2/2.5球 同盤（已查全 3 盤：2.5細@1.75、2.5/3細@1.58、3.5細@1.28 · 唔好落）",
       "hkjc_action": "SKIP_NO_LINE",
       "titan_url": "https://vip.titan007.com/changeDetail/overunder.aspx?id=3004007&companyID=8&l=0"
     },
@@ -719,7 +721,7 @@
       "close_under_dec": 1.85,
       "close_under_hk": "0.85",
       "b365_ge_188": false,
-      "hkjc_badge": "⛔ 馬會 FB0728 無同盤（僅開 2.5細 @ 1.70 · 唔好落）",
+      "hkjc_badge": "⛔ 馬會 FB0728 無 2/2.5球 同盤（已查全 3 盤：2.5細@1.70、2.5/3細@1.52、3.5細@1.24 · 唔好落）",
       "hkjc_action": "SKIP_NO_LINE",
       "titan_url": "https://vip.titan007.com/changeDetail/overunder.aspx?id=3004008&companyID=8&l=0"
     },
@@ -765,7 +767,7 @@
       "close_under_dec": 1.85,
       "close_under_hk": "0.85",
       "b365_ge_188": false,
-      "hkjc_badge": "⛔ 馬會 FB0809 無同盤（僅開 3.5細 @ 1.56 · 唔好落）",
+      "hkjc_badge": "⛔ 馬會 FB0809 無 3球 同盤（已查全 3 盤：3.5細@1.56、3/3.5細@1.71、4.5細@1.21 · 唔好落）",
       "hkjc_action": "SKIP_NO_LINE",
       "titan_url": "https://vip.titan007.com/changeDetail/overunder.aspx?id=3018907&companyID=8&l=0"
     },
@@ -788,7 +790,7 @@
       "close_under_dec": 1.93,
       "close_under_hk": "0.93",
       "b365_ge_188": true,
-      "hkjc_badge": "⛔ 馬會 FB0745 無同盤（僅開 2.5細 @ 1.71 · 唔好落）",
+      "hkjc_badge": "⛔ 馬會 FB0745 無 2/2.5球 同盤（已查全 3 盤：2.5細@1.71、2.5/3細@1.53、3.5細@1.24 · 唔好落）",
       "hkjc_action": "SKIP_NO_LINE",
       "titan_url": "https://vip.titan007.com/changeDetail/overunder.aspx?id=3013804&companyID=8&l=0"
     },
@@ -811,7 +813,7 @@
       "close_under_dec": 2,
       "close_under_hk": "1.00",
       "b365_ge_188": true,
-      "hkjc_badge": "⛔ 馬會 FB0746 無同盤（僅開 2.5細 @ 1.59 · 唔好落）",
+      "hkjc_badge": "⛔ 馬會 FB0746 無 2球 同盤（已查全 3 盤：2.5細@1.59、2/2.5細@1.75、3.5細@1.21 · 唔好落）",
       "hkjc_action": "SKIP_NO_LINE",
       "titan_url": "https://vip.titan007.com/changeDetail/overunder.aspx?id=3023562&companyID=8&l=0"
     },
@@ -834,7 +836,7 @@
       "close_under_dec": 1.88,
       "close_under_hk": "0.88",
       "b365_ge_188": true,
-      "hkjc_badge": "🇭🇰 馬會 FB0729 同盤 3/3.5細 @ 1.93 ✅",
+      "hkjc_badge": "🇭🇰 馬會 FB0729 同盤 3/3.5細 @ 1.93 ✅ (共開3盤)",
       "hkjc_action": "BET",
       "titan_url": "https://vip.titan007.com/changeDetail/overunder.aspx?id=3004000&companyID=8&l=0"
     },
@@ -857,7 +859,7 @@
       "close_under_dec": 2.03,
       "close_under_hk": "1.03",
       "b365_ge_188": true,
-      "hkjc_badge": "🇭🇰 馬會 FB0754 同盤 3/3.5細 @ 1.88 ✅",
+      "hkjc_badge": "🇭🇰 馬會 FB0754 同盤 3/3.5細 @ 1.88 ✅ (共開3盤)",
       "hkjc_action": "BET",
       "titan_url": "https://vip.titan007.com/changeDetail/overunder.aspx?id=3018911&companyID=8&l=0"
     },
@@ -903,7 +905,7 @@
       "close_under_dec": 1.98,
       "close_under_hk": "0.98",
       "b365_ge_188": true,
-      "hkjc_badge": "🇭🇰 馬會 FB0748 同盤 2.5細 @ 1.93 ✅",
+      "hkjc_badge": "🇭🇰 馬會 FB0748 同盤 2.5細 @ 1.93 ✅ (共開3盤)",
       "hkjc_action": "BET",
       "titan_url": "https://vip.titan007.com/changeDetail/overunder.aspx?id=3013802&companyID=8&l=0"
     },
@@ -926,7 +928,7 @@
       "close_under_dec": 2.05,
       "close_under_hk": "1.05",
       "b365_ge_188": true,
-      "hkjc_badge": "🇭🇰 馬會 FB0808 同盤 2/2.5細 @ 1.87 ✅",
+      "hkjc_badge": "🇭🇰 馬會 FB0808 同盤 2/2.5細 @ 1.87 ✅ (共開3盤)",
       "hkjc_action": "BET",
       "titan_url": "https://vip.titan007.com/changeDetail/overunder.aspx?id=3013807&companyID=8&l=0"
     },
@@ -949,7 +951,7 @@
       "close_under_dec": 2,
       "close_under_hk": "1.00",
       "b365_ge_188": true,
-      "hkjc_badge": "⛔ 馬會 FB0802 無同盤（僅開 2.5細 @ 1.73 · 唔好落）",
+      "hkjc_badge": "⛔ 馬會 FB0802 無 2/2.5球 同盤（已查全 3 盤：2.5細@1.73、2.5/3細@1.57、3.5細@1.27 · 唔好落）",
       "hkjc_action": "SKIP_NO_LINE",
       "titan_url": "https://vip.titan007.com/changeDetail/overunder.aspx?id=3023560&companyID=8&l=0"
     },
@@ -972,7 +974,7 @@
       "close_under_dec": 1.83,
       "close_under_hk": "0.83",
       "b365_ge_188": false,
-      "hkjc_badge": "⛔ 馬會 FB0751 無同盤（僅開 2.5細 @ 2.35 · 唔好落）",
+      "hkjc_badge": "⛔ 馬會 FB0751 無 3球 同盤（已查全 3 盤：2.5細@2.35、3/3.5細@1.64、3.5細@1.51 · 唔好落）",
       "hkjc_action": "SKIP_NO_LINE",
       "titan_url": "https://vip.titan007.com/changeDetail/overunder.aspx?id=3018910&companyID=8&l=0"
     },
@@ -995,7 +997,7 @@
       "close_under_dec": 2.03,
       "close_under_hk": "1.03",
       "b365_ge_188": true,
-      "hkjc_badge": "🇭🇰 馬會 FB0807 同盤 3/3.5細 @ 1.89 ✅",
+      "hkjc_badge": "🇭🇰 馬會 FB0807 同盤 3/3.5細 @ 1.89 ✅ (共開3盤)",
       "hkjc_action": "BET",
       "titan_url": "https://vip.titan007.com/changeDetail/overunder.aspx?id=2993907&companyID=8&l=0"
     },
@@ -1018,7 +1020,7 @@
       "close_under_dec": 1.98,
       "close_under_hk": "0.98",
       "b365_ge_188": true,
-      "hkjc_badge": "🇭🇰 馬會 FB0805 同盤 3.5細 @ 1.89 ✅",
+      "hkjc_badge": "🇭🇰 馬會 FB0805 同盤 3.5細 @ 1.89 ✅ (共開3盤)",
       "hkjc_action": "BET",
       "titan_url": "https://vip.titan007.com/changeDetail/overunder.aspx?id=3013805&companyID=8&l=0"
     },
@@ -1041,7 +1043,7 @@
       "close_under_dec": 1.85,
       "close_under_hk": "0.85",
       "b365_ge_188": false,
-      "hkjc_badge": "⛔ 馬會 FB0750 無同盤（僅開 2.5細 @ 1.68 · 唔好落）",
+      "hkjc_badge": "⛔ 馬會 FB0750 無 2/2.5球 同盤（已查全 3 盤：2.5細@1.68、2.5/3細@1.52、3.5細@1.24 · 唔好落）",
       "hkjc_action": "SKIP_NO_LINE",
       "titan_url": "https://vip.titan007.com/changeDetail/overunder.aspx?id=3023564&companyID=8&l=0"
     }
@@ -1254,6 +1256,10 @@
       "hkjc_odds": 1.98,
       "hkjc_ge_180": true,
       "hkjc_profit": -1,
+      "hkjc_eff_under": 1.98,
+      "hkjc_eff_source": "REAL",
+      "hkjc_eff_profit": -1,
+      "hkjc_eff_ge_180": true,
       "titan_url": "https://vip.titan007.com/changeDetail/overunder.aspx?id=3008409&companyID=8&l=0"
     },
     {
@@ -1297,6 +1303,10 @@
       "hkjc_odds": 2.02,
       "hkjc_ge_180": true,
       "hkjc_profit": 1.02,
+      "hkjc_eff_under": 2.02,
+      "hkjc_eff_source": "REAL",
+      "hkjc_eff_profit": 1.02,
+      "hkjc_eff_ge_180": true,
       "titan_url": "https://vip.titan007.com/changeDetail/overunder.aspx?id=3008407&companyID=8&l=0"
     },
     {
@@ -1340,6 +1350,10 @@
       "hkjc_odds": 1.66,
       "hkjc_ge_180": false,
       "hkjc_profit": null,
+      "hkjc_eff_under": null,
+      "hkjc_eff_source": "NO_LINE",
+      "hkjc_eff_profit": null,
+      "hkjc_eff_ge_180": false,
       "titan_url": "https://vip.titan007.com/changeDetail/overunder.aspx?id=2993911&companyID=8&l=0"
     },
     {
@@ -1383,6 +1397,10 @@
       "hkjc_odds": 2.02,
       "hkjc_ge_180": true,
       "hkjc_profit": -0.5,
+      "hkjc_eff_under": 2.02,
+      "hkjc_eff_source": "REAL",
+      "hkjc_eff_profit": -0.5,
+      "hkjc_eff_ge_180": true,
       "titan_url": "https://vip.titan007.com/changeDetail/overunder.aspx?id=2993899&companyID=8&l=0"
     },
     {
@@ -1426,6 +1444,10 @@
       "hkjc_odds": null,
       "hkjc_ge_180": false,
       "hkjc_profit": null,
+      "hkjc_eff_under": 1.84,
+      "hkjc_eff_source": "EST",
+      "hkjc_eff_profit": 0.84,
+      "hkjc_eff_ge_180": true,
       "titan_url": "https://vip.titan007.com/changeDetail/overunder.aspx?id=2993903&companyID=8&l=0"
     },
     {
@@ -1469,6 +1491,10 @@
       "hkjc_odds": null,
       "hkjc_ge_180": false,
       "hkjc_profit": null,
+      "hkjc_eff_under": 1.97,
+      "hkjc_eff_source": "EST",
+      "hkjc_eff_profit": -1,
+      "hkjc_eff_ge_180": true,
       "titan_url": "https://vip.titan007.com/changeDetail/overunder.aspx?id=3023555&companyID=8&l=0"
     },
     {
@@ -1512,6 +1538,10 @@
       "hkjc_odds": null,
       "hkjc_ge_180": false,
       "hkjc_profit": null,
+      "hkjc_eff_under": 1.92,
+      "hkjc_eff_source": "EST",
+      "hkjc_eff_profit": -1,
+      "hkjc_eff_ge_180": true,
       "titan_url": "https://vip.titan007.com/changeDetail/overunder.aspx?id=3003998&companyID=8&l=0"
     },
     {
@@ -1555,6 +1585,10 @@
       "hkjc_odds": null,
       "hkjc_ge_180": false,
       "hkjc_profit": null,
+      "hkjc_eff_under": 1.94,
+      "hkjc_eff_source": "EST",
+      "hkjc_eff_profit": -1,
+      "hkjc_eff_ge_180": true,
       "titan_url": "https://vip.titan007.com/changeDetail/overunder.aspx?id=3013792&companyID=8&l=0"
     },
     {
@@ -1598,6 +1632,10 @@
       "hkjc_odds": null,
       "hkjc_ge_180": false,
       "hkjc_profit": null,
+      "hkjc_eff_under": 1.94,
+      "hkjc_eff_source": "EST",
+      "hkjc_eff_profit": 0.47,
+      "hkjc_eff_ge_180": true,
       "titan_url": "https://vip.titan007.com/changeDetail/overunder.aspx?id=2995428&companyID=8&l=0"
     },
     {
@@ -1641,6 +1679,10 @@
       "hkjc_odds": null,
       "hkjc_ge_180": false,
       "hkjc_profit": null,
+      "hkjc_eff_under": 1.89,
+      "hkjc_eff_source": "EST",
+      "hkjc_eff_profit": 0.89,
+      "hkjc_eff_ge_180": true,
       "titan_url": "https://vip.titan007.com/changeDetail/overunder.aspx?id=2995425&companyID=8&l=0"
     },
     {
@@ -1684,6 +1726,10 @@
       "hkjc_odds": null,
       "hkjc_ge_180": false,
       "hkjc_profit": null,
+      "hkjc_eff_under": 1.82,
+      "hkjc_eff_source": "EST",
+      "hkjc_eff_profit": 0.82,
+      "hkjc_eff_ge_180": true,
       "titan_url": "https://vip.titan007.com/changeDetail/overunder.aspx?id=3008398&companyID=8&l=0"
     },
     {
@@ -1727,6 +1773,10 @@
       "hkjc_odds": null,
       "hkjc_ge_180": false,
       "hkjc_profit": null,
+      "hkjc_eff_under": 1.8,
+      "hkjc_eff_source": "EST",
+      "hkjc_eff_profit": 0.8,
+      "hkjc_eff_ge_180": true,
       "titan_url": "https://vip.titan007.com/changeDetail/overunder.aspx?id=3008401&companyID=8&l=0"
     },
     {
@@ -1770,6 +1820,10 @@
       "hkjc_odds": null,
       "hkjc_ge_180": false,
       "hkjc_profit": null,
+      "hkjc_eff_under": 1.87,
+      "hkjc_eff_source": "EST",
+      "hkjc_eff_profit": -1,
+      "hkjc_eff_ge_180": true,
       "titan_url": "https://vip.titan007.com/changeDetail/overunder.aspx?id=2993887&companyID=8&l=0"
     },
     {
@@ -1813,6 +1867,10 @@
       "hkjc_odds": null,
       "hkjc_ge_180": false,
       "hkjc_profit": null,
+      "hkjc_eff_under": 1.92,
+      "hkjc_eff_source": "EST",
+      "hkjc_eff_profit": -1,
+      "hkjc_eff_ge_180": true,
       "titan_url": "https://vip.titan007.com/changeDetail/overunder.aspx?id=2993890&companyID=8&l=0"
     },
     {
@@ -1856,6 +1914,10 @@
       "hkjc_odds": null,
       "hkjc_ge_180": false,
       "hkjc_profit": null,
+      "hkjc_eff_under": 1.94,
+      "hkjc_eff_source": "EST",
+      "hkjc_eff_profit": 0.94,
+      "hkjc_eff_ge_180": true,
       "titan_url": "https://vip.titan007.com/changeDetail/overunder.aspx?id=3003986&companyID=8&l=0"
     },
     {
@@ -1899,6 +1961,10 @@
       "hkjc_odds": null,
       "hkjc_ge_180": false,
       "hkjc_profit": null,
+      "hkjc_eff_under": 2.01,
+      "hkjc_eff_source": "EST",
+      "hkjc_eff_profit": -1,
+      "hkjc_eff_ge_180": true,
       "titan_url": "https://vip.titan007.com/changeDetail/overunder.aspx?id=2993889&companyID=8&l=0"
     },
     {
@@ -1942,6 +2008,10 @@
       "hkjc_odds": null,
       "hkjc_ge_180": false,
       "hkjc_profit": null,
+      "hkjc_eff_under": 1.92,
+      "hkjc_eff_source": "EST",
+      "hkjc_eff_profit": 0.92,
+      "hkjc_eff_ge_180": true,
       "titan_url": "https://vip.titan007.com/changeDetail/overunder.aspx?id=3003987&companyID=8&l=0"
     },
     {
@@ -1985,6 +2055,10 @@
       "hkjc_odds": null,
       "hkjc_ge_180": false,
       "hkjc_profit": null,
+      "hkjc_eff_under": 1.82,
+      "hkjc_eff_source": "EST",
+      "hkjc_eff_profit": 0.82,
+      "hkjc_eff_ge_180": true,
       "titan_url": "https://vip.titan007.com/changeDetail/overunder.aspx?id=3002132&companyID=8&l=0"
     },
     {
@@ -2028,6 +2102,10 @@
       "hkjc_odds": null,
       "hkjc_ge_180": false,
       "hkjc_profit": null,
+      "hkjc_eff_under": 1.77,
+      "hkjc_eff_source": "EST",
+      "hkjc_eff_profit": 0.77,
+      "hkjc_eff_ge_180": false,
       "titan_url": "https://vip.titan007.com/changeDetail/overunder.aspx?id=3008373&companyID=8&l=0"
     },
     {
@@ -2071,6 +2149,10 @@
       "hkjc_odds": null,
       "hkjc_ge_180": false,
       "hkjc_profit": null,
+      "hkjc_eff_under": 1.8,
+      "hkjc_eff_source": "EST",
+      "hkjc_eff_profit": 0.8,
+      "hkjc_eff_ge_180": true,
       "titan_url": "https://vip.titan007.com/changeDetail/overunder.aspx?id=3018887&companyID=8&l=0"
     },
     {
@@ -2114,6 +2196,10 @@
       "hkjc_odds": null,
       "hkjc_ge_180": false,
       "hkjc_profit": null,
+      "hkjc_eff_under": 1.97,
+      "hkjc_eff_source": "EST",
+      "hkjc_eff_profit": 0.97,
+      "hkjc_eff_ge_180": true,
       "titan_url": "https://vip.titan007.com/changeDetail/overunder.aspx?id=2911002&companyID=8&l=0"
     },
     {
@@ -2157,6 +2243,10 @@
       "hkjc_odds": null,
       "hkjc_ge_180": false,
       "hkjc_profit": null,
+      "hkjc_eff_under": 1.89,
+      "hkjc_eff_source": "EST",
+      "hkjc_eff_profit": -1,
+      "hkjc_eff_ge_180": true,
       "titan_url": "https://vip.titan007.com/changeDetail/overunder.aspx?id=3002124&companyID=8&l=0"
     },
     {
@@ -2200,6 +2290,10 @@
       "hkjc_odds": null,
       "hkjc_ge_180": false,
       "hkjc_profit": null,
+      "hkjc_eff_under": 1.94,
+      "hkjc_eff_source": "EST",
+      "hkjc_eff_profit": -1,
+      "hkjc_eff_ge_180": true,
       "titan_url": "https://vip.titan007.com/changeDetail/overunder.aspx?id=2910994&companyID=8&l=0"
     },
     {
@@ -2243,6 +2337,10 @@
       "hkjc_odds": null,
       "hkjc_ge_180": false,
       "hkjc_profit": null,
+      "hkjc_eff_under": 1.8,
+      "hkjc_eff_source": "EST",
+      "hkjc_eff_profit": 0.8,
+      "hkjc_eff_ge_180": true,
       "titan_url": "https://vip.titan007.com/changeDetail/overunder.aspx?id=2995408&companyID=8&l=0"
     },
     {
@@ -2286,6 +2384,10 @@
       "hkjc_odds": null,
       "hkjc_ge_180": false,
       "hkjc_profit": null,
+      "hkjc_eff_under": 1.73,
+      "hkjc_eff_source": "EST",
+      "hkjc_eff_profit": 0.73,
+      "hkjc_eff_ge_180": false,
       "titan_url": "https://vip.titan007.com/changeDetail/overunder.aspx?id=2993884&companyID=8&l=0"
     },
     {
@@ -2329,6 +2431,10 @@
       "hkjc_odds": null,
       "hkjc_ge_180": false,
       "hkjc_profit": null,
+      "hkjc_eff_under": 1.84,
+      "hkjc_eff_source": "EST",
+      "hkjc_eff_profit": -0.5,
+      "hkjc_eff_ge_180": true,
       "titan_url": "https://vip.titan007.com/changeDetail/overunder.aspx?id=3008348&companyID=8&l=0"
     },
     {
@@ -2372,6 +2478,10 @@
       "hkjc_odds": null,
       "hkjc_ge_180": false,
       "hkjc_profit": null,
+      "hkjc_eff_under": 1.87,
+      "hkjc_eff_source": "EST",
+      "hkjc_eff_profit": 0.87,
+      "hkjc_eff_ge_180": true,
       "titan_url": "https://vip.titan007.com/changeDetail/overunder.aspx?id=3008347&companyID=8&l=0"
     },
     {
@@ -2415,6 +2525,10 @@
       "hkjc_odds": null,
       "hkjc_ge_180": false,
       "hkjc_profit": null,
+      "hkjc_eff_under": 1.89,
+      "hkjc_eff_source": "EST",
+      "hkjc_eff_profit": 0.89,
+      "hkjc_eff_ge_180": true,
       "titan_url": "https://vip.titan007.com/changeDetail/overunder.aspx?id=3008346&companyID=8&l=0"
     },
     {
@@ -2458,6 +2572,10 @@
       "hkjc_odds": null,
       "hkjc_ge_180": false,
       "hkjc_profit": null,
+      "hkjc_eff_under": 1.94,
+      "hkjc_eff_source": "EST",
+      "hkjc_eff_profit": 0.94,
+      "hkjc_eff_ge_180": true,
       "titan_url": "https://vip.titan007.com/changeDetail/overunder.aspx?id=3008345&companyID=8&l=0"
     },
     {
@@ -2501,6 +2619,10 @@
       "hkjc_odds": null,
       "hkjc_ge_180": false,
       "hkjc_profit": null,
+      "hkjc_eff_under": 1.75,
+      "hkjc_eff_source": "EST",
+      "hkjc_eff_profit": -1,
+      "hkjc_eff_ge_180": false,
       "titan_url": "https://vip.titan007.com/changeDetail/overunder.aspx?id=2995401&companyID=8&l=0"
     },
     {
@@ -2544,6 +2666,10 @@
       "hkjc_odds": null,
       "hkjc_ge_180": false,
       "hkjc_profit": null,
+      "hkjc_eff_under": 1.8,
+      "hkjc_eff_source": "EST",
+      "hkjc_eff_profit": -1,
+      "hkjc_eff_ge_180": true,
       "titan_url": "https://vip.titan007.com/changeDetail/overunder.aspx?id=2993865&companyID=8&l=0"
     },
     {
@@ -2587,6 +2713,10 @@
       "hkjc_odds": null,
       "hkjc_ge_180": false,
       "hkjc_profit": null,
+      "hkjc_eff_under": 1.84,
+      "hkjc_eff_source": "EST",
+      "hkjc_eff_profit": 0.42,
+      "hkjc_eff_ge_180": true,
       "titan_url": "https://vip.titan007.com/changeDetail/overunder.aspx?id=2995400&companyID=8&l=0"
     },
     {
@@ -2630,6 +2760,10 @@
       "hkjc_odds": null,
       "hkjc_ge_180": false,
       "hkjc_profit": null,
+      "hkjc_eff_under": 1.84,
+      "hkjc_eff_source": "EST",
+      "hkjc_eff_profit": 0.84,
+      "hkjc_eff_ge_180": true,
       "titan_url": "https://vip.titan007.com/changeDetail/overunder.aspx?id=2995405&companyID=8&l=0"
     },
     {
@@ -2673,6 +2807,10 @@
       "hkjc_odds": null,
       "hkjc_ge_180": false,
       "hkjc_profit": null,
+      "hkjc_eff_under": 1.8,
+      "hkjc_eff_source": "EST",
+      "hkjc_eff_profit": 0.8,
+      "hkjc_eff_ge_180": true,
       "titan_url": "https://vip.titan007.com/changeDetail/overunder.aspx?id=2995399&companyID=8&l=0"
     },
     {
@@ -2716,6 +2854,10 @@
       "hkjc_odds": null,
       "hkjc_ge_180": false,
       "hkjc_profit": null,
+      "hkjc_eff_under": 1.94,
+      "hkjc_eff_source": "EST",
+      "hkjc_eff_profit": 0.94,
+      "hkjc_eff_ge_180": true,
       "titan_url": "https://vip.titan007.com/changeDetail/overunder.aspx?id=2995398&companyID=8&l=0"
     },
     {
@@ -2759,6 +2901,10 @@
       "hkjc_odds": null,
       "hkjc_ge_180": false,
       "hkjc_profit": null,
+      "hkjc_eff_under": 1.89,
+      "hkjc_eff_source": "EST",
+      "hkjc_eff_profit": 0.89,
+      "hkjc_eff_ge_180": true,
       "titan_url": "https://vip.titan007.com/changeDetail/overunder.aspx?id=3018872&companyID=8&l=0"
     },
     {
@@ -2802,6 +2948,10 @@
       "hkjc_odds": null,
       "hkjc_ge_180": false,
       "hkjc_profit": null,
+      "hkjc_eff_under": 1.97,
+      "hkjc_eff_source": "EST",
+      "hkjc_eff_profit": 0.97,
+      "hkjc_eff_ge_180": true,
       "titan_url": "https://vip.titan007.com/changeDetail/overunder.aspx?id=3008337&companyID=8&l=0"
     },
     {
@@ -2845,6 +2995,10 @@
       "hkjc_odds": null,
       "hkjc_ge_180": false,
       "hkjc_profit": null,
+      "hkjc_eff_under": 1.94,
+      "hkjc_eff_source": "EST",
+      "hkjc_eff_profit": 0.94,
+      "hkjc_eff_ge_180": true,
       "titan_url": "https://vip.titan007.com/changeDetail/overunder.aspx?id=2995393&companyID=8&l=0"
     },
     {
@@ -2888,6 +3042,10 @@
       "hkjc_odds": null,
       "hkjc_ge_180": false,
       "hkjc_profit": null,
+      "hkjc_eff_under": 1.89,
+      "hkjc_eff_source": "EST",
+      "hkjc_eff_profit": 0.89,
+      "hkjc_eff_ge_180": true,
       "titan_url": "https://vip.titan007.com/changeDetail/overunder.aspx?id=2995391&companyID=8&l=0"
     },
     {
@@ -2931,6 +3089,10 @@
       "hkjc_odds": null,
       "hkjc_ge_180": false,
       "hkjc_profit": null,
+      "hkjc_eff_under": 1.75,
+      "hkjc_eff_source": "EST",
+      "hkjc_eff_profit": -1,
+      "hkjc_eff_ge_180": false,
       "titan_url": "https://vip.titan007.com/changeDetail/overunder.aspx?id=2995395&companyID=8&l=0"
     },
     {
@@ -2974,6 +3136,10 @@
       "hkjc_odds": null,
       "hkjc_ge_180": false,
       "hkjc_profit": null,
+      "hkjc_eff_under": 1.87,
+      "hkjc_eff_source": "EST",
+      "hkjc_eff_profit": -1,
+      "hkjc_eff_ge_180": true,
       "titan_url": "https://vip.titan007.com/changeDetail/overunder.aspx?id=3018861&companyID=8&l=0"
     },
     {
@@ -3017,6 +3183,10 @@
       "hkjc_odds": null,
       "hkjc_ge_180": false,
       "hkjc_profit": null,
+      "hkjc_eff_under": 1.87,
+      "hkjc_eff_source": "EST",
+      "hkjc_eff_profit": 0.87,
+      "hkjc_eff_ge_180": true,
       "titan_url": "https://vip.titan007.com/changeDetail/overunder.aspx?id=3008319&companyID=8&l=0"
     },
     {
@@ -3060,6 +3230,10 @@
       "hkjc_odds": null,
       "hkjc_ge_180": false,
       "hkjc_profit": null,
+      "hkjc_eff_under": 1.84,
+      "hkjc_eff_source": "EST",
+      "hkjc_eff_profit": 0.84,
+      "hkjc_eff_ge_180": true,
       "titan_url": "https://vip.titan007.com/changeDetail/overunder.aspx?id=2995383&companyID=8&l=0"
     },
     {
@@ -3103,6 +3277,10 @@
       "hkjc_odds": null,
       "hkjc_ge_180": false,
       "hkjc_profit": null,
+      "hkjc_eff_under": 1.94,
+      "hkjc_eff_source": "EST",
+      "hkjc_eff_profit": -1,
+      "hkjc_eff_ge_180": true,
       "titan_url": "https://vip.titan007.com/changeDetail/overunder.aspx?id=2993845&companyID=8&l=0"
     },
     {
@@ -3146,6 +3324,10 @@
       "hkjc_odds": null,
       "hkjc_ge_180": false,
       "hkjc_profit": null,
+      "hkjc_eff_under": 1.75,
+      "hkjc_eff_source": "EST",
+      "hkjc_eff_profit": -0.5,
+      "hkjc_eff_ge_180": false,
       "titan_url": "https://vip.titan007.com/changeDetail/overunder.aspx?id=3003927&companyID=8&l=0"
     },
     {
@@ -3189,6 +3371,10 @@
       "hkjc_odds": null,
       "hkjc_ge_180": false,
       "hkjc_profit": null,
+      "hkjc_eff_under": 1.77,
+      "hkjc_eff_source": "EST",
+      "hkjc_eff_profit": 0.77,
+      "hkjc_eff_ge_180": false,
       "titan_url": "https://vip.titan007.com/changeDetail/overunder.aspx?id=3003914&companyID=8&l=0"
     },
     {
@@ -3232,6 +3418,10 @@
       "hkjc_odds": null,
       "hkjc_ge_180": false,
       "hkjc_profit": null,
+      "hkjc_eff_under": 1.97,
+      "hkjc_eff_source": "EST",
+      "hkjc_eff_profit": 0,
+      "hkjc_eff_ge_180": true,
       "titan_url": "https://vip.titan007.com/changeDetail/overunder.aspx?id=3003909&companyID=8&l=0"
     },
     {
@@ -3275,6 +3465,10 @@
       "hkjc_odds": null,
       "hkjc_ge_180": false,
       "hkjc_profit": null,
+      "hkjc_eff_under": 1.94,
+      "hkjc_eff_source": "EST",
+      "hkjc_eff_profit": 0.94,
+      "hkjc_eff_ge_180": true,
       "titan_url": "https://vip.titan007.com/changeDetail/overunder.aspx?id=2995365&companyID=8&l=0"
     },
     {
@@ -3318,6 +3512,10 @@
       "hkjc_odds": null,
       "hkjc_ge_180": false,
       "hkjc_profit": null,
+      "hkjc_eff_under": 1.8,
+      "hkjc_eff_source": "EST",
+      "hkjc_eff_profit": 0.8,
+      "hkjc_eff_ge_180": true,
       "titan_url": "https://vip.titan007.com/changeDetail/overunder.aspx?id=2993815&companyID=8&l=0"
     },
     {
@@ -3361,6 +3559,10 @@
       "hkjc_odds": null,
       "hkjc_ge_180": false,
       "hkjc_profit": null,
+      "hkjc_eff_under": 1.89,
+      "hkjc_eff_source": "EST",
+      "hkjc_eff_profit": -1,
+      "hkjc_eff_ge_180": true,
       "titan_url": "https://vip.titan007.com/changeDetail/overunder.aspx?id=3008268&companyID=8&l=0"
     },
     {
@@ -3404,6 +3606,10 @@
       "hkjc_odds": null,
       "hkjc_ge_180": false,
       "hkjc_profit": null,
+      "hkjc_eff_under": 1.8,
+      "hkjc_eff_source": "EST",
+      "hkjc_eff_profit": 0.8,
+      "hkjc_eff_ge_180": true,
       "titan_url": "https://vip.titan007.com/changeDetail/overunder.aspx?id=3023471&companyID=8&l=0"
     },
     {
@@ -3447,6 +3653,10 @@
       "hkjc_odds": null,
       "hkjc_ge_180": false,
       "hkjc_profit": null,
+      "hkjc_eff_under": 1.89,
+      "hkjc_eff_source": "EST",
+      "hkjc_eff_profit": -1,
+      "hkjc_eff_ge_180": true,
       "titan_url": "https://vip.titan007.com/changeDetail/overunder.aspx?id=3023458&companyID=8&l=0"
     },
     {
@@ -3490,6 +3700,10 @@
       "hkjc_odds": null,
       "hkjc_ge_180": false,
       "hkjc_profit": null,
+      "hkjc_eff_under": 1.94,
+      "hkjc_eff_source": "EST",
+      "hkjc_eff_profit": -1,
+      "hkjc_eff_ge_180": true,
       "titan_url": "https://vip.titan007.com/changeDetail/overunder.aspx?id=3008184&companyID=8&l=0"
     },
     {
@@ -3533,6 +3747,10 @@
       "hkjc_odds": null,
       "hkjc_ge_180": false,
       "hkjc_profit": null,
+      "hkjc_eff_under": 1.84,
+      "hkjc_eff_source": "EST",
+      "hkjc_eff_profit": -1,
+      "hkjc_eff_ge_180": true,
       "titan_url": "https://vip.titan007.com/changeDetail/overunder.aspx?id=3003858&companyID=8&l=0"
     },
     {
@@ -3576,6 +3794,10 @@
       "hkjc_odds": null,
       "hkjc_ge_180": false,
       "hkjc_profit": null,
+      "hkjc_eff_under": 1.8,
+      "hkjc_eff_source": "EST",
+      "hkjc_eff_profit": 0.8,
+      "hkjc_eff_ge_180": true,
       "titan_url": "https://vip.titan007.com/changeDetail/overunder.aspx?id=2995309&companyID=8&l=0"
     },
     {
@@ -3619,6 +3841,10 @@
       "hkjc_odds": null,
       "hkjc_ge_180": false,
       "hkjc_profit": null,
+      "hkjc_eff_under": 1.87,
+      "hkjc_eff_source": "EST",
+      "hkjc_eff_profit": 0,
+      "hkjc_eff_ge_180": true,
       "titan_url": "https://vip.titan007.com/changeDetail/overunder.aspx?id=3003856&companyID=8&l=0"
     },
     {
@@ -3662,6 +3888,10 @@
       "hkjc_odds": null,
       "hkjc_ge_180": false,
       "hkjc_profit": null,
+      "hkjc_eff_under": 1.75,
+      "hkjc_eff_source": "EST",
+      "hkjc_eff_profit": -1,
+      "hkjc_eff_ge_180": false,
       "titan_url": "https://vip.titan007.com/changeDetail/overunder.aspx?id=3003855&companyID=8&l=0"
     },
     {
@@ -3705,6 +3935,10 @@
       "hkjc_odds": null,
       "hkjc_ge_180": false,
       "hkjc_profit": null,
+      "hkjc_eff_under": 1.94,
+      "hkjc_eff_source": "EST",
+      "hkjc_eff_profit": 0.94,
+      "hkjc_eff_ge_180": true,
       "titan_url": "https://vip.titan007.com/changeDetail/overunder.aspx?id=2995313&companyID=8&l=0"
     },
     {
@@ -3748,6 +3982,10 @@
       "hkjc_odds": null,
       "hkjc_ge_180": false,
       "hkjc_profit": null,
+      "hkjc_eff_under": 1.97,
+      "hkjc_eff_source": "EST",
+      "hkjc_eff_profit": 0.97,
+      "hkjc_eff_ge_180": true,
       "titan_url": "https://vip.titan007.com/changeDetail/overunder.aspx?id=2993761&companyID=8&l=0"
     },
     {
@@ -3791,6 +4029,10 @@
       "hkjc_odds": null,
       "hkjc_ge_180": false,
       "hkjc_profit": null,
+      "hkjc_eff_under": 1.84,
+      "hkjc_eff_source": "EST",
+      "hkjc_eff_profit": 0.84,
+      "hkjc_eff_ge_180": true,
       "titan_url": "https://vip.titan007.com/changeDetail/overunder.aspx?id=3003853&companyID=8&l=0"
     },
     {
@@ -3834,6 +4076,10 @@
       "hkjc_odds": null,
       "hkjc_ge_180": false,
       "hkjc_profit": null,
+      "hkjc_eff_under": 1.94,
+      "hkjc_eff_source": "EST",
+      "hkjc_eff_profit": -1,
+      "hkjc_eff_ge_180": true,
       "titan_url": "https://vip.titan007.com/changeDetail/overunder.aspx?id=3008166&companyID=8&l=0"
     },
     {
@@ -3877,6 +4123,10 @@
       "hkjc_odds": null,
       "hkjc_ge_180": false,
       "hkjc_profit": null,
+      "hkjc_eff_under": 1.94,
+      "hkjc_eff_source": "EST",
+      "hkjc_eff_profit": -1,
+      "hkjc_eff_ge_180": true,
       "titan_url": "https://vip.titan007.com/changeDetail/overunder.aspx?id=3013642&companyID=8&l=0"
     },
     {
@@ -3920,6 +4170,10 @@
       "hkjc_odds": null,
       "hkjc_ge_180": false,
       "hkjc_profit": null,
+      "hkjc_eff_under": 1.94,
+      "hkjc_eff_source": "EST",
+      "hkjc_eff_profit": 0.94,
+      "hkjc_eff_ge_180": true,
       "titan_url": "https://vip.titan007.com/changeDetail/overunder.aspx?id=3023436&companyID=8&l=0"
     },
     {
@@ -3963,6 +4217,10 @@
       "hkjc_odds": null,
       "hkjc_ge_180": false,
       "hkjc_profit": null,
+      "hkjc_eff_under": 1.82,
+      "hkjc_eff_source": "EST",
+      "hkjc_eff_profit": -1,
+      "hkjc_eff_ge_180": true,
       "titan_url": "https://vip.titan007.com/changeDetail/overunder.aspx?id=2789493&companyID=8&l=0"
     },
     {
@@ -4006,6 +4264,10 @@
       "hkjc_odds": null,
       "hkjc_ge_180": false,
       "hkjc_profit": null,
+      "hkjc_eff_under": 1.97,
+      "hkjc_eff_source": "EST",
+      "hkjc_eff_profit": 0.485,
+      "hkjc_eff_ge_180": true,
       "titan_url": "https://vip.titan007.com/changeDetail/overunder.aspx?id=2800316&companyID=8&l=0"
     },
     {
@@ -4049,6 +4311,10 @@
       "hkjc_odds": null,
       "hkjc_ge_180": false,
       "hkjc_profit": null,
+      "hkjc_eff_under": 1.8,
+      "hkjc_eff_source": "EST",
+      "hkjc_eff_profit": 0.8,
+      "hkjc_eff_ge_180": true,
       "titan_url": "https://vip.titan007.com/changeDetail/overunder.aspx?id=2784847&companyID=8&l=0"
     },
     {
@@ -4092,6 +4358,10 @@
       "hkjc_odds": null,
       "hkjc_ge_180": false,
       "hkjc_profit": null,
+      "hkjc_eff_under": 1.92,
+      "hkjc_eff_source": "EST",
+      "hkjc_eff_profit": -1,
+      "hkjc_eff_ge_180": true,
       "titan_url": "https://vip.titan007.com/changeDetail/overunder.aspx?id=2789490&companyID=8&l=0"
     },
     {
@@ -4135,6 +4405,10 @@
       "hkjc_odds": null,
       "hkjc_ge_180": false,
       "hkjc_profit": null,
+      "hkjc_eff_under": 1.97,
+      "hkjc_eff_source": "EST",
+      "hkjc_eff_profit": 0,
+      "hkjc_eff_ge_180": true,
       "titan_url": "https://vip.titan007.com/changeDetail/overunder.aspx?id=2804652&companyID=8&l=0"
     },
     {
@@ -4178,6 +4452,10 @@
       "hkjc_odds": null,
       "hkjc_ge_180": false,
       "hkjc_profit": null,
+      "hkjc_eff_under": 1.8,
+      "hkjc_eff_source": "EST",
+      "hkjc_eff_profit": 0,
+      "hkjc_eff_ge_180": true,
       "titan_url": "https://vip.titan007.com/changeDetail/overunder.aspx?id=2804647&companyID=8&l=0"
     },
     {
@@ -4221,6 +4499,10 @@
       "hkjc_odds": null,
       "hkjc_ge_180": false,
       "hkjc_profit": null,
+      "hkjc_eff_under": 1.82,
+      "hkjc_eff_source": "EST",
+      "hkjc_eff_profit": 0.82,
+      "hkjc_eff_ge_180": true,
       "titan_url": "https://vip.titan007.com/changeDetail/overunder.aspx?id=2804636&companyID=8&l=0"
     },
     {
@@ -4264,6 +4546,10 @@
       "hkjc_odds": null,
       "hkjc_ge_180": false,
       "hkjc_profit": null,
+      "hkjc_eff_under": 1.89,
+      "hkjc_eff_source": "EST",
+      "hkjc_eff_profit": 0.89,
+      "hkjc_eff_ge_180": true,
       "titan_url": "https://vip.titan007.com/changeDetail/overunder.aspx?id=2800294&companyID=8&l=0"
     },
     {
@@ -4307,6 +4593,10 @@
       "hkjc_odds": null,
       "hkjc_ge_180": false,
       "hkjc_profit": null,
+      "hkjc_eff_under": 1.92,
+      "hkjc_eff_source": "EST",
+      "hkjc_eff_profit": -1,
+      "hkjc_eff_ge_180": true,
       "titan_url": "https://vip.titan007.com/changeDetail/overunder.aspx?id=2804595&companyID=8&l=0"
     },
     {
@@ -4350,6 +4640,10 @@
       "hkjc_odds": null,
       "hkjc_ge_180": false,
       "hkjc_profit": null,
+      "hkjc_eff_under": 2.02,
+      "hkjc_eff_source": "EST",
+      "hkjc_eff_profit": 1.02,
+      "hkjc_eff_ge_180": true,
       "titan_url": "https://vip.titan007.com/changeDetail/overunder.aspx?id=2910706&companyID=8&l=0"
     },
     {
@@ -4393,6 +4687,10 @@
       "hkjc_odds": null,
       "hkjc_ge_180": false,
       "hkjc_profit": null,
+      "hkjc_eff_under": 1.84,
+      "hkjc_eff_source": "EST",
+      "hkjc_eff_profit": -1,
+      "hkjc_eff_ge_180": true,
       "titan_url": "https://vip.titan007.com/changeDetail/overunder.aspx?id=2800258&companyID=8&l=0"
     },
     {
@@ -4436,6 +4734,10 @@
       "hkjc_odds": null,
       "hkjc_ge_180": false,
       "hkjc_profit": null,
+      "hkjc_eff_under": 1.84,
+      "hkjc_eff_source": "EST",
+      "hkjc_eff_profit": 0.42,
+      "hkjc_eff_ge_180": true,
       "titan_url": "https://vip.titan007.com/changeDetail/overunder.aspx?id=2910692&companyID=8&l=0"
     },
     {
@@ -4479,6 +4781,10 @@
       "hkjc_odds": null,
       "hkjc_ge_180": false,
       "hkjc_profit": null,
+      "hkjc_eff_under": 1.89,
+      "hkjc_eff_source": "EST",
+      "hkjc_eff_profit": 0,
+      "hkjc_eff_ge_180": true,
       "titan_url": "https://vip.titan007.com/changeDetail/overunder.aspx?id=2910686&companyID=8&l=0"
     },
     {
@@ -4522,6 +4828,10 @@
       "hkjc_odds": null,
       "hkjc_ge_180": false,
       "hkjc_profit": null,
+      "hkjc_eff_under": 1.89,
+      "hkjc_eff_source": "EST",
+      "hkjc_eff_profit": 0.89,
+      "hkjc_eff_ge_180": true,
       "titan_url": "https://vip.titan007.com/changeDetail/overunder.aspx?id=2789419&companyID=8&l=0"
     },
     {
@@ -4565,6 +4875,10 @@
       "hkjc_odds": null,
       "hkjc_ge_180": false,
       "hkjc_profit": null,
+      "hkjc_eff_under": 1.92,
+      "hkjc_eff_source": "EST",
+      "hkjc_eff_profit": 0.92,
+      "hkjc_eff_ge_180": true,
       "titan_url": "https://vip.titan007.com/changeDetail/overunder.aspx?id=2798459&companyID=8&l=0"
     },
     {
@@ -4608,6 +4922,10 @@
       "hkjc_odds": null,
       "hkjc_ge_180": false,
       "hkjc_profit": null,
+      "hkjc_eff_under": 1.89,
+      "hkjc_eff_source": "EST",
+      "hkjc_eff_profit": -0.5,
+      "hkjc_eff_ge_180": true,
       "titan_url": "https://vip.titan007.com/changeDetail/overunder.aspx?id=2798447&companyID=8&l=0"
     },
     {
@@ -4651,6 +4969,10 @@
       "hkjc_odds": null,
       "hkjc_ge_180": false,
       "hkjc_profit": null,
+      "hkjc_eff_under": 1.87,
+      "hkjc_eff_source": "EST",
+      "hkjc_eff_profit": 0.435,
+      "hkjc_eff_ge_180": true,
       "titan_url": "https://vip.titan007.com/changeDetail/overunder.aspx?id=2800239&companyID=8&l=0"
     },
     {
@@ -4694,6 +5016,10 @@
       "hkjc_odds": null,
       "hkjc_ge_180": false,
       "hkjc_profit": null,
+      "hkjc_eff_under": 1.8,
+      "hkjc_eff_source": "EST",
+      "hkjc_eff_profit": -1,
+      "hkjc_eff_ge_180": true,
       "titan_url": "https://vip.titan007.com/changeDetail/overunder.aspx?id=2799623&companyID=8&l=0"
     },
     {
@@ -4737,6 +5063,10 @@
       "hkjc_odds": null,
       "hkjc_ge_180": false,
       "hkjc_profit": null,
+      "hkjc_eff_under": 1.94,
+      "hkjc_eff_source": "EST",
+      "hkjc_eff_profit": 0.94,
+      "hkjc_eff_ge_180": true,
       "titan_url": "https://vip.titan007.com/changeDetail/overunder.aspx?id=2789404&companyID=8&l=0"
     },
     {
@@ -4780,6 +5110,10 @@
       "hkjc_odds": null,
       "hkjc_ge_180": false,
       "hkjc_profit": null,
+      "hkjc_eff_under": 1.94,
+      "hkjc_eff_source": "EST",
+      "hkjc_eff_profit": 0.94,
+      "hkjc_eff_ge_180": true,
       "titan_url": "https://vip.titan007.com/changeDetail/overunder.aspx?id=2799612&companyID=8&l=0"
     },
     {
@@ -4823,6 +5157,10 @@
       "hkjc_odds": null,
       "hkjc_ge_180": false,
       "hkjc_profit": null,
+      "hkjc_eff_under": 1.94,
+      "hkjc_eff_source": "EST",
+      "hkjc_eff_profit": 0,
+      "hkjc_eff_ge_180": true,
       "titan_url": "https://vip.titan007.com/changeDetail/overunder.aspx?id=2910645&companyID=8&l=0"
     },
     {
@@ -4866,6 +5204,10 @@
       "hkjc_odds": null,
       "hkjc_ge_180": false,
       "hkjc_profit": null,
+      "hkjc_eff_under": 1.94,
+      "hkjc_eff_source": "EST",
+      "hkjc_eff_profit": -1,
+      "hkjc_eff_ge_180": true,
       "titan_url": "https://vip.titan007.com/changeDetail/overunder.aspx?id=2804505&companyID=8&l=0"
     },
     {
@@ -4909,6 +5251,10 @@
       "hkjc_odds": null,
       "hkjc_ge_180": false,
       "hkjc_profit": null,
+      "hkjc_eff_under": 1.94,
+      "hkjc_eff_source": "EST",
+      "hkjc_eff_profit": -1,
+      "hkjc_eff_ge_180": true,
       "titan_url": "https://vip.titan007.com/changeDetail/overunder.aspx?id=2910635&companyID=8&l=0"
     },
     {
@@ -4952,6 +5298,10 @@
       "hkjc_odds": null,
       "hkjc_ge_180": false,
       "hkjc_profit": null,
+      "hkjc_eff_under": 1.94,
+      "hkjc_eff_source": "EST",
+      "hkjc_eff_profit": 0.47,
+      "hkjc_eff_ge_180": true,
       "titan_url": "https://vip.titan007.com/changeDetail/overunder.aspx?id=2799548&companyID=8&l=0"
     },
     {
@@ -4995,6 +5345,10 @@
       "hkjc_odds": null,
       "hkjc_ge_180": false,
       "hkjc_profit": null,
+      "hkjc_eff_under": 1.92,
+      "hkjc_eff_source": "EST",
+      "hkjc_eff_profit": -1,
+      "hkjc_eff_ge_180": true,
       "titan_url": "https://vip.titan007.com/changeDetail/overunder.aspx?id=2800184&companyID=8&l=0"
     },
     {
@@ -5038,6 +5392,10 @@
       "hkjc_odds": null,
       "hkjc_ge_180": false,
       "hkjc_profit": null,
+      "hkjc_eff_under": 1.97,
+      "hkjc_eff_source": "EST",
+      "hkjc_eff_profit": 0,
+      "hkjc_eff_ge_180": true,
       "titan_url": "https://vip.titan007.com/changeDetail/overunder.aspx?id=2800182&companyID=8&l=0"
     },
     {
@@ -5081,6 +5439,10 @@
       "hkjc_odds": null,
       "hkjc_ge_180": false,
       "hkjc_profit": null,
+      "hkjc_eff_under": 1.92,
+      "hkjc_eff_source": "EST",
+      "hkjc_eff_profit": 0.92,
+      "hkjc_eff_ge_180": true,
       "titan_url": "https://vip.titan007.com/changeDetail/overunder.aspx?id=2789356&companyID=8&l=0"
     },
     {
@@ -5124,6 +5486,10 @@
       "hkjc_odds": null,
       "hkjc_ge_180": false,
       "hkjc_profit": null,
+      "hkjc_eff_under": 1.84,
+      "hkjc_eff_source": "EST",
+      "hkjc_eff_profit": -1,
+      "hkjc_eff_ge_180": true,
       "titan_url": "https://vip.titan007.com/changeDetail/overunder.aspx?id=2799559&companyID=8&l=0"
     },
     {
@@ -5167,6 +5533,10 @@
       "hkjc_odds": null,
       "hkjc_ge_180": false,
       "hkjc_profit": null,
+      "hkjc_eff_under": 1.75,
+      "hkjc_eff_source": "EST",
+      "hkjc_eff_profit": -0.5,
+      "hkjc_eff_ge_180": false,
       "titan_url": "https://vip.titan007.com/changeDetail/overunder.aspx?id=2804464&companyID=8&l=0"
     },
     {
@@ -5210,6 +5580,10 @@
       "hkjc_odds": null,
       "hkjc_ge_180": false,
       "hkjc_profit": null,
+      "hkjc_eff_under": 1.87,
+      "hkjc_eff_source": "EST",
+      "hkjc_eff_profit": -1,
+      "hkjc_eff_ge_180": true,
       "titan_url": "https://vip.titan007.com/changeDetail/overunder.aspx?id=2804471&companyID=8&l=0"
     },
     {
@@ -5253,6 +5627,10 @@
       "hkjc_odds": null,
       "hkjc_ge_180": false,
       "hkjc_profit": null,
+      "hkjc_eff_under": 1.92,
+      "hkjc_eff_source": "EST",
+      "hkjc_eff_profit": 0.92,
+      "hkjc_eff_ge_180": true,
       "titan_url": "https://vip.titan007.com/changeDetail/overunder.aspx?id=2799536&companyID=8&l=0"
     },
     {
@@ -5296,6 +5674,10 @@
       "hkjc_odds": null,
       "hkjc_ge_180": false,
       "hkjc_profit": null,
+      "hkjc_eff_under": 1.84,
+      "hkjc_eff_source": "EST",
+      "hkjc_eff_profit": 0.84,
+      "hkjc_eff_ge_180": true,
       "titan_url": "https://vip.titan007.com/changeDetail/overunder.aspx?id=2800158&companyID=8&l=0"
     },
     {
@@ -5339,6 +5721,10 @@
       "hkjc_odds": null,
       "hkjc_ge_180": false,
       "hkjc_profit": null,
+      "hkjc_eff_under": 1.94,
+      "hkjc_eff_source": "EST",
+      "hkjc_eff_profit": -1,
+      "hkjc_eff_ge_180": true,
       "titan_url": "https://vip.titan007.com/changeDetail/overunder.aspx?id=2791589&companyID=8&l=0"
     },
     {
@@ -5382,6 +5768,10 @@
       "hkjc_odds": null,
       "hkjc_ge_180": false,
       "hkjc_profit": null,
+      "hkjc_eff_under": 1.89,
+      "hkjc_eff_source": "EST",
+      "hkjc_eff_profit": -1,
+      "hkjc_eff_ge_180": true,
       "titan_url": "https://vip.titan007.com/changeDetail/overunder.aspx?id=2791583&companyID=8&l=0"
     },
     {
@@ -5425,6 +5815,10 @@
       "hkjc_odds": null,
       "hkjc_ge_180": false,
       "hkjc_profit": null,
+      "hkjc_eff_under": 1.92,
+      "hkjc_eff_source": "EST",
+      "hkjc_eff_profit": 0.92,
+      "hkjc_eff_ge_180": true,
       "titan_url": "https://vip.titan007.com/changeDetail/overunder.aspx?id=2791580&companyID=8&l=0"
     },
     {
@@ -5468,6 +5862,10 @@
       "hkjc_odds": null,
       "hkjc_ge_180": false,
       "hkjc_profit": null,
+      "hkjc_eff_under": 1.94,
+      "hkjc_eff_source": "EST",
+      "hkjc_eff_profit": 0.94,
+      "hkjc_eff_ge_180": true,
       "titan_url": "https://vip.titan007.com/changeDetail/overunder.aspx?id=2791579&companyID=8&l=0"
     },
     {
@@ -5511,6 +5909,10 @@
       "hkjc_odds": null,
       "hkjc_ge_180": false,
       "hkjc_profit": null,
+      "hkjc_eff_under": 1.94,
+      "hkjc_eff_source": "EST",
+      "hkjc_eff_profit": -1,
+      "hkjc_eff_ge_180": true,
       "titan_url": "https://vip.titan007.com/changeDetail/overunder.aspx?id=2799513&companyID=8&l=0"
     },
     {
@@ -5554,6 +5956,10 @@
       "hkjc_odds": null,
       "hkjc_ge_180": false,
       "hkjc_profit": null,
+      "hkjc_eff_under": 1.84,
+      "hkjc_eff_source": "EST",
+      "hkjc_eff_profit": 0.84,
+      "hkjc_eff_ge_180": true,
       "titan_url": "https://vip.titan007.com/changeDetail/overunder.aspx?id=2799504&companyID=8&l=0"
     },
     {
@@ -5597,6 +6003,10 @@
       "hkjc_odds": null,
       "hkjc_ge_180": false,
       "hkjc_profit": null,
+      "hkjc_eff_under": 1.89,
+      "hkjc_eff_source": "EST",
+      "hkjc_eff_profit": 0,
+      "hkjc_eff_ge_180": true,
       "titan_url": "https://vip.titan007.com/changeDetail/overunder.aspx?id=2800133&companyID=8&l=0"
     },
     {
@@ -5640,6 +6050,10 @@
       "hkjc_odds": null,
       "hkjc_ge_180": false,
       "hkjc_profit": null,
+      "hkjc_eff_under": 1.94,
+      "hkjc_eff_source": "EST",
+      "hkjc_eff_profit": -1,
+      "hkjc_eff_ge_180": true,
       "titan_url": "https://vip.titan007.com/changeDetail/overunder.aspx?id=2814815&companyID=8&l=0"
     },
     {
@@ -5683,6 +6097,10 @@
       "hkjc_odds": null,
       "hkjc_ge_180": false,
       "hkjc_profit": null,
+      "hkjc_eff_under": 1.77,
+      "hkjc_eff_source": "EST",
+      "hkjc_eff_profit": -1,
+      "hkjc_eff_ge_180": false,
       "titan_url": "https://vip.titan007.com/changeDetail/overunder.aspx?id=2800121&companyID=8&l=0"
     },
     {
@@ -5726,6 +6144,10 @@
       "hkjc_odds": null,
       "hkjc_ge_180": false,
       "hkjc_profit": null,
+      "hkjc_eff_under": 1.75,
+      "hkjc_eff_source": "EST",
+      "hkjc_eff_profit": 0.75,
+      "hkjc_eff_ge_180": false,
       "titan_url": "https://vip.titan007.com/changeDetail/overunder.aspx?id=2800110&companyID=8&l=0"
     },
     {
@@ -5769,6 +6191,10 @@
       "hkjc_odds": null,
       "hkjc_ge_180": false,
       "hkjc_profit": null,
+      "hkjc_eff_under": 1.89,
+      "hkjc_eff_source": "EST",
+      "hkjc_eff_profit": 0.89,
+      "hkjc_eff_ge_180": true,
       "titan_url": "https://vip.titan007.com/changeDetail/overunder.aspx?id=2800117&companyID=8&l=0"
     },
     {
@@ -5812,6 +6238,10 @@
       "hkjc_odds": null,
       "hkjc_ge_180": false,
       "hkjc_profit": null,
+      "hkjc_eff_under": 1.82,
+      "hkjc_eff_source": "EST",
+      "hkjc_eff_profit": 0.82,
+      "hkjc_eff_ge_180": true,
       "titan_url": "https://vip.titan007.com/changeDetail/overunder.aspx?id=2800109&companyID=8&l=0"
     },
     {
@@ -5855,6 +6285,10 @@
       "hkjc_odds": null,
       "hkjc_ge_180": false,
       "hkjc_profit": null,
+      "hkjc_eff_under": 1.97,
+      "hkjc_eff_source": "EST",
+      "hkjc_eff_profit": 0.97,
+      "hkjc_eff_ge_180": true,
       "titan_url": "https://vip.titan007.com/changeDetail/overunder.aspx?id=2784570&companyID=8&l=0"
     },
     {
@@ -5898,6 +6332,10 @@
       "hkjc_odds": null,
       "hkjc_ge_180": false,
       "hkjc_profit": null,
+      "hkjc_eff_under": 1.84,
+      "hkjc_eff_source": "EST",
+      "hkjc_eff_profit": -1,
+      "hkjc_eff_ge_180": true,
       "titan_url": "https://vip.titan007.com/changeDetail/overunder.aspx?id=2784553&companyID=8&l=0"
     },
     {
@@ -5941,6 +6379,10 @@
       "hkjc_odds": null,
       "hkjc_ge_180": false,
       "hkjc_profit": null,
+      "hkjc_eff_under": 1.75,
+      "hkjc_eff_source": "EST",
+      "hkjc_eff_profit": 0.75,
+      "hkjc_eff_ge_180": false,
       "titan_url": "https://vip.titan007.com/changeDetail/overunder.aspx?id=2799471&companyID=8&l=0"
     },
     {
@@ -5984,6 +6426,10 @@
       "hkjc_odds": null,
       "hkjc_ge_180": false,
       "hkjc_profit": null,
+      "hkjc_eff_under": 1.92,
+      "hkjc_eff_source": "EST",
+      "hkjc_eff_profit": 0.92,
+      "hkjc_eff_ge_180": true,
       "titan_url": "https://vip.titan007.com/changeDetail/overunder.aspx?id=2798142&companyID=8&l=0"
     },
     {
@@ -6027,6 +6473,10 @@
       "hkjc_odds": null,
       "hkjc_ge_180": false,
       "hkjc_profit": null,
+      "hkjc_eff_under": 2.02,
+      "hkjc_eff_source": "EST",
+      "hkjc_eff_profit": 1.02,
+      "hkjc_eff_ge_180": true,
       "titan_url": "https://vip.titan007.com/changeDetail/overunder.aspx?id=2784557&companyID=8&l=0"
     },
     {
@@ -6070,6 +6520,10 @@
       "hkjc_odds": null,
       "hkjc_ge_180": false,
       "hkjc_profit": null,
+      "hkjc_eff_under": 1.75,
+      "hkjc_eff_source": "EST",
+      "hkjc_eff_profit": -1,
+      "hkjc_eff_ge_180": false,
       "titan_url": "https://vip.titan007.com/changeDetail/overunder.aspx?id=2800084&companyID=8&l=0"
     },
     {
@@ -6113,6 +6567,10 @@
       "hkjc_odds": null,
       "hkjc_ge_180": false,
       "hkjc_profit": null,
+      "hkjc_eff_under": 2.02,
+      "hkjc_eff_source": "EST",
+      "hkjc_eff_profit": 0,
+      "hkjc_eff_ge_180": true,
       "titan_url": "https://vip.titan007.com/changeDetail/overunder.aspx?id=2789206&companyID=8&l=0"
     },
     {
@@ -6156,6 +6614,10 @@
       "hkjc_odds": null,
       "hkjc_ge_180": false,
       "hkjc_profit": null,
+      "hkjc_eff_under": 1.94,
+      "hkjc_eff_source": "EST",
+      "hkjc_eff_profit": 0.94,
+      "hkjc_eff_ge_180": true,
       "titan_url": "https://vip.titan007.com/changeDetail/overunder.aspx?id=2800076&companyID=8&l=0"
     },
     {
@@ -6199,6 +6661,10 @@
       "hkjc_odds": null,
       "hkjc_ge_180": false,
       "hkjc_profit": null,
+      "hkjc_eff_under": 1.84,
+      "hkjc_eff_source": "EST",
+      "hkjc_eff_profit": 0.42,
+      "hkjc_eff_ge_180": true,
       "titan_url": "https://vip.titan007.com/changeDetail/overunder.aspx?id=2798105&companyID=8&l=0"
     },
     {
@@ -6242,6 +6708,10 @@
       "hkjc_odds": null,
       "hkjc_ge_180": false,
       "hkjc_profit": null,
+      "hkjc_eff_under": 1.92,
+      "hkjc_eff_source": "EST",
+      "hkjc_eff_profit": -0.5,
+      "hkjc_eff_ge_180": true,
       "titan_url": "https://vip.titan007.com/changeDetail/overunder.aspx?id=2734959&companyID=8&l=0"
     },
     {
@@ -6285,6 +6755,10 @@
       "hkjc_odds": null,
       "hkjc_ge_180": false,
       "hkjc_profit": null,
+      "hkjc_eff_under": 1.7,
+      "hkjc_eff_source": "EST",
+      "hkjc_eff_profit": 0.35,
+      "hkjc_eff_ge_180": false,
       "titan_url": "https://vip.titan007.com/changeDetail/overunder.aspx?id=2800064&companyID=8&l=0"
     },
     {
@@ -6328,6 +6802,10 @@
       "hkjc_odds": null,
       "hkjc_ge_180": false,
       "hkjc_profit": null,
+      "hkjc_eff_under": 1.89,
+      "hkjc_eff_source": "EST",
+      "hkjc_eff_profit": 0.89,
+      "hkjc_eff_ge_180": true,
       "titan_url": "https://vip.titan007.com/changeDetail/overunder.aspx?id=2799446&companyID=8&l=0"
     },
     {
@@ -6371,6 +6849,10 @@
       "hkjc_odds": null,
       "hkjc_ge_180": false,
       "hkjc_profit": null,
+      "hkjc_eff_under": 1.77,
+      "hkjc_eff_source": "EST",
+      "hkjc_eff_profit": 0.77,
+      "hkjc_eff_ge_180": false,
       "titan_url": "https://vip.titan007.com/changeDetail/overunder.aspx?id=2800069&companyID=8&l=0"
     },
     {
@@ -6414,6 +6896,10 @@
       "hkjc_odds": null,
       "hkjc_ge_180": false,
       "hkjc_profit": null,
+      "hkjc_eff_under": 1.92,
+      "hkjc_eff_source": "EST",
+      "hkjc_eff_profit": -1,
+      "hkjc_eff_ge_180": true,
       "titan_url": "https://vip.titan007.com/changeDetail/overunder.aspx?id=2800066&companyID=8&l=0"
     },
     {
@@ -6457,6 +6943,10 @@
       "hkjc_odds": null,
       "hkjc_ge_180": false,
       "hkjc_profit": null,
+      "hkjc_eff_under": 1.77,
+      "hkjc_eff_source": "EST",
+      "hkjc_eff_profit": 0,
+      "hkjc_eff_ge_180": false,
       "titan_url": "https://vip.titan007.com/changeDetail/overunder.aspx?id=2804358&companyID=8&l=0"
     },
     {
@@ -6500,6 +6990,10 @@
       "hkjc_odds": null,
       "hkjc_ge_180": false,
       "hkjc_profit": null,
+      "hkjc_eff_under": 1.92,
+      "hkjc_eff_source": "EST",
+      "hkjc_eff_profit": 0.46,
+      "hkjc_eff_ge_180": true,
       "titan_url": "https://vip.titan007.com/changeDetail/overunder.aspx?id=2798090&companyID=8&l=0"
     },
     {
@@ -6543,6 +7037,10 @@
       "hkjc_odds": null,
       "hkjc_ge_180": false,
       "hkjc_profit": null,
+      "hkjc_eff_under": 1.89,
+      "hkjc_eff_source": "EST",
+      "hkjc_eff_profit": -0.5,
+      "hkjc_eff_ge_180": true,
       "titan_url": "https://vip.titan007.com/changeDetail/overunder.aspx?id=2814779&companyID=8&l=0"
     },
     {
@@ -6586,6 +7084,10 @@
       "hkjc_odds": null,
       "hkjc_ge_180": false,
       "hkjc_profit": null,
+      "hkjc_eff_under": 1.92,
+      "hkjc_eff_source": "EST",
+      "hkjc_eff_profit": -1,
+      "hkjc_eff_ge_180": true,
       "titan_url": "https://vip.titan007.com/changeDetail/overunder.aspx?id=2804348&companyID=8&l=0"
     },
     {
@@ -6629,6 +7131,10 @@
       "hkjc_odds": null,
       "hkjc_ge_180": false,
       "hkjc_profit": null,
+      "hkjc_eff_under": 1.97,
+      "hkjc_eff_source": "EST",
+      "hkjc_eff_profit": -1,
+      "hkjc_eff_ge_180": true,
       "titan_url": "https://vip.titan007.com/changeDetail/overunder.aspx?id=2804343&companyID=8&l=0"
     },
     {
@@ -6672,6 +7178,10 @@
       "hkjc_odds": null,
       "hkjc_ge_180": false,
       "hkjc_profit": null,
+      "hkjc_eff_under": 1.77,
+      "hkjc_eff_source": "EST",
+      "hkjc_eff_profit": -0.5,
+      "hkjc_eff_ge_180": false,
       "titan_url": "https://vip.titan007.com/changeDetail/overunder.aspx?id=2789174&companyID=8&l=0"
     },
     {
@@ -6715,6 +7225,10 @@
       "hkjc_odds": null,
       "hkjc_ge_180": false,
       "hkjc_profit": null,
+      "hkjc_eff_under": 1.87,
+      "hkjc_eff_source": "EST",
+      "hkjc_eff_profit": 0.87,
+      "hkjc_eff_ge_180": true,
       "titan_url": "https://vip.titan007.com/changeDetail/overunder.aspx?id=2784507&companyID=8&l=0"
     },
     {
@@ -6758,6 +7272,10 @@
       "hkjc_odds": null,
       "hkjc_ge_180": false,
       "hkjc_profit": null,
+      "hkjc_eff_under": 1.73,
+      "hkjc_eff_source": "EST",
+      "hkjc_eff_profit": 0,
+      "hkjc_eff_ge_180": false,
       "titan_url": "https://vip.titan007.com/changeDetail/overunder.aspx?id=2804331&companyID=8&l=0"
     },
     {
@@ -6801,6 +7319,10 @@
       "hkjc_odds": null,
       "hkjc_ge_180": false,
       "hkjc_profit": null,
+      "hkjc_eff_under": 1.94,
+      "hkjc_eff_source": "EST",
+      "hkjc_eff_profit": 0.94,
+      "hkjc_eff_ge_180": true,
       "titan_url": "https://vip.titan007.com/changeDetail/overunder.aspx?id=2804327&companyID=8&l=0"
     },
     {
@@ -6844,6 +7366,10 @@
       "hkjc_odds": null,
       "hkjc_ge_180": false,
       "hkjc_profit": null,
+      "hkjc_eff_under": 1.92,
+      "hkjc_eff_source": "EST",
+      "hkjc_eff_profit": 0.92,
+      "hkjc_eff_ge_180": true,
       "titan_url": "https://vip.titan007.com/changeDetail/overunder.aspx?id=2734928&companyID=8&l=0"
     },
     {
@@ -6887,6 +7413,10 @@
       "hkjc_odds": null,
       "hkjc_ge_180": false,
       "hkjc_profit": null,
+      "hkjc_eff_under": 1.89,
+      "hkjc_eff_source": "EST",
+      "hkjc_eff_profit": 0.89,
+      "hkjc_eff_ge_180": true,
       "titan_url": "https://vip.titan007.com/changeDetail/overunder.aspx?id=2804325&companyID=8&l=0"
     },
     {
@@ -6930,6 +7460,10 @@
       "hkjc_odds": null,
       "hkjc_ge_180": false,
       "hkjc_profit": null,
+      "hkjc_eff_under": 2.02,
+      "hkjc_eff_source": "EST",
+      "hkjc_eff_profit": 1.02,
+      "hkjc_eff_ge_180": true,
       "titan_url": "https://vip.titan007.com/changeDetail/overunder.aspx?id=2804324&companyID=8&l=0"
     },
     {
@@ -6973,6 +7507,10 @@
       "hkjc_odds": null,
       "hkjc_ge_180": false,
       "hkjc_profit": null,
+      "hkjc_eff_under": 1.84,
+      "hkjc_eff_source": "EST",
+      "hkjc_eff_profit": 0.84,
+      "hkjc_eff_ge_180": true,
       "titan_url": "https://vip.titan007.com/changeDetail/overunder.aspx?id=2789165&companyID=8&l=0"
     },
     {
@@ -7016,6 +7554,10 @@
       "hkjc_odds": null,
       "hkjc_ge_180": false,
       "hkjc_profit": null,
+      "hkjc_eff_under": 1.8,
+      "hkjc_eff_source": "EST",
+      "hkjc_eff_profit": 0.8,
+      "hkjc_eff_ge_180": true,
       "titan_url": "https://vip.titan007.com/changeDetail/overunder.aspx?id=2789163&companyID=8&l=0"
     },
     {
@@ -7059,6 +7601,10 @@
       "hkjc_odds": null,
       "hkjc_ge_180": false,
       "hkjc_profit": null,
+      "hkjc_eff_under": 1.8,
+      "hkjc_eff_source": "EST",
+      "hkjc_eff_profit": -0.5,
+      "hkjc_eff_ge_180": true,
       "titan_url": "https://vip.titan007.com/changeDetail/overunder.aspx?id=2804329&companyID=8&l=0"
     },
     {
@@ -7102,6 +7648,10 @@
       "hkjc_odds": null,
       "hkjc_ge_180": false,
       "hkjc_profit": null,
+      "hkjc_eff_under": 1.97,
+      "hkjc_eff_source": "EST",
+      "hkjc_eff_profit": 0,
+      "hkjc_eff_ge_180": true,
       "titan_url": "https://vip.titan007.com/changeDetail/overunder.aspx?id=2798055&companyID=8&l=0"
     },
     {
@@ -7145,6 +7695,10 @@
       "hkjc_odds": null,
       "hkjc_ge_180": false,
       "hkjc_profit": null,
+      "hkjc_eff_under": 1.97,
+      "hkjc_eff_source": "EST",
+      "hkjc_eff_profit": 0.485,
+      "hkjc_eff_ge_180": true,
       "titan_url": "https://vip.titan007.com/changeDetail/overunder.aspx?id=2814761&companyID=8&l=0"
     },
     {
@@ -7188,6 +7742,10 @@
       "hkjc_odds": null,
       "hkjc_ge_180": false,
       "hkjc_profit": null,
+      "hkjc_eff_under": 1.87,
+      "hkjc_eff_source": "EST",
+      "hkjc_eff_profit": 0.87,
+      "hkjc_eff_ge_180": true,
       "titan_url": "https://vip.titan007.com/changeDetail/overunder.aspx?id=2814755&companyID=8&l=0"
     },
     {
@@ -7231,6 +7789,10 @@
       "hkjc_odds": null,
       "hkjc_ge_180": false,
       "hkjc_profit": null,
+      "hkjc_eff_under": 1.87,
+      "hkjc_eff_source": "EST",
+      "hkjc_eff_profit": -1,
+      "hkjc_eff_ge_180": true,
       "titan_url": "https://vip.titan007.com/changeDetail/overunder.aspx?id=2784496&companyID=8&l=0"
     },
     {
@@ -7274,6 +7836,10 @@
       "hkjc_odds": null,
       "hkjc_ge_180": false,
       "hkjc_profit": null,
+      "hkjc_eff_under": 1.75,
+      "hkjc_eff_source": "EST",
+      "hkjc_eff_profit": 0.75,
+      "hkjc_eff_ge_180": false,
       "titan_url": "https://vip.titan007.com/changeDetail/overunder.aspx?id=2784494&companyID=8&l=0"
     },
     {
@@ -7317,6 +7883,10 @@
       "hkjc_odds": null,
       "hkjc_ge_180": false,
       "hkjc_profit": null,
+      "hkjc_eff_under": 1.77,
+      "hkjc_eff_source": "EST",
+      "hkjc_eff_profit": 0.77,
+      "hkjc_eff_ge_180": false,
       "titan_url": "https://vip.titan007.com/changeDetail/overunder.aspx?id=2784498&companyID=8&l=0"
     },
     {
@@ -7360,6 +7930,10 @@
       "hkjc_odds": null,
       "hkjc_ge_180": false,
       "hkjc_profit": null,
+      "hkjc_eff_under": 1.92,
+      "hkjc_eff_source": "EST",
+      "hkjc_eff_profit": 0.92,
+      "hkjc_eff_ge_180": true,
       "titan_url": "https://vip.titan007.com/changeDetail/overunder.aspx?id=2789152&companyID=8&l=0"
     },
     {
@@ -7403,6 +7977,10 @@
       "hkjc_odds": null,
       "hkjc_ge_180": false,
       "hkjc_profit": null,
+      "hkjc_eff_under": 1.89,
+      "hkjc_eff_source": "EST",
+      "hkjc_eff_profit": -1,
+      "hkjc_eff_ge_180": true,
       "titan_url": "https://vip.titan007.com/changeDetail/overunder.aspx?id=2789158&companyID=8&l=0"
     },
     {
@@ -7446,6 +8024,10 @@
       "hkjc_odds": null,
       "hkjc_ge_180": false,
       "hkjc_profit": null,
+      "hkjc_eff_under": 1.94,
+      "hkjc_eff_source": "EST",
+      "hkjc_eff_profit": -1,
+      "hkjc_eff_ge_180": true,
       "titan_url": "https://vip.titan007.com/changeDetail/overunder.aspx?id=2789156&companyID=8&l=0"
     },
     {
@@ -7489,6 +8071,10 @@
       "hkjc_odds": null,
       "hkjc_ge_180": false,
       "hkjc_profit": null,
+      "hkjc_eff_under": 1.82,
+      "hkjc_eff_source": "EST",
+      "hkjc_eff_profit": 0.41,
+      "hkjc_eff_ge_180": true,
       "titan_url": "https://vip.titan007.com/changeDetail/overunder.aspx?id=2799419&companyID=8&l=0"
     },
     {
@@ -7532,6 +8118,10 @@
       "hkjc_odds": null,
       "hkjc_ge_180": false,
       "hkjc_profit": null,
+      "hkjc_eff_under": 1.84,
+      "hkjc_eff_source": "EST",
+      "hkjc_eff_profit": -1,
+      "hkjc_eff_ge_180": true,
       "titan_url": "https://vip.titan007.com/changeDetail/overunder.aspx?id=2784493&companyID=8&l=0"
     },
     {
@@ -7575,6 +8165,10 @@
       "hkjc_odds": null,
       "hkjc_ge_180": false,
       "hkjc_profit": null,
+      "hkjc_eff_under": 1.94,
+      "hkjc_eff_source": "EST",
+      "hkjc_eff_profit": -1,
+      "hkjc_eff_ge_180": true,
       "titan_url": "https://vip.titan007.com/changeDetail/overunder.aspx?id=2804312&companyID=8&l=0"
     },
     {
@@ -7618,6 +8212,10 @@
       "hkjc_odds": null,
       "hkjc_ge_180": false,
       "hkjc_profit": null,
+      "hkjc_eff_under": 1.92,
+      "hkjc_eff_source": "EST",
+      "hkjc_eff_profit": 0.46,
+      "hkjc_eff_ge_180": true,
       "titan_url": "https://vip.titan007.com/changeDetail/overunder.aspx?id=2784487&companyID=8&l=0"
     },
     {
@@ -7661,6 +8259,10 @@
       "hkjc_odds": null,
       "hkjc_ge_180": false,
       "hkjc_profit": null,
+      "hkjc_eff_under": 1.84,
+      "hkjc_eff_source": "EST",
+      "hkjc_eff_profit": -1,
+      "hkjc_eff_ge_180": true,
       "titan_url": "https://vip.titan007.com/changeDetail/overunder.aspx?id=2791512&companyID=8&l=0"
     },
     {
@@ -7704,6 +8306,10 @@
       "hkjc_odds": null,
       "hkjc_ge_180": false,
       "hkjc_profit": null,
+      "hkjc_eff_under": 1.94,
+      "hkjc_eff_source": "EST",
+      "hkjc_eff_profit": -1,
+      "hkjc_eff_ge_180": true,
       "titan_url": "https://vip.titan007.com/changeDetail/overunder.aspx?id=2791500&companyID=8&l=0"
     },
     {
@@ -7747,6 +8353,10 @@
       "hkjc_odds": null,
       "hkjc_ge_180": false,
       "hkjc_profit": null,
+      "hkjc_eff_under": 1.94,
+      "hkjc_eff_source": "EST",
+      "hkjc_eff_profit": 0.94,
+      "hkjc_eff_ge_180": true,
       "titan_url": "https://vip.titan007.com/changeDetail/overunder.aspx?id=2734844&companyID=8&l=0"
     },
     {
@@ -7790,6 +8400,10 @@
       "hkjc_odds": null,
       "hkjc_ge_180": false,
       "hkjc_profit": null,
+      "hkjc_eff_under": 1.92,
+      "hkjc_eff_source": "EST",
+      "hkjc_eff_profit": 0.92,
+      "hkjc_eff_ge_180": true,
       "titan_url": "https://vip.titan007.com/changeDetail/overunder.aspx?id=2734839&companyID=8&l=0"
     },
     {
@@ -7833,6 +8447,10 @@
       "hkjc_odds": null,
       "hkjc_ge_180": false,
       "hkjc_profit": null,
+      "hkjc_eff_under": 1.92,
+      "hkjc_eff_source": "EST",
+      "hkjc_eff_profit": 0,
+      "hkjc_eff_ge_180": true,
       "titan_url": "https://vip.titan007.com/changeDetail/overunder.aspx?id=2734831&companyID=8&l=0"
     },
     {
@@ -7876,6 +8494,10 @@
       "hkjc_odds": null,
       "hkjc_ge_180": false,
       "hkjc_profit": null,
+      "hkjc_eff_under": 2.02,
+      "hkjc_eff_source": "EST",
+      "hkjc_eff_profit": -0.5,
+      "hkjc_eff_ge_180": true,
       "titan_url": "https://vip.titan007.com/changeDetail/overunder.aspx?id=2734820&companyID=8&l=0"
     },
     {
@@ -7919,6 +8541,10 @@
       "hkjc_odds": null,
       "hkjc_ge_180": false,
       "hkjc_profit": null,
+      "hkjc_eff_under": 1.84,
+      "hkjc_eff_source": "EST",
+      "hkjc_eff_profit": -1,
+      "hkjc_eff_ge_180": true,
       "titan_url": "https://vip.titan007.com/changeDetail/overunder.aspx?id=2607240&companyID=8&l=0"
     },
     {
@@ -7962,6 +8588,10 @@
       "hkjc_odds": null,
       "hkjc_ge_180": false,
       "hkjc_profit": null,
+      "hkjc_eff_under": 1.8,
+      "hkjc_eff_source": "EST",
+      "hkjc_eff_profit": -1,
+      "hkjc_eff_ge_180": true,
       "titan_url": "https://vip.titan007.com/changeDetail/overunder.aspx?id=2591276&companyID=8&l=0"
     },
     {
@@ -8005,6 +8635,10 @@
       "hkjc_odds": null,
       "hkjc_ge_180": false,
       "hkjc_profit": null,
+      "hkjc_eff_under": 1.94,
+      "hkjc_eff_source": "EST",
+      "hkjc_eff_profit": -1,
+      "hkjc_eff_ge_180": true,
       "titan_url": "https://vip.titan007.com/changeDetail/overunder.aspx?id=2766130&companyID=8&l=0"
     },
     {
@@ -8048,6 +8682,10 @@
       "hkjc_odds": null,
       "hkjc_ge_180": false,
       "hkjc_profit": null,
+      "hkjc_eff_under": 1.92,
+      "hkjc_eff_source": "EST",
+      "hkjc_eff_profit": 0.92,
+      "hkjc_eff_ge_180": true,
       "titan_url": "https://vip.titan007.com/changeDetail/overunder.aspx?id=2734767&companyID=8&l=0"
     },
     {
@@ -8091,6 +8729,10 @@
       "hkjc_odds": null,
       "hkjc_ge_180": false,
       "hkjc_profit": null,
+      "hkjc_eff_under": 1.94,
+      "hkjc_eff_source": "EST",
+      "hkjc_eff_profit": 0.47,
+      "hkjc_eff_ge_180": true,
       "titan_url": "https://vip.titan007.com/changeDetail/overunder.aspx?id=2596949&companyID=8&l=0"
     },
     {
@@ -8134,6 +8776,10 @@
       "hkjc_odds": null,
       "hkjc_ge_180": false,
       "hkjc_profit": null,
+      "hkjc_eff_under": 1.8,
+      "hkjc_eff_source": "EST",
+      "hkjc_eff_profit": 0.8,
+      "hkjc_eff_ge_180": true,
       "titan_url": "https://vip.titan007.com/changeDetail/overunder.aspx?id=2734773&companyID=8&l=0"
     },
     {
@@ -8177,6 +8823,10 @@
       "hkjc_odds": null,
       "hkjc_ge_180": false,
       "hkjc_profit": null,
+      "hkjc_eff_under": 1.8,
+      "hkjc_eff_source": "EST",
+      "hkjc_eff_profit": 0.8,
+      "hkjc_eff_ge_180": true,
       "titan_url": "https://vip.titan007.com/changeDetail/overunder.aspx?id=2734757&companyID=8&l=0"
     },
     {
@@ -8220,6 +8870,10 @@
       "hkjc_odds": null,
       "hkjc_ge_180": false,
       "hkjc_profit": null,
+      "hkjc_eff_under": 1.97,
+      "hkjc_eff_source": "EST",
+      "hkjc_eff_profit": 0,
+      "hkjc_eff_ge_180": true,
       "titan_url": "https://vip.titan007.com/changeDetail/overunder.aspx?id=2734749&companyID=8&l=0"
     },
     {
@@ -8263,6 +8917,10 @@
       "hkjc_odds": null,
       "hkjc_ge_180": false,
       "hkjc_profit": null,
+      "hkjc_eff_under": 1.89,
+      "hkjc_eff_source": "EST",
+      "hkjc_eff_profit": 0.89,
+      "hkjc_eff_ge_180": true,
       "titan_url": "https://vip.titan007.com/changeDetail/overunder.aspx?id=2607188&companyID=8&l=0"
     },
     {
@@ -8306,6 +8964,10 @@
       "hkjc_odds": null,
       "hkjc_ge_180": false,
       "hkjc_profit": null,
+      "hkjc_eff_under": 1.95,
+      "hkjc_eff_source": "EST",
+      "hkjc_eff_profit": -1,
+      "hkjc_eff_ge_180": true,
       "titan_url": "https://vip.titan007.com/changeDetail/overunder.aspx?id=2591223&companyID=8&l=0"
     },
     {
@@ -8349,6 +9011,10 @@
       "hkjc_odds": null,
       "hkjc_ge_180": false,
       "hkjc_profit": null,
+      "hkjc_eff_under": 1.94,
+      "hkjc_eff_source": "EST",
+      "hkjc_eff_profit": -0.5,
+      "hkjc_eff_ge_180": true,
       "titan_url": "https://vip.titan007.com/changeDetail/overunder.aspx?id=2607502&companyID=8&l=0"
     },
     {
@@ -8392,6 +9058,10 @@
       "hkjc_odds": null,
       "hkjc_ge_180": false,
       "hkjc_profit": null,
+      "hkjc_eff_under": 1.8,
+      "hkjc_eff_source": "EST",
+      "hkjc_eff_profit": 0.8,
+      "hkjc_eff_ge_180": true,
       "titan_url": "https://vip.titan007.com/changeDetail/overunder.aspx?id=2611910&companyID=8&l=0"
     },
     {
@@ -8435,6 +9105,10 @@
       "hkjc_odds": null,
       "hkjc_ge_180": false,
       "hkjc_profit": null,
+      "hkjc_eff_under": 1.93,
+      "hkjc_eff_source": "EST",
+      "hkjc_eff_profit": -1,
+      "hkjc_eff_ge_180": true,
       "titan_url": "https://vip.titan007.com/changeDetail/overunder.aspx?id=2607501&companyID=8&l=0"
     },
     {
@@ -8478,6 +9152,10 @@
       "hkjc_odds": null,
       "hkjc_ge_180": false,
       "hkjc_profit": null,
+      "hkjc_eff_under": 1.84,
+      "hkjc_eff_source": "EST",
+      "hkjc_eff_profit": 0.84,
+      "hkjc_eff_ge_180": true,
       "titan_url": "https://vip.titan007.com/changeDetail/overunder.aspx?id=2607498&companyID=8&l=0"
     },
     {
@@ -8521,6 +9199,10 @@
       "hkjc_odds": null,
       "hkjc_ge_180": false,
       "hkjc_profit": null,
+      "hkjc_eff_under": 1.91,
+      "hkjc_eff_source": "EST",
+      "hkjc_eff_profit": 0.91,
+      "hkjc_eff_ge_180": true,
       "titan_url": "https://vip.titan007.com/changeDetail/overunder.aspx?id=2596920&companyID=8&l=0"
     },
     {
@@ -8564,6 +9246,10 @@
       "hkjc_odds": null,
       "hkjc_ge_180": false,
       "hkjc_profit": null,
+      "hkjc_eff_under": 1.89,
+      "hkjc_eff_source": "EST",
+      "hkjc_eff_profit": 0.89,
+      "hkjc_eff_ge_180": true,
       "titan_url": "https://vip.titan007.com/changeDetail/overunder.aspx?id=2598400&companyID=8&l=0"
     },
     {
@@ -8607,6 +9293,10 @@
       "hkjc_odds": null,
       "hkjc_ge_180": false,
       "hkjc_profit": null,
+      "hkjc_eff_under": 1.97,
+      "hkjc_eff_source": "EST",
+      "hkjc_eff_profit": 0,
+      "hkjc_eff_ge_180": true,
       "titan_url": "https://vip.titan007.com/changeDetail/overunder.aspx?id=2598397&companyID=8&l=0"
     },
     {
@@ -8650,6 +9340,10 @@
       "hkjc_odds": null,
       "hkjc_ge_180": false,
       "hkjc_profit": null,
+      "hkjc_eff_under": 1.87,
+      "hkjc_eff_source": "EST",
+      "hkjc_eff_profit": -1,
+      "hkjc_eff_ge_180": true,
       "titan_url": "https://vip.titan007.com/changeDetail/overunder.aspx?id=2734724&companyID=8&l=0"
     },
     {
@@ -8693,6 +9387,10 @@
       "hkjc_odds": null,
       "hkjc_ge_180": false,
       "hkjc_profit": null,
+      "hkjc_eff_under": 1.92,
+      "hkjc_eff_source": "EST",
+      "hkjc_eff_profit": 0.92,
+      "hkjc_eff_ge_180": true,
       "titan_url": "https://vip.titan007.com/changeDetail/overunder.aspx?id=2734715&companyID=8&l=0"
     },
     {
@@ -8736,6 +9434,10 @@
       "hkjc_odds": null,
       "hkjc_ge_180": false,
       "hkjc_profit": null,
+      "hkjc_eff_under": 2.02,
+      "hkjc_eff_source": "EST",
+      "hkjc_eff_profit": 1.02,
+      "hkjc_eff_ge_180": true,
       "titan_url": "https://vip.titan007.com/changeDetail/overunder.aspx?id=2611900&companyID=8&l=0"
     },
     {
@@ -8779,6 +9481,10 @@
       "hkjc_odds": null,
       "hkjc_ge_180": false,
       "hkjc_profit": null,
+      "hkjc_eff_under": 1.96,
+      "hkjc_eff_source": "EST",
+      "hkjc_eff_profit": 0.96,
+      "hkjc_eff_ge_180": true,
       "titan_url": "https://vip.titan007.com/changeDetail/overunder.aspx?id=2591199&companyID=8&l=0"
     },
     {
@@ -8822,6 +9528,10 @@
       "hkjc_odds": null,
       "hkjc_ge_180": false,
       "hkjc_profit": null,
+      "hkjc_eff_under": 1.82,
+      "hkjc_eff_source": "EST",
+      "hkjc_eff_profit": 0.82,
+      "hkjc_eff_ge_180": true,
       "titan_url": "https://vip.titan007.com/changeDetail/overunder.aspx?id=2598391&companyID=8&l=0"
     },
     {
@@ -8865,6 +9575,10 @@
       "hkjc_odds": null,
       "hkjc_ge_180": false,
       "hkjc_profit": null,
+      "hkjc_eff_under": 1.75,
+      "hkjc_eff_source": "EST",
+      "hkjc_eff_profit": -1,
+      "hkjc_eff_ge_180": false,
       "titan_url": "https://vip.titan007.com/changeDetail/overunder.aspx?id=2598384&companyID=8&l=0"
     },
     {
@@ -8908,6 +9622,10 @@
       "hkjc_odds": null,
       "hkjc_ge_180": false,
       "hkjc_profit": null,
+      "hkjc_eff_under": 1.76,
+      "hkjc_eff_source": "EST",
+      "hkjc_eff_profit": -1,
+      "hkjc_eff_ge_180": false,
       "titan_url": "https://vip.titan007.com/changeDetail/overunder.aspx?id=2591203&companyID=8&l=0"
     },
     {
@@ -8951,6 +9669,10 @@
       "hkjc_odds": null,
       "hkjc_ge_180": false,
       "hkjc_profit": null,
+      "hkjc_eff_under": 1.87,
+      "hkjc_eff_source": "EST",
+      "hkjc_eff_profit": 0.87,
+      "hkjc_eff_ge_180": true,
       "titan_url": "https://vip.titan007.com/changeDetail/overunder.aspx?id=2607492&companyID=8&l=0"
     },
     {
@@ -8994,6 +9716,10 @@
       "hkjc_odds": null,
       "hkjc_ge_180": false,
       "hkjc_profit": null,
+      "hkjc_eff_under": 1.98,
+      "hkjc_eff_source": "EST",
+      "hkjc_eff_profit": 0,
+      "hkjc_eff_ge_180": true,
       "titan_url": "https://vip.titan007.com/changeDetail/overunder.aspx?id=2591201&companyID=8&l=0"
     },
     {
@@ -9037,6 +9763,10 @@
       "hkjc_odds": null,
       "hkjc_ge_180": false,
       "hkjc_profit": null,
+      "hkjc_eff_under": 1.92,
+      "hkjc_eff_source": "EST",
+      "hkjc_eff_profit": -1,
+      "hkjc_eff_ge_180": true,
       "titan_url": "https://vip.titan007.com/changeDetail/overunder.aspx?id=2591190&companyID=8&l=0"
     },
     {
@@ -9080,6 +9810,10 @@
       "hkjc_odds": null,
       "hkjc_ge_180": false,
       "hkjc_profit": null,
+      "hkjc_eff_under": 1.76,
+      "hkjc_eff_source": "EST",
+      "hkjc_eff_profit": 0.76,
+      "hkjc_eff_ge_180": false,
       "titan_url": "https://vip.titan007.com/changeDetail/overunder.aspx?id=2591192&companyID=8&l=0"
     },
     {
@@ -9123,6 +9857,10 @@
       "hkjc_odds": null,
       "hkjc_ge_180": false,
       "hkjc_profit": null,
+      "hkjc_eff_under": 1.8,
+      "hkjc_eff_source": "EST",
+      "hkjc_eff_profit": 0.8,
+      "hkjc_eff_ge_180": true,
       "titan_url": "https://vip.titan007.com/changeDetail/overunder.aspx?id=2607165&companyID=8&l=0"
     },
     {
@@ -9166,6 +9904,10 @@
       "hkjc_odds": null,
       "hkjc_ge_180": false,
       "hkjc_profit": null,
+      "hkjc_eff_under": 1.88,
+      "hkjc_eff_source": "EST",
+      "hkjc_eff_profit": -1,
+      "hkjc_eff_ge_180": true,
       "titan_url": "https://vip.titan007.com/changeDetail/overunder.aspx?id=2607159&companyID=8&l=0"
     },
     {
@@ -9209,6 +9951,10 @@
       "hkjc_odds": null,
       "hkjc_ge_180": false,
       "hkjc_profit": null,
+      "hkjc_eff_under": 1.92,
+      "hkjc_eff_source": "EST",
+      "hkjc_eff_profit": 0.92,
+      "hkjc_eff_ge_180": true,
       "titan_url": "https://vip.titan007.com/changeDetail/overunder.aspx?id=2733367&companyID=8&l=0"
     },
     {
@@ -9252,6 +9998,10 @@
       "hkjc_odds": null,
       "hkjc_ge_180": false,
       "hkjc_profit": null,
+      "hkjc_eff_under": 1.92,
+      "hkjc_eff_source": "EST",
+      "hkjc_eff_profit": -1,
+      "hkjc_eff_ge_180": true,
       "titan_url": "https://vip.titan007.com/changeDetail/overunder.aspx?id=2600269&companyID=8&l=0"
     },
     {
@@ -9295,6 +10045,10 @@
       "hkjc_odds": null,
       "hkjc_ge_180": false,
       "hkjc_profit": null,
+      "hkjc_eff_under": 1.94,
+      "hkjc_eff_source": "EST",
+      "hkjc_eff_profit": 0.47,
+      "hkjc_eff_ge_180": true,
       "titan_url": "https://vip.titan007.com/changeDetail/overunder.aspx?id=2598378&companyID=8&l=0"
     },
     {
@@ -9338,6 +10092,10 @@
       "hkjc_odds": null,
       "hkjc_ge_180": false,
       "hkjc_profit": null,
+      "hkjc_eff_under": 1.87,
+      "hkjc_eff_source": "EST",
+      "hkjc_eff_profit": 0.87,
+      "hkjc_eff_ge_180": true,
       "titan_url": "https://vip.titan007.com/changeDetail/overunder.aspx?id=2607164&companyID=8&l=0"
     },
     {
@@ -9381,6 +10139,10 @@
       "hkjc_odds": null,
       "hkjc_ge_180": false,
       "hkjc_profit": null,
+      "hkjc_eff_under": 1.79,
+      "hkjc_eff_source": "EST",
+      "hkjc_eff_profit": 0.79,
+      "hkjc_eff_ge_180": false,
       "titan_url": "https://vip.titan007.com/changeDetail/overunder.aspx?id=2607148&companyID=8&l=0"
     },
     {
@@ -9424,6 +10186,10 @@
       "hkjc_odds": null,
       "hkjc_ge_180": false,
       "hkjc_profit": null,
+      "hkjc_eff_under": 1.95,
+      "hkjc_eff_source": "EST",
+      "hkjc_eff_profit": 0.95,
+      "hkjc_eff_ge_180": true,
       "titan_url": "https://vip.titan007.com/changeDetail/overunder.aspx?id=2591179&companyID=8&l=0"
     },
     {
@@ -9467,6 +10233,10 @@
       "hkjc_odds": null,
       "hkjc_ge_180": false,
       "hkjc_profit": null,
+      "hkjc_eff_under": 1.97,
+      "hkjc_eff_source": "EST",
+      "hkjc_eff_profit": 0.97,
+      "hkjc_eff_ge_180": true,
       "titan_url": "https://vip.titan007.com/changeDetail/overunder.aspx?id=2600265&companyID=8&l=0"
     },
     {
@@ -9510,6 +10280,10 @@
       "hkjc_odds": null,
       "hkjc_ge_180": false,
       "hkjc_profit": null,
+      "hkjc_eff_under": 1.74,
+      "hkjc_eff_source": "EST",
+      "hkjc_eff_profit": 0.37,
+      "hkjc_eff_ge_180": false,
       "titan_url": "https://vip.titan007.com/changeDetail/overunder.aspx?id=2591181&companyID=8&l=0"
     },
     {
@@ -9553,6 +10327,10 @@
       "hkjc_odds": null,
       "hkjc_ge_180": false,
       "hkjc_profit": null,
+      "hkjc_eff_under": 1.75,
+      "hkjc_eff_source": "EST",
+      "hkjc_eff_profit": 0.75,
+      "hkjc_eff_ge_180": false,
       "titan_url": "https://vip.titan007.com/changeDetail/overunder.aspx?id=2607154&companyID=8&l=0"
     },
     {
@@ -9596,6 +10374,10 @@
       "hkjc_odds": null,
       "hkjc_ge_180": false,
       "hkjc_profit": null,
+      "hkjc_eff_under": 2.02,
+      "hkjc_eff_source": "EST",
+      "hkjc_eff_profit": 1.02,
+      "hkjc_eff_ge_180": true,
       "titan_url": "https://vip.titan007.com/changeDetail/overunder.aspx?id=2598359&companyID=8&l=0"
     },
     {
@@ -9639,6 +10421,10 @@
       "hkjc_odds": null,
       "hkjc_ge_180": false,
       "hkjc_profit": null,
+      "hkjc_eff_under": 1.97,
+      "hkjc_eff_source": "EST",
+      "hkjc_eff_profit": -1,
+      "hkjc_eff_ge_180": true,
       "titan_url": "https://vip.titan007.com/changeDetail/overunder.aspx?id=2598347&companyID=8&l=0"
     },
     {
@@ -9682,6 +10468,10 @@
       "hkjc_odds": null,
       "hkjc_ge_180": false,
       "hkjc_profit": null,
+      "hkjc_eff_under": 1.89,
+      "hkjc_eff_source": "EST",
+      "hkjc_eff_profit": 0,
+      "hkjc_eff_ge_180": true,
       "titan_url": "https://vip.titan007.com/changeDetail/overunder.aspx?id=2598345&companyID=8&l=0"
     },
     {
@@ -9725,6 +10515,10 @@
       "hkjc_odds": null,
       "hkjc_ge_180": false,
       "hkjc_profit": null,
+      "hkjc_eff_under": 1.87,
+      "hkjc_eff_source": "EST",
+      "hkjc_eff_profit": 0.87,
+      "hkjc_eff_ge_180": true,
       "titan_url": "https://vip.titan007.com/changeDetail/overunder.aspx?id=2591176&companyID=8&l=0"
     },
     {
@@ -9768,6 +10562,10 @@
       "hkjc_odds": null,
       "hkjc_ge_180": false,
       "hkjc_profit": null,
+      "hkjc_eff_under": 1.73,
+      "hkjc_eff_source": "EST",
+      "hkjc_eff_profit": -1,
+      "hkjc_eff_ge_180": false,
       "titan_url": "https://vip.titan007.com/changeDetail/overunder.aspx?id=2611876&companyID=8&l=0"
     },
     {
@@ -9811,6 +10609,10 @@
       "hkjc_odds": null,
       "hkjc_ge_180": false,
       "hkjc_profit": null,
+      "hkjc_eff_under": 1.84,
+      "hkjc_eff_source": "EST",
+      "hkjc_eff_profit": 0.84,
+      "hkjc_eff_ge_180": true,
       "titan_url": "https://vip.titan007.com/changeDetail/overunder.aspx?id=2607468&companyID=8&l=0"
     },
     {
@@ -9854,6 +10656,10 @@
       "hkjc_odds": null,
       "hkjc_ge_180": false,
       "hkjc_profit": null,
+      "hkjc_eff_under": 1.95,
+      "hkjc_eff_source": "EST",
+      "hkjc_eff_profit": 0.475,
+      "hkjc_eff_ge_180": true,
       "titan_url": "https://vip.titan007.com/changeDetail/overunder.aspx?id=2591173&companyID=8&l=0"
     },
     {
@@ -9897,6 +10703,10 @@
       "hkjc_odds": null,
       "hkjc_ge_180": false,
       "hkjc_profit": null,
+      "hkjc_eff_under": 1.95,
+      "hkjc_eff_source": "EST",
+      "hkjc_eff_profit": -1,
+      "hkjc_eff_ge_180": true,
       "titan_url": "https://vip.titan007.com/changeDetail/overunder.aspx?id=2607466&companyID=8&l=0"
     },
     {
@@ -9940,6 +10750,10 @@
       "hkjc_odds": null,
       "hkjc_ge_180": false,
       "hkjc_profit": null,
+      "hkjc_eff_under": 1.82,
+      "hkjc_eff_source": "EST",
+      "hkjc_eff_profit": -1,
+      "hkjc_eff_ge_180": true,
       "titan_url": "https://vip.titan007.com/changeDetail/overunder.aspx?id=2607145&companyID=8&l=0"
     },
     {
@@ -9983,6 +10797,10 @@
       "hkjc_odds": null,
       "hkjc_ge_180": false,
       "hkjc_profit": null,
+      "hkjc_eff_under": 1.89,
+      "hkjc_eff_source": "EST",
+      "hkjc_eff_profit": -1,
+      "hkjc_eff_ge_180": true,
       "titan_url": "https://vip.titan007.com/changeDetail/overunder.aspx?id=2611872&companyID=8&l=0"
     },
     {
@@ -10026,6 +10844,10 @@
       "hkjc_odds": null,
       "hkjc_ge_180": false,
       "hkjc_profit": null,
+      "hkjc_eff_under": 1.92,
+      "hkjc_eff_source": "EST",
+      "hkjc_eff_profit": -0.5,
+      "hkjc_eff_ge_180": true,
       "titan_url": "https://vip.titan007.com/changeDetail/overunder.aspx?id=2598325&companyID=8&l=0"
     },
     {
@@ -10069,6 +10891,10 @@
       "hkjc_odds": null,
       "hkjc_ge_180": false,
       "hkjc_profit": null,
+      "hkjc_eff_under": 1.97,
+      "hkjc_eff_source": "EST",
+      "hkjc_eff_profit": 0.485,
+      "hkjc_eff_ge_180": true,
       "titan_url": "https://vip.titan007.com/changeDetail/overunder.aspx?id=2598321&companyID=8&l=0"
     },
     {
@@ -10112,6 +10938,10 @@
       "hkjc_odds": null,
       "hkjc_ge_180": false,
       "hkjc_profit": null,
+      "hkjc_eff_under": 1.74,
+      "hkjc_eff_source": "EST",
+      "hkjc_eff_profit": 0.74,
+      "hkjc_eff_ge_180": false,
       "titan_url": "https://vip.titan007.com/changeDetail/overunder.aspx?id=2607453&companyID=8&l=0"
     },
     {
@@ -10155,6 +10985,10 @@
       "hkjc_odds": null,
       "hkjc_ge_180": false,
       "hkjc_profit": null,
+      "hkjc_eff_under": 1.84,
+      "hkjc_eff_source": "EST",
+      "hkjc_eff_profit": -0.5,
+      "hkjc_eff_ge_180": true,
       "titan_url": "https://vip.titan007.com/changeDetail/overunder.aspx?id=2607461&companyID=8&l=0"
     },
     {
@@ -10198,6 +11032,10 @@
       "hkjc_odds": null,
       "hkjc_ge_180": false,
       "hkjc_profit": null,
+      "hkjc_eff_under": 1.94,
+      "hkjc_eff_source": "EST",
+      "hkjc_eff_profit": 0.94,
+      "hkjc_eff_ge_180": true,
       "titan_url": "https://vip.titan007.com/changeDetail/overunder.aspx?id=2607130&companyID=8&l=0"
     },
     {
@@ -10241,6 +11079,10 @@
       "hkjc_odds": null,
       "hkjc_ge_180": false,
       "hkjc_profit": null,
+      "hkjc_eff_under": 1.73,
+      "hkjc_eff_source": "EST",
+      "hkjc_eff_profit": 0.73,
+      "hkjc_eff_ge_180": false,
       "titan_url": "https://vip.titan007.com/changeDetail/overunder.aspx?id=2600253&companyID=8&l=0"
     },
     {
@@ -10284,6 +11126,10 @@
       "hkjc_odds": null,
       "hkjc_ge_180": false,
       "hkjc_profit": null,
+      "hkjc_eff_under": 1.92,
+      "hkjc_eff_source": "EST",
+      "hkjc_eff_profit": 0.92,
+      "hkjc_eff_ge_180": true,
       "titan_url": "https://vip.titan007.com/changeDetail/overunder.aspx?id=2598283&companyID=8&l=0"
     },
     {
@@ -10327,6 +11173,10 @@
       "hkjc_odds": null,
       "hkjc_ge_180": false,
       "hkjc_profit": null,
+      "hkjc_eff_under": 1.99,
+      "hkjc_eff_source": "EST",
+      "hkjc_eff_profit": -1,
+      "hkjc_eff_ge_180": true,
       "titan_url": "https://vip.titan007.com/changeDetail/overunder.aspx?id=2607118&companyID=8&l=0"
     },
     {
@@ -10370,6 +11220,10 @@
       "hkjc_odds": null,
       "hkjc_ge_180": false,
       "hkjc_profit": null,
+      "hkjc_eff_under": 1.92,
+      "hkjc_eff_source": "EST",
+      "hkjc_eff_profit": -1,
+      "hkjc_eff_ge_180": true,
       "titan_url": "https://vip.titan007.com/changeDetail/overunder.aspx?id=2600246&companyID=8&l=0"
     },
     {
@@ -10413,6 +11267,10 @@
       "hkjc_odds": null,
       "hkjc_ge_180": false,
       "hkjc_profit": null,
+      "hkjc_eff_under": 1.94,
+      "hkjc_eff_source": "EST",
+      "hkjc_eff_profit": 0.94,
+      "hkjc_eff_ge_180": true,
       "titan_url": "https://vip.titan007.com/changeDetail/overunder.aspx?id=2591149&companyID=8&l=0"
     },
     {
@@ -10456,6 +11314,10 @@
       "hkjc_odds": null,
       "hkjc_ge_180": false,
       "hkjc_profit": null,
+      "hkjc_eff_under": 1.89,
+      "hkjc_eff_source": "EST",
+      "hkjc_eff_profit": 0.89,
+      "hkjc_eff_ge_180": true,
       "titan_url": "https://vip.titan007.com/changeDetail/overunder.aspx?id=2591148&companyID=8&l=0"
     },
     {
@@ -10499,6 +11361,10 @@
       "hkjc_odds": null,
       "hkjc_ge_180": false,
       "hkjc_profit": null,
+      "hkjc_eff_under": 1.94,
+      "hkjc_eff_source": "EST",
+      "hkjc_eff_profit": -0.5,
+      "hkjc_eff_ge_180": true,
       "titan_url": "https://vip.titan007.com/changeDetail/overunder.aspx?id=2600244&companyID=8&l=0"
     },
     {
@@ -10542,6 +11408,10 @@
       "hkjc_odds": null,
       "hkjc_ge_180": false,
       "hkjc_profit": null,
+      "hkjc_eff_under": 1.77,
+      "hkjc_eff_source": "EST",
+      "hkjc_eff_profit": 0.385,
+      "hkjc_eff_ge_180": false,
       "titan_url": "https://vip.titan007.com/changeDetail/overunder.aspx?id=2598318&companyID=8&l=0"
     },
     {
@@ -10585,6 +11455,10 @@
       "hkjc_odds": null,
       "hkjc_ge_180": false,
       "hkjc_profit": null,
+      "hkjc_eff_under": 1.84,
+      "hkjc_eff_source": "EST",
+      "hkjc_eff_profit": 0.84,
+      "hkjc_eff_ge_180": true,
       "titan_url": "https://vip.titan007.com/changeDetail/overunder.aspx?id=2598311&companyID=8&l=0"
     },
     {
@@ -10628,6 +11502,10 @@
       "hkjc_odds": null,
       "hkjc_ge_180": false,
       "hkjc_profit": null,
+      "hkjc_eff_under": 1.8,
+      "hkjc_eff_source": "EST",
+      "hkjc_eff_profit": -0.5,
+      "hkjc_eff_ge_180": true,
       "titan_url": "https://vip.titan007.com/changeDetail/overunder.aspx?id=2598276&companyID=8&l=0"
     },
     {
@@ -10671,6 +11549,10 @@
       "hkjc_odds": null,
       "hkjc_ge_180": false,
       "hkjc_profit": null,
+      "hkjc_eff_under": 1.82,
+      "hkjc_eff_source": "EST",
+      "hkjc_eff_profit": 0.82,
+      "hkjc_eff_ge_180": true,
       "titan_url": "https://vip.titan007.com/changeDetail/overunder.aspx?id=2600241&companyID=8&l=0"
     },
     {
@@ -10714,6 +11596,10 @@
       "hkjc_odds": null,
       "hkjc_ge_180": false,
       "hkjc_profit": null,
+      "hkjc_eff_under": 1.89,
+      "hkjc_eff_source": "EST",
+      "hkjc_eff_profit": 0.445,
+      "hkjc_eff_ge_180": true,
       "titan_url": "https://vip.titan007.com/changeDetail/overunder.aspx?id=2607109&companyID=8&l=0"
     },
     {
@@ -10757,6 +11643,10 @@
       "hkjc_odds": null,
       "hkjc_ge_180": false,
       "hkjc_profit": null,
+      "hkjc_eff_under": 1.92,
+      "hkjc_eff_source": "EST",
+      "hkjc_eff_profit": -1,
+      "hkjc_eff_ge_180": true,
       "titan_url": "https://vip.titan007.com/changeDetail/overunder.aspx?id=2611851&companyID=8&l=0"
     },
     {
@@ -10800,6 +11690,10 @@
       "hkjc_odds": null,
       "hkjc_ge_180": false,
       "hkjc_profit": null,
+      "hkjc_eff_under": 1.84,
+      "hkjc_eff_source": "EST",
+      "hkjc_eff_profit": -1,
+      "hkjc_eff_ge_180": true,
       "titan_url": "https://vip.titan007.com/changeDetail/overunder.aspx?id=2600240&companyID=8&l=0"
     },
     {
@@ -10843,6 +11737,10 @@
       "hkjc_odds": null,
       "hkjc_ge_180": false,
       "hkjc_profit": null,
+      "hkjc_eff_under": 1.82,
+      "hkjc_eff_source": "EST",
+      "hkjc_eff_profit": -1,
+      "hkjc_eff_ge_180": true,
       "titan_url": "https://vip.titan007.com/changeDetail/overunder.aspx?id=2600239&companyID=8&l=0"
     },
     {
@@ -10886,6 +11784,10 @@
       "hkjc_odds": null,
       "hkjc_ge_180": false,
       "hkjc_profit": null,
+      "hkjc_eff_under": 1.92,
+      "hkjc_eff_source": "EST",
+      "hkjc_eff_profit": -1,
+      "hkjc_eff_ge_180": true,
       "titan_url": "https://vip.titan007.com/changeDetail/overunder.aspx?id=2600237&companyID=8&l=0"
     },
     {
@@ -10929,6 +11831,10 @@
       "hkjc_odds": null,
       "hkjc_ge_180": false,
       "hkjc_profit": null,
+      "hkjc_eff_under": 1.79,
+      "hkjc_eff_source": "EST",
+      "hkjc_eff_profit": 0.79,
+      "hkjc_eff_ge_180": false,
       "titan_url": "https://vip.titan007.com/changeDetail/overunder.aspx?id=2607107&companyID=8&l=0"
     },
     {
@@ -10972,6 +11878,10 @@
       "hkjc_odds": null,
       "hkjc_ge_180": false,
       "hkjc_profit": null,
+      "hkjc_eff_under": 1.96,
+      "hkjc_eff_source": "EST",
+      "hkjc_eff_profit": -1,
+      "hkjc_eff_ge_180": true,
       "titan_url": "https://vip.titan007.com/changeDetail/overunder.aspx?id=2596845&companyID=8&l=0"
     },
     {
@@ -11015,6 +11925,10 @@
       "hkjc_odds": null,
       "hkjc_ge_180": false,
       "hkjc_profit": null,
+      "hkjc_eff_under": 2,
+      "hkjc_eff_source": "EST",
+      "hkjc_eff_profit": -1,
+      "hkjc_eff_ge_180": true,
       "titan_url": "https://vip.titan007.com/changeDetail/overunder.aspx?id=2596844&companyID=8&l=0"
     },
     {
@@ -11058,6 +11972,10 @@
       "hkjc_odds": null,
       "hkjc_ge_180": false,
       "hkjc_profit": null,
+      "hkjc_eff_under": 1.94,
+      "hkjc_eff_source": "EST",
+      "hkjc_eff_profit": -1,
+      "hkjc_eff_ge_180": true,
       "titan_url": "https://vip.titan007.com/changeDetail/overunder.aspx?id=2598289&companyID=8&l=0"
     },
     {
@@ -11101,6 +12019,10 @@
       "hkjc_odds": null,
       "hkjc_ge_180": false,
       "hkjc_profit": null,
+      "hkjc_eff_under": 1.99,
+      "hkjc_eff_source": "EST",
+      "hkjc_eff_profit": -1,
+      "hkjc_eff_ge_180": true,
       "titan_url": "https://vip.titan007.com/changeDetail/overunder.aspx?id=2596840&companyID=8&l=0"
     },
     {
@@ -11144,6 +12066,10 @@
       "hkjc_odds": null,
       "hkjc_ge_180": false,
       "hkjc_profit": null,
+      "hkjc_eff_under": 1.94,
+      "hkjc_eff_source": "EST",
+      "hkjc_eff_profit": 0.47,
+      "hkjc_eff_ge_180": true,
       "titan_url": "https://vip.titan007.com/changeDetail/overunder.aspx?id=2598275&companyID=8&l=0"
     },
     {
@@ -11187,6 +12113,10 @@
       "hkjc_odds": null,
       "hkjc_ge_180": false,
       "hkjc_profit": null,
+      "hkjc_eff_under": 1.75,
+      "hkjc_eff_source": "EST",
+      "hkjc_eff_profit": -1,
+      "hkjc_eff_ge_180": false,
       "titan_url": "https://vip.titan007.com/changeDetail/overunder.aspx?id=2611830&companyID=8&l=0"
     },
     {
@@ -11230,6 +12160,10 @@
       "hkjc_odds": null,
       "hkjc_ge_180": false,
       "hkjc_profit": null,
+      "hkjc_eff_under": 1.87,
+      "hkjc_eff_source": "EST",
+      "hkjc_eff_profit": 0.87,
+      "hkjc_eff_ge_180": true,
       "titan_url": "https://vip.titan007.com/changeDetail/overunder.aspx?id=2607088&companyID=8&l=0"
     },
     {
@@ -11273,6 +12207,10 @@
       "hkjc_odds": null,
       "hkjc_ge_180": false,
       "hkjc_profit": null,
+      "hkjc_eff_under": 1.84,
+      "hkjc_eff_source": "EST",
+      "hkjc_eff_profit": 0.84,
+      "hkjc_eff_ge_180": true,
       "titan_url": "https://vip.titan007.com/changeDetail/overunder.aspx?id=2600235&companyID=8&l=0"
     },
     {
@@ -11316,6 +12254,10 @@
       "hkjc_odds": null,
       "hkjc_ge_180": false,
       "hkjc_profit": null,
+      "hkjc_eff_under": 1.84,
+      "hkjc_eff_source": "EST",
+      "hkjc_eff_profit": 0.42,
+      "hkjc_eff_ge_180": true,
       "titan_url": "https://vip.titan007.com/changeDetail/overunder.aspx?id=2598268&companyID=8&l=0"
     },
     {
@@ -11359,6 +12301,10 @@
       "hkjc_odds": null,
       "hkjc_ge_180": false,
       "hkjc_profit": null,
+      "hkjc_eff_under": 1.84,
+      "hkjc_eff_source": "EST",
+      "hkjc_eff_profit": 0.84,
+      "hkjc_eff_ge_180": true,
       "titan_url": "https://vip.titan007.com/changeDetail/overunder.aspx?id=2607093&companyID=8&l=0"
     },
     {
@@ -11402,6 +12348,10 @@
       "hkjc_odds": null,
       "hkjc_ge_180": false,
       "hkjc_profit": null,
+      "hkjc_eff_under": 1.76,
+      "hkjc_eff_source": "EST",
+      "hkjc_eff_profit": 0.38,
+      "hkjc_eff_ge_180": false,
       "titan_url": "https://vip.titan007.com/changeDetail/overunder.aspx?id=2596811&companyID=8&l=0"
     },
     {
@@ -11445,6 +12395,10 @@
       "hkjc_odds": null,
       "hkjc_ge_180": false,
       "hkjc_profit": null,
+      "hkjc_eff_under": 1.92,
+      "hkjc_eff_source": "EST",
+      "hkjc_eff_profit": -1,
+      "hkjc_eff_ge_180": true,
       "titan_url": "https://vip.titan007.com/changeDetail/overunder.aspx?id=2596814&companyID=8&l=0"
     },
     {
@@ -11488,6 +12442,10 @@
       "hkjc_odds": null,
       "hkjc_ge_180": false,
       "hkjc_profit": null,
+      "hkjc_eff_under": 1.81,
+      "hkjc_eff_source": "EST",
+      "hkjc_eff_profit": -1,
+      "hkjc_eff_ge_180": true,
       "titan_url": "https://vip.titan007.com/changeDetail/overunder.aspx?id=2596817&companyID=8&l=0"
     },
     {
@@ -11531,6 +12489,10 @@
       "hkjc_odds": null,
       "hkjc_ge_180": false,
       "hkjc_profit": null,
+      "hkjc_eff_under": 1.82,
+      "hkjc_eff_source": "EST",
+      "hkjc_eff_profit": -1,
+      "hkjc_eff_ge_180": true,
       "titan_url": "https://vip.titan007.com/changeDetail/overunder.aspx?id=2600229&companyID=8&l=0"
     },
     {
@@ -11574,6 +12536,10 @@
       "hkjc_odds": null,
       "hkjc_ge_180": false,
       "hkjc_profit": null,
+      "hkjc_eff_under": 1.92,
+      "hkjc_eff_source": "EST",
+      "hkjc_eff_profit": 0.46,
+      "hkjc_eff_ge_180": true,
       "titan_url": "https://vip.titan007.com/changeDetail/overunder.aspx?id=2600228&companyID=8&l=0"
     },
     {
@@ -11617,6 +12583,10 @@
       "hkjc_odds": null,
       "hkjc_ge_180": false,
       "hkjc_profit": null,
+      "hkjc_eff_under": 1.94,
+      "hkjc_eff_source": "EST",
+      "hkjc_eff_profit": -1,
+      "hkjc_eff_ge_180": true,
       "titan_url": "https://vip.titan007.com/changeDetail/overunder.aspx?id=2607414&companyID=8&l=0"
     },
     {
@@ -11660,6 +12630,10 @@
       "hkjc_odds": null,
       "hkjc_ge_180": false,
       "hkjc_profit": null,
+      "hkjc_eff_under": 1.82,
+      "hkjc_eff_source": "EST",
+      "hkjc_eff_profit": 0.82,
+      "hkjc_eff_ge_180": true,
       "titan_url": "https://vip.titan007.com/changeDetail/overunder.aspx?id=2598251&companyID=8&l=0"
     },
     {
@@ -11703,6 +12677,10 @@
       "hkjc_odds": null,
       "hkjc_ge_180": false,
       "hkjc_profit": null,
+      "hkjc_eff_under": 1.93,
+      "hkjc_eff_source": "EST",
+      "hkjc_eff_profit": 0.465,
+      "hkjc_eff_ge_180": true,
       "titan_url": "https://vip.titan007.com/changeDetail/overunder.aspx?id=2596815&companyID=8&l=0"
     },
     {
@@ -11746,6 +12724,10 @@
       "hkjc_odds": null,
       "hkjc_ge_180": false,
       "hkjc_profit": null,
+      "hkjc_eff_under": 1.84,
+      "hkjc_eff_source": "EST",
+      "hkjc_eff_profit": -1,
+      "hkjc_eff_ge_180": true,
       "titan_url": "https://vip.titan007.com/changeDetail/overunder.aspx?id=2598242&companyID=8&l=0"
     },
     {
@@ -11789,6 +12771,10 @@
       "hkjc_odds": null,
       "hkjc_ge_180": false,
       "hkjc_profit": null,
+      "hkjc_eff_under": 1.8,
+      "hkjc_eff_source": "EST",
+      "hkjc_eff_profit": -1,
+      "hkjc_eff_ge_180": true,
       "titan_url": "https://vip.titan007.com/changeDetail/overunder.aspx?id=2598241&companyID=8&l=0"
     },
     {
@@ -11832,6 +12818,10 @@
       "hkjc_odds": null,
       "hkjc_ge_180": false,
       "hkjc_profit": null,
+      "hkjc_eff_under": 1.92,
+      "hkjc_eff_source": "EST",
+      "hkjc_eff_profit": -1,
+      "hkjc_eff_ge_180": true,
       "titan_url": "https://vip.titan007.com/changeDetail/overunder.aspx?id=2598240&companyID=8&l=0"
     },
     {
@@ -11875,6 +12865,10 @@
       "hkjc_odds": null,
       "hkjc_ge_180": false,
       "hkjc_profit": null,
+      "hkjc_eff_under": 1.93,
+      "hkjc_eff_source": "EST",
+      "hkjc_eff_profit": -1,
+      "hkjc_eff_ge_180": true,
       "titan_url": "https://vip.titan007.com/changeDetail/overunder.aspx?id=2607072&companyID=8&l=0"
     },
     {
@@ -11918,6 +12912,10 @@
       "hkjc_odds": null,
       "hkjc_ge_180": false,
       "hkjc_profit": null,
+      "hkjc_eff_under": 1.92,
+      "hkjc_eff_source": "EST",
+      "hkjc_eff_profit": -1,
+      "hkjc_eff_ge_180": true,
       "titan_url": "https://vip.titan007.com/changeDetail/overunder.aspx?id=2595053&companyID=8&l=0"
     },
     {
@@ -11961,6 +12959,10 @@
       "hkjc_odds": null,
       "hkjc_ge_180": false,
       "hkjc_profit": null,
+      "hkjc_eff_under": 1.94,
+      "hkjc_eff_source": "EST",
+      "hkjc_eff_profit": 0.94,
+      "hkjc_eff_ge_180": true,
       "titan_url": "https://vip.titan007.com/changeDetail/overunder.aspx?id=2598228&companyID=8&l=0"
     },
     {
@@ -12004,6 +13006,10 @@
       "hkjc_odds": null,
       "hkjc_ge_180": false,
       "hkjc_profit": null,
+      "hkjc_eff_under": 1.94,
+      "hkjc_eff_source": "EST",
+      "hkjc_eff_profit": 0.94,
+      "hkjc_eff_ge_180": true,
       "titan_url": "https://vip.titan007.com/changeDetail/overunder.aspx?id=2591113&companyID=8&l=0"
     },
     {
@@ -12047,6 +13053,10 @@
       "hkjc_odds": null,
       "hkjc_ge_180": false,
       "hkjc_profit": null,
+      "hkjc_eff_under": 1.89,
+      "hkjc_eff_source": "EST",
+      "hkjc_eff_profit": 0.89,
+      "hkjc_eff_ge_180": true,
       "titan_url": "https://vip.titan007.com/changeDetail/overunder.aspx?id=2607402&companyID=8&l=0"
     },
     {
@@ -12090,6 +13100,10 @@
       "hkjc_odds": null,
       "hkjc_ge_180": false,
       "hkjc_profit": null,
+      "hkjc_eff_under": 1.75,
+      "hkjc_eff_source": "EST",
+      "hkjc_eff_profit": -1,
+      "hkjc_eff_ge_180": false,
       "titan_url": "https://vip.titan007.com/changeDetail/overunder.aspx?id=2607397&companyID=8&l=0"
     },
     {
@@ -12133,6 +13147,10 @@
       "hkjc_odds": null,
       "hkjc_ge_180": false,
       "hkjc_profit": null,
+      "hkjc_eff_under": 1.9,
+      "hkjc_eff_source": "EST",
+      "hkjc_eff_profit": 0.45,
+      "hkjc_eff_ge_180": true,
       "titan_url": "https://vip.titan007.com/changeDetail/overunder.aspx?id=2607396&companyID=8&l=0"
     },
     {
@@ -12176,6 +13194,10 @@
       "hkjc_odds": null,
       "hkjc_ge_180": false,
       "hkjc_profit": null,
+      "hkjc_eff_under": 1.94,
+      "hkjc_eff_source": "EST",
+      "hkjc_eff_profit": 0.47,
+      "hkjc_eff_ge_180": true,
       "titan_url": "https://vip.titan007.com/changeDetail/overunder.aspx?id=2598138&companyID=8&l=0"
     },
     {
@@ -12219,6 +13241,10 @@
       "hkjc_odds": null,
       "hkjc_ge_180": false,
       "hkjc_profit": null,
+      "hkjc_eff_under": 1.93,
+      "hkjc_eff_source": "EST",
+      "hkjc_eff_profit": 0.93,
+      "hkjc_eff_ge_180": true,
       "titan_url": "https://vip.titan007.com/changeDetail/overunder.aspx?id=2607390&companyID=8&l=0"
     },
     {
@@ -12262,6 +13288,10 @@
       "hkjc_odds": null,
       "hkjc_ge_180": false,
       "hkjc_profit": null,
+      "hkjc_eff_under": 1.94,
+      "hkjc_eff_source": "EST",
+      "hkjc_eff_profit": 0.94,
+      "hkjc_eff_ge_180": true,
       "titan_url": "https://vip.titan007.com/changeDetail/overunder.aspx?id=2607381&companyID=8&l=0"
     },
     {
@@ -12305,6 +13335,10 @@
       "hkjc_odds": null,
       "hkjc_ge_180": false,
       "hkjc_profit": null,
+      "hkjc_eff_under": 1.89,
+      "hkjc_eff_source": "EST",
+      "hkjc_eff_profit": -1,
+      "hkjc_eff_ge_180": true,
       "titan_url": "https://vip.titan007.com/changeDetail/overunder.aspx?id=2596794&companyID=8&l=0"
     },
     {
@@ -12348,6 +13382,10 @@
       "hkjc_odds": null,
       "hkjc_ge_180": false,
       "hkjc_profit": null,
+      "hkjc_eff_under": 1.97,
+      "hkjc_eff_source": "EST",
+      "hkjc_eff_profit": -1,
+      "hkjc_eff_ge_180": true,
       "titan_url": "https://vip.titan007.com/changeDetail/overunder.aspx?id=2595044&companyID=8&l=0"
     },
     {
@@ -12391,6 +13429,10 @@
       "hkjc_odds": null,
       "hkjc_ge_180": false,
       "hkjc_profit": null,
+      "hkjc_eff_under": 1.93,
+      "hkjc_eff_source": "EST",
+      "hkjc_eff_profit": -0.5,
+      "hkjc_eff_ge_180": true,
       "titan_url": "https://vip.titan007.com/changeDetail/overunder.aspx?id=2607063&companyID=8&l=0"
     },
     {
@@ -12434,6 +13476,10 @@
       "hkjc_odds": null,
       "hkjc_ge_180": false,
       "hkjc_profit": null,
+      "hkjc_eff_under": 1.87,
+      "hkjc_eff_source": "EST",
+      "hkjc_eff_profit": 0.87,
+      "hkjc_eff_ge_180": true,
       "titan_url": "https://vip.titan007.com/changeDetail/overunder.aspx?id=2607387&companyID=8&l=0"
     },
     {
@@ -12477,6 +13523,10 @@
       "hkjc_odds": null,
       "hkjc_ge_180": false,
       "hkjc_profit": null,
+      "hkjc_eff_under": 1.93,
+      "hkjc_eff_source": "EST",
+      "hkjc_eff_profit": -1,
+      "hkjc_eff_ge_180": true,
       "titan_url": "https://vip.titan007.com/changeDetail/overunder.aspx?id=2591097&companyID=8&l=0"
     },
     {
@@ -12520,6 +13570,10 @@
       "hkjc_odds": null,
       "hkjc_ge_180": false,
       "hkjc_profit": null,
+      "hkjc_eff_under": 1.75,
+      "hkjc_eff_source": "EST",
+      "hkjc_eff_profit": 0.75,
+      "hkjc_eff_ge_180": false,
       "titan_url": "https://vip.titan007.com/changeDetail/overunder.aspx?id=2611805&companyID=8&l=0"
     },
     {
@@ -12563,6 +13617,10 @@
       "hkjc_odds": null,
       "hkjc_ge_180": false,
       "hkjc_profit": null,
+      "hkjc_eff_under": 1.89,
+      "hkjc_eff_source": "EST",
+      "hkjc_eff_profit": -1,
+      "hkjc_eff_ge_180": true,
       "titan_url": "https://vip.titan007.com/changeDetail/overunder.aspx?id=2600217&companyID=8&l=0"
     },
     {
@@ -12606,6 +13664,10 @@
       "hkjc_odds": null,
       "hkjc_ge_180": false,
       "hkjc_profit": null,
+      "hkjc_eff_under": 1.75,
+      "hkjc_eff_source": "EST",
+      "hkjc_eff_profit": 0.75,
+      "hkjc_eff_ge_180": false,
       "titan_url": "https://vip.titan007.com/changeDetail/overunder.aspx?id=2600216&companyID=8&l=0"
     },
     {
@@ -12649,6 +13711,10 @@
       "hkjc_odds": null,
       "hkjc_ge_180": false,
       "hkjc_profit": null,
+      "hkjc_eff_under": 1.94,
+      "hkjc_eff_source": "EST",
+      "hkjc_eff_profit": 0.47,
+      "hkjc_eff_ge_180": true,
       "titan_url": "https://vip.titan007.com/changeDetail/overunder.aspx?id=2600208&companyID=8&l=0"
     },
     {
@@ -12692,6 +13758,10 @@
       "hkjc_odds": null,
       "hkjc_ge_180": false,
       "hkjc_profit": null,
+      "hkjc_eff_under": 1.93,
+      "hkjc_eff_source": "EST",
+      "hkjc_eff_profit": -1,
+      "hkjc_eff_ge_180": true,
       "titan_url": "https://vip.titan007.com/changeDetail/overunder.aspx?id=2591079&companyID=8&l=0"
     },
     {
@@ -12735,6 +13805,10 @@
       "hkjc_odds": null,
       "hkjc_ge_180": false,
       "hkjc_profit": null,
+      "hkjc_eff_under": 1.89,
+      "hkjc_eff_source": "EST",
+      "hkjc_eff_profit": 0.445,
+      "hkjc_eff_ge_180": true,
       "titan_url": "https://vip.titan007.com/changeDetail/overunder.aspx?id=2598210&companyID=8&l=0"
     },
     {
@@ -12778,6 +13852,10 @@
       "hkjc_odds": null,
       "hkjc_ge_180": false,
       "hkjc_profit": null,
+      "hkjc_eff_under": 1.8,
+      "hkjc_eff_source": "EST",
+      "hkjc_eff_profit": -1,
+      "hkjc_eff_ge_180": true,
       "titan_url": "https://vip.titan007.com/changeDetail/overunder.aspx?id=2598207&companyID=8&l=0"
     },
     {
@@ -12821,6 +13899,10 @@
       "hkjc_odds": null,
       "hkjc_ge_180": false,
       "hkjc_profit": null,
+      "hkjc_eff_under": 1.88,
+      "hkjc_eff_source": "EST",
+      "hkjc_eff_profit": 0.44,
+      "hkjc_eff_ge_180": true,
       "titan_url": "https://vip.titan007.com/changeDetail/overunder.aspx?id=2607036&companyID=8&l=0"
     },
     {
@@ -12864,6 +13946,10 @@
       "hkjc_odds": null,
       "hkjc_ge_180": false,
       "hkjc_profit": null,
+      "hkjc_eff_under": 1.84,
+      "hkjc_eff_source": "EST",
+      "hkjc_eff_profit": 0.84,
+      "hkjc_eff_ge_180": true,
       "titan_url": "https://vip.titan007.com/changeDetail/overunder.aspx?id=2600202&companyID=8&l=0"
     },
     {
@@ -12907,6 +13993,10 @@
       "hkjc_odds": null,
       "hkjc_ge_180": false,
       "hkjc_profit": null,
+      "hkjc_eff_under": 1.82,
+      "hkjc_eff_source": "EST",
+      "hkjc_eff_profit": -1,
+      "hkjc_eff_ge_180": true,
       "titan_url": "https://vip.titan007.com/changeDetail/overunder.aspx?id=2600198&companyID=8&l=0"
     },
     {
@@ -12950,6 +14040,10 @@
       "hkjc_odds": null,
       "hkjc_ge_180": false,
       "hkjc_profit": null,
+      "hkjc_eff_under": 1.75,
+      "hkjc_eff_source": "EST",
+      "hkjc_eff_profit": -1,
+      "hkjc_eff_ge_180": false,
       "titan_url": "https://vip.titan007.com/changeDetail/overunder.aspx?id=2598181&companyID=8&l=0"
     },
     {
@@ -12993,6 +14087,10 @@
       "hkjc_odds": null,
       "hkjc_ge_180": false,
       "hkjc_profit": null,
+      "hkjc_eff_under": 1.98,
+      "hkjc_eff_source": "EST",
+      "hkjc_eff_profit": 0.98,
+      "hkjc_eff_ge_180": true,
       "titan_url": "https://vip.titan007.com/changeDetail/overunder.aspx?id=2607030&companyID=8&l=0"
     },
     {
@@ -13036,6 +14134,10 @@
       "hkjc_odds": null,
       "hkjc_ge_180": false,
       "hkjc_profit": null,
+      "hkjc_eff_under": 1.9,
+      "hkjc_eff_source": "EST",
+      "hkjc_eff_profit": -0.5,
+      "hkjc_eff_ge_180": true,
       "titan_url": "https://vip.titan007.com/changeDetail/overunder.aspx?id=2591064&companyID=8&l=0"
     },
     {
@@ -13079,6 +14181,10 @@
       "hkjc_odds": null,
       "hkjc_ge_180": false,
       "hkjc_profit": null,
+      "hkjc_eff_under": 1.93,
+      "hkjc_eff_source": "EST",
+      "hkjc_eff_profit": -1,
+      "hkjc_eff_ge_180": true,
       "titan_url": "https://vip.titan007.com/changeDetail/overunder.aspx?id=2607379&companyID=8&l=0"
     },
     {
@@ -13122,6 +14228,10 @@
       "hkjc_odds": null,
       "hkjc_ge_180": false,
       "hkjc_profit": null,
+      "hkjc_eff_under": 1.78,
+      "hkjc_eff_source": "EST",
+      "hkjc_eff_profit": 0.78,
+      "hkjc_eff_ge_180": false,
       "titan_url": "https://vip.titan007.com/changeDetail/overunder.aspx?id=2596784&companyID=8&l=0"
     },
     {
@@ -13165,6 +14275,10 @@
       "hkjc_odds": null,
       "hkjc_ge_180": false,
       "hkjc_profit": null,
+      "hkjc_eff_under": 1.7,
+      "hkjc_eff_source": "EST",
+      "hkjc_eff_profit": -1,
+      "hkjc_eff_ge_180": false,
       "titan_url": "https://vip.titan007.com/changeDetail/overunder.aspx?id=2598166&companyID=8&l=0"
     },
     {
@@ -13208,6 +14322,10 @@
       "hkjc_odds": null,
       "hkjc_ge_180": false,
       "hkjc_profit": null,
+      "hkjc_eff_under": 1.76,
+      "hkjc_eff_source": "EST",
+      "hkjc_eff_profit": 0.76,
+      "hkjc_eff_ge_180": false,
       "titan_url": "https://vip.titan007.com/changeDetail/overunder.aspx?id=2607016&companyID=8&l=0"
     },
     {
@@ -13251,6 +14369,10 @@
       "hkjc_odds": null,
       "hkjc_ge_180": false,
       "hkjc_profit": null,
+      "hkjc_eff_under": 1.87,
+      "hkjc_eff_source": "EST",
+      "hkjc_eff_profit": 0.87,
+      "hkjc_eff_ge_180": true,
       "titan_url": "https://vip.titan007.com/changeDetail/overunder.aspx?id=2600184&companyID=8&l=0"
     },
     {
@@ -13294,6 +14416,10 @@
       "hkjc_odds": null,
       "hkjc_ge_180": false,
       "hkjc_profit": null,
+      "hkjc_eff_under": 1.94,
+      "hkjc_eff_source": "EST",
+      "hkjc_eff_profit": 0.94,
+      "hkjc_eff_ge_180": true,
       "titan_url": "https://vip.titan007.com/changeDetail/overunder.aspx?id=2595025&companyID=8&l=0"
     },
     {
@@ -13337,6 +14463,10 @@
       "hkjc_odds": null,
       "hkjc_ge_180": false,
       "hkjc_profit": null,
+      "hkjc_eff_under": 1.98,
+      "hkjc_eff_source": "EST",
+      "hkjc_eff_profit": 0.49,
+      "hkjc_eff_ge_180": true,
       "titan_url": "https://vip.titan007.com/changeDetail/overunder.aspx?id=2607370&companyID=8&l=0"
     },
     {
@@ -13380,6 +14510,10 @@
       "hkjc_odds": null,
       "hkjc_ge_180": false,
       "hkjc_profit": null,
+      "hkjc_eff_under": 1.82,
+      "hkjc_eff_source": "EST",
+      "hkjc_eff_profit": -1,
+      "hkjc_eff_ge_180": true,
       "titan_url": "https://vip.titan007.com/changeDetail/overunder.aspx?id=2600187&companyID=8&l=0"
     },
     {
@@ -13423,6 +14557,10 @@
       "hkjc_odds": null,
       "hkjc_ge_180": false,
       "hkjc_profit": null,
+      "hkjc_eff_under": 1.84,
+      "hkjc_eff_source": "EST",
+      "hkjc_eff_profit": 0.84,
+      "hkjc_eff_ge_180": true,
       "titan_url": "https://vip.titan007.com/changeDetail/overunder.aspx?id=2607363&companyID=8&l=0"
     },
     {
@@ -13466,6 +14604,10 @@
       "hkjc_odds": null,
       "hkjc_ge_180": false,
       "hkjc_profit": null,
+      "hkjc_eff_under": 1.84,
+      "hkjc_eff_source": "EST",
+      "hkjc_eff_profit": -1,
+      "hkjc_eff_ge_180": true,
       "titan_url": "https://vip.titan007.com/changeDetail/overunder.aspx?id=2607366&companyID=8&l=0"
     },
     {
@@ -13509,6 +14651,10 @@
       "hkjc_odds": null,
       "hkjc_ge_180": false,
       "hkjc_profit": null,
+      "hkjc_eff_under": 1.84,
+      "hkjc_eff_source": "EST",
+      "hkjc_eff_profit": 0.84,
+      "hkjc_eff_ge_180": true,
       "titan_url": "https://vip.titan007.com/changeDetail/overunder.aspx?id=2598144&companyID=8&l=0"
     },
     {
@@ -13552,6 +14698,10 @@
       "hkjc_odds": null,
       "hkjc_ge_180": false,
       "hkjc_profit": null,
+      "hkjc_eff_under": 1.82,
+      "hkjc_eff_source": "EST",
+      "hkjc_eff_profit": -1,
+      "hkjc_eff_ge_180": true,
       "titan_url": "https://vip.titan007.com/changeDetail/overunder.aspx?id=2607012&companyID=8&l=0"
     },
     {
@@ -13595,6 +14745,10 @@
       "hkjc_odds": null,
       "hkjc_ge_180": false,
       "hkjc_profit": null,
+      "hkjc_eff_under": 1.95,
+      "hkjc_eff_source": "EST",
+      "hkjc_eff_profit": 0.95,
+      "hkjc_eff_ge_180": true,
       "titan_url": "https://vip.titan007.com/changeDetail/overunder.aspx?id=2607013&companyID=8&l=0"
     },
     {
@@ -13638,6 +14792,10 @@
       "hkjc_odds": null,
       "hkjc_ge_180": false,
       "hkjc_profit": null,
+      "hkjc_eff_under": 1.81,
+      "hkjc_eff_source": "EST",
+      "hkjc_eff_profit": 0.81,
+      "hkjc_eff_ge_180": true,
       "titan_url": "https://vip.titan007.com/changeDetail/overunder.aspx?id=2607359&companyID=8&l=0"
     },
     {
@@ -13681,6 +14839,10 @@
       "hkjc_odds": null,
       "hkjc_ge_180": false,
       "hkjc_profit": null,
+      "hkjc_eff_under": 1.86,
+      "hkjc_eff_source": "EST",
+      "hkjc_eff_profit": 0.86,
+      "hkjc_eff_ge_180": true,
       "titan_url": "https://vip.titan007.com/changeDetail/overunder.aspx?id=2595015&companyID=8&l=0"
     },
     {
@@ -13724,6 +14886,10 @@
       "hkjc_odds": null,
       "hkjc_ge_180": false,
       "hkjc_profit": null,
+      "hkjc_eff_under": 1.87,
+      "hkjc_eff_source": "EST",
+      "hkjc_eff_profit": -1,
+      "hkjc_eff_ge_180": true,
       "titan_url": "https://vip.titan007.com/changeDetail/overunder.aspx?id=2607362&companyID=8&l=0"
     },
     {
@@ -13767,6 +14933,10 @@
       "hkjc_odds": null,
       "hkjc_ge_180": false,
       "hkjc_profit": null,
+      "hkjc_eff_under": 1.97,
+      "hkjc_eff_source": "EST",
+      "hkjc_eff_profit": 0.97,
+      "hkjc_eff_ge_180": true,
       "titan_url": "https://vip.titan007.com/changeDetail/overunder.aspx?id=2598131&companyID=8&l=0"
     },
     {
@@ -13810,6 +14980,10 @@
       "hkjc_odds": null,
       "hkjc_ge_180": false,
       "hkjc_profit": null,
+      "hkjc_eff_under": 1.74,
+      "hkjc_eff_source": "EST",
+      "hkjc_eff_profit": -1,
+      "hkjc_eff_ge_180": false,
       "titan_url": "https://vip.titan007.com/changeDetail/overunder.aspx?id=2607358&companyID=8&l=0"
     },
     {
@@ -13853,6 +15027,10 @@
       "hkjc_odds": null,
       "hkjc_ge_180": false,
       "hkjc_profit": null,
+      "hkjc_eff_under": 1.79,
+      "hkjc_eff_source": "EST",
+      "hkjc_eff_profit": 0.79,
+      "hkjc_eff_ge_180": false,
       "titan_url": "https://vip.titan007.com/changeDetail/overunder.aspx?id=2607009&companyID=8&l=0"
     },
     {
@@ -13896,6 +15074,10 @@
       "hkjc_odds": null,
       "hkjc_ge_180": false,
       "hkjc_profit": null,
+      "hkjc_eff_under": 1.97,
+      "hkjc_eff_source": "EST",
+      "hkjc_eff_profit": 0,
+      "hkjc_eff_ge_180": true,
       "titan_url": "https://vip.titan007.com/changeDetail/overunder.aspx?id=2598135&companyID=8&l=0"
     },
     {
@@ -13939,6 +15121,10 @@
       "hkjc_odds": null,
       "hkjc_ge_180": false,
       "hkjc_profit": null,
+      "hkjc_eff_under": 1.92,
+      "hkjc_eff_source": "EST",
+      "hkjc_eff_profit": -1,
+      "hkjc_eff_ge_180": true,
       "titan_url": "https://vip.titan007.com/changeDetail/overunder.aspx?id=2607361&companyID=8&l=0"
     },
     {
@@ -13982,6 +15168,10 @@
       "hkjc_odds": null,
       "hkjc_ge_180": false,
       "hkjc_profit": null,
+      "hkjc_eff_under": 1.87,
+      "hkjc_eff_source": "EST",
+      "hkjc_eff_profit": -1,
+      "hkjc_eff_ge_180": true,
       "titan_url": "https://vip.titan007.com/changeDetail/overunder.aspx?id=2607348&companyID=8&l=0"
     },
     {
@@ -14025,6 +15215,10 @@
       "hkjc_odds": null,
       "hkjc_ge_180": false,
       "hkjc_profit": null,
+      "hkjc_eff_under": 1.88,
+      "hkjc_eff_source": "EST",
+      "hkjc_eff_profit": 0.88,
+      "hkjc_eff_ge_180": true,
       "titan_url": "https://vip.titan007.com/changeDetail/overunder.aspx?id=2607346&companyID=8&l=0"
     },
     {
@@ -14068,6 +15262,10 @@
       "hkjc_odds": null,
       "hkjc_ge_180": false,
       "hkjc_profit": null,
+      "hkjc_eff_under": 1.88,
+      "hkjc_eff_source": "EST",
+      "hkjc_eff_profit": -0.5,
+      "hkjc_eff_ge_180": true,
       "titan_url": "https://vip.titan007.com/changeDetail/overunder.aspx?id=2596751&companyID=8&l=0"
     },
     {
@@ -14111,6 +15309,10 @@
       "hkjc_odds": null,
       "hkjc_ge_180": false,
       "hkjc_profit": null,
+      "hkjc_eff_under": 1.95,
+      "hkjc_eff_source": "EST",
+      "hkjc_eff_profit": -1,
+      "hkjc_eff_ge_180": true,
       "titan_url": "https://vip.titan007.com/changeDetail/overunder.aspx?id=2607353&companyID=8&l=0"
     },
     {
@@ -14154,6 +15356,10 @@
       "hkjc_odds": null,
       "hkjc_ge_180": false,
       "hkjc_profit": null,
+      "hkjc_eff_under": 1.74,
+      "hkjc_eff_source": "EST",
+      "hkjc_eff_profit": 0.74,
+      "hkjc_eff_ge_180": false,
       "titan_url": "https://vip.titan007.com/changeDetail/overunder.aspx?id=2607345&companyID=8&l=0"
     },
     {
@@ -14197,6 +15403,10 @@
       "hkjc_odds": null,
       "hkjc_ge_180": false,
       "hkjc_profit": null,
+      "hkjc_eff_under": 1.82,
+      "hkjc_eff_source": "EST",
+      "hkjc_eff_profit": -1,
+      "hkjc_eff_ge_180": true,
       "titan_url": "https://vip.titan007.com/changeDetail/overunder.aspx?id=2548293&companyID=8&l=0"
     },
     {
@@ -14240,6 +15450,10 @@
       "hkjc_odds": null,
       "hkjc_ge_180": false,
       "hkjc_profit": null,
+      "hkjc_eff_under": 1.94,
+      "hkjc_eff_source": "EST",
+      "hkjc_eff_profit": 0.94,
+      "hkjc_eff_ge_180": true,
       "titan_url": "https://vip.titan007.com/changeDetail/overunder.aspx?id=2595000&companyID=8&l=0"
     },
     {
@@ -14283,6 +15497,10 @@
       "hkjc_odds": null,
       "hkjc_ge_180": false,
       "hkjc_profit": null,
+      "hkjc_eff_under": 1.88,
+      "hkjc_eff_source": "EST",
+      "hkjc_eff_profit": -1,
+      "hkjc_eff_ge_180": true,
       "titan_url": "https://vip.titan007.com/changeDetail/overunder.aspx?id=2596750&companyID=8&l=0"
     },
     {
@@ -14326,6 +15544,10 @@
       "hkjc_odds": null,
       "hkjc_ge_180": false,
       "hkjc_profit": null,
+      "hkjc_eff_under": 1.84,
+      "hkjc_eff_source": "EST",
+      "hkjc_eff_profit": 0,
+      "hkjc_eff_ge_180": true,
       "titan_url": "https://vip.titan007.com/changeDetail/overunder.aspx?id=2598099&companyID=8&l=0"
     },
     {
@@ -14369,6 +15591,10 @@
       "hkjc_odds": null,
       "hkjc_ge_180": false,
       "hkjc_profit": null,
+      "hkjc_eff_under": 1.91,
+      "hkjc_eff_source": "EST",
+      "hkjc_eff_profit": 0.91,
+      "hkjc_eff_ge_180": true,
       "titan_url": "https://vip.titan007.com/changeDetail/overunder.aspx?id=2591011&companyID=8&l=0"
     },
     {
@@ -14412,6 +15638,10 @@
       "hkjc_odds": null,
       "hkjc_ge_180": false,
       "hkjc_profit": null,
+      "hkjc_eff_under": 1.91,
+      "hkjc_eff_source": "EST",
+      "hkjc_eff_profit": -1,
+      "hkjc_eff_ge_180": true,
       "titan_url": "https://vip.titan007.com/changeDetail/overunder.aspx?id=2591009&companyID=8&l=0"
     },
     {
@@ -14455,6 +15685,10 @@
       "hkjc_odds": null,
       "hkjc_ge_180": false,
       "hkjc_profit": null,
+      "hkjc_eff_under": 1.82,
+      "hkjc_eff_source": "EST",
+      "hkjc_eff_profit": -1,
+      "hkjc_eff_ge_180": true,
       "titan_url": "https://vip.titan007.com/changeDetail/overunder.aspx?id=2607339&companyID=8&l=0"
     },
     {
@@ -14498,6 +15732,10 @@
       "hkjc_odds": null,
       "hkjc_ge_180": false,
       "hkjc_profit": null,
+      "hkjc_eff_under": 1.91,
+      "hkjc_eff_source": "EST",
+      "hkjc_eff_profit": -1,
+      "hkjc_eff_ge_180": true,
       "titan_url": "https://vip.titan007.com/changeDetail/overunder.aspx?id=2606995&companyID=8&l=0"
     },
     {
@@ -14541,6 +15779,10 @@
       "hkjc_odds": null,
       "hkjc_ge_180": false,
       "hkjc_profit": null,
+      "hkjc_eff_under": 1.89,
+      "hkjc_eff_source": "EST",
+      "hkjc_eff_profit": 0.89,
+      "hkjc_eff_ge_180": true,
       "titan_url": "https://vip.titan007.com/changeDetail/overunder.aspx?id=2596732&companyID=8&l=0"
     },
     {
@@ -14584,6 +15826,10 @@
       "hkjc_odds": null,
       "hkjc_ge_180": false,
       "hkjc_profit": null,
+      "hkjc_eff_under": 1.94,
+      "hkjc_eff_source": "EST",
+      "hkjc_eff_profit": -1,
+      "hkjc_eff_ge_180": true,
       "titan_url": "https://vip.titan007.com/changeDetail/overunder.aspx?id=2594988&companyID=8&l=0"
     },
     {
@@ -14627,6 +15873,10 @@
       "hkjc_odds": null,
       "hkjc_ge_180": false,
       "hkjc_profit": null,
+      "hkjc_eff_under": 1.87,
+      "hkjc_eff_source": "EST",
+      "hkjc_eff_profit": -1,
+      "hkjc_eff_ge_180": true,
       "titan_url": "https://vip.titan007.com/changeDetail/overunder.aspx?id=2606977&companyID=8&l=0"
     },
     {
@@ -14670,6 +15920,10 @@
       "hkjc_odds": null,
       "hkjc_ge_180": false,
       "hkjc_profit": null,
+      "hkjc_eff_under": 1.84,
+      "hkjc_eff_source": "EST",
+      "hkjc_eff_profit": 0.84,
+      "hkjc_eff_ge_180": true,
       "titan_url": "https://vip.titan007.com/changeDetail/overunder.aspx?id=2591006&companyID=8&l=0"
     },
     {
@@ -14713,6 +15967,10 @@
       "hkjc_odds": null,
       "hkjc_ge_180": false,
       "hkjc_profit": null,
+      "hkjc_eff_under": 1.94,
+      "hkjc_eff_source": "EST",
+      "hkjc_eff_profit": 0.94,
+      "hkjc_eff_ge_180": true,
       "titan_url": "https://vip.titan007.com/changeDetail/overunder.aspx?id=2598078&companyID=8&l=0"
     },
     {
@@ -14756,6 +16014,10 @@
       "hkjc_odds": null,
       "hkjc_ge_180": false,
       "hkjc_profit": null,
+      "hkjc_eff_under": 1.79,
+      "hkjc_eff_source": "EST",
+      "hkjc_eff_profit": -1,
+      "hkjc_eff_ge_180": false,
       "titan_url": "https://vip.titan007.com/changeDetail/overunder.aspx?id=2590997&companyID=8&l=0"
     },
     {
@@ -14799,6 +16061,10 @@
       "hkjc_odds": null,
       "hkjc_ge_180": false,
       "hkjc_profit": null,
+      "hkjc_eff_under": 1.94,
+      "hkjc_eff_source": "EST",
+      "hkjc_eff_profit": -1,
+      "hkjc_eff_ge_180": true,
       "titan_url": "https://vip.titan007.com/changeDetail/overunder.aspx?id=2600145&companyID=8&l=0"
     },
     {
@@ -14842,6 +16108,10 @@
       "hkjc_odds": null,
       "hkjc_ge_180": false,
       "hkjc_profit": null,
+      "hkjc_eff_under": 1.9,
+      "hkjc_eff_source": "EST",
+      "hkjc_eff_profit": 0.9,
+      "hkjc_eff_ge_180": true,
       "titan_url": "https://vip.titan007.com/changeDetail/overunder.aspx?id=2607311&companyID=8&l=0"
     },
     {
@@ -14885,6 +16155,10 @@
       "hkjc_odds": null,
       "hkjc_ge_180": false,
       "hkjc_profit": null,
+      "hkjc_eff_under": 1.97,
+      "hkjc_eff_source": "EST",
+      "hkjc_eff_profit": -0.5,
+      "hkjc_eff_ge_180": true,
       "titan_url": "https://vip.titan007.com/changeDetail/overunder.aspx?id=2600138&companyID=8&l=0"
     },
     {
@@ -14928,6 +16202,10 @@
       "hkjc_odds": null,
       "hkjc_ge_180": false,
       "hkjc_profit": null,
+      "hkjc_eff_under": 1.94,
+      "hkjc_eff_source": "EST",
+      "hkjc_eff_profit": -1,
+      "hkjc_eff_ge_180": true,
       "titan_url": "https://vip.titan007.com/changeDetail/overunder.aspx?id=2611729&companyID=8&l=0"
     },
     {
@@ -14971,6 +16249,10 @@
       "hkjc_odds": null,
       "hkjc_ge_180": false,
       "hkjc_profit": null,
+      "hkjc_eff_under": 1.78,
+      "hkjc_eff_source": "EST",
+      "hkjc_eff_profit": 0.78,
+      "hkjc_eff_ge_180": false,
       "titan_url": "https://vip.titan007.com/changeDetail/overunder.aspx?id=2606954&companyID=8&l=0"
     },
     {
@@ -15014,6 +16296,10 @@
       "hkjc_odds": null,
       "hkjc_ge_180": false,
       "hkjc_profit": null,
+      "hkjc_eff_under": 1.94,
+      "hkjc_eff_source": "EST",
+      "hkjc_eff_profit": -1,
+      "hkjc_eff_ge_180": true,
       "titan_url": "https://vip.titan007.com/changeDetail/overunder.aspx?id=2596702&companyID=8&l=0"
     },
     {
@@ -15057,6 +16343,10 @@
       "hkjc_odds": null,
       "hkjc_ge_180": false,
       "hkjc_profit": null,
+      "hkjc_eff_under": 1.84,
+      "hkjc_eff_source": "EST",
+      "hkjc_eff_profit": 0.84,
+      "hkjc_eff_ge_180": true,
       "titan_url": "https://vip.titan007.com/changeDetail/overunder.aspx?id=2590968&companyID=8&l=0"
     },
     {
@@ -15100,6 +16390,10 @@
       "hkjc_odds": null,
       "hkjc_ge_180": false,
       "hkjc_profit": null,
+      "hkjc_eff_under": 1.84,
+      "hkjc_eff_source": "EST",
+      "hkjc_eff_profit": 0.84,
+      "hkjc_eff_ge_180": true,
       "titan_url": "https://vip.titan007.com/changeDetail/overunder.aspx?id=2611722&companyID=8&l=0"
     },
     {
@@ -15143,6 +16437,10 @@
       "hkjc_odds": null,
       "hkjc_ge_180": false,
       "hkjc_profit": null,
+      "hkjc_eff_under": 1.93,
+      "hkjc_eff_source": "EST",
+      "hkjc_eff_profit": 0.93,
+      "hkjc_eff_ge_180": true,
       "titan_url": "https://vip.titan007.com/changeDetail/overunder.aspx?id=2596683&companyID=8&l=0"
     },
     {
@@ -15186,6 +16484,10 @@
       "hkjc_odds": null,
       "hkjc_ge_180": false,
       "hkjc_profit": null,
+      "hkjc_eff_under": 1.8,
+      "hkjc_eff_source": "EST",
+      "hkjc_eff_profit": -1,
+      "hkjc_eff_ge_180": true,
       "titan_url": "https://vip.titan007.com/changeDetail/overunder.aspx?id=2594944&companyID=8&l=0"
     },
     {
@@ -15229,6 +16531,10 @@
       "hkjc_odds": null,
       "hkjc_ge_180": false,
       "hkjc_profit": null,
+      "hkjc_eff_under": 2.02,
+      "hkjc_eff_source": "EST",
+      "hkjc_eff_profit": -1,
+      "hkjc_eff_ge_180": true,
       "titan_url": "https://vip.titan007.com/changeDetail/overunder.aspx?id=2548208&companyID=8&l=0"
     },
     {
@@ -15272,6 +16578,10 @@
       "hkjc_odds": null,
       "hkjc_ge_180": false,
       "hkjc_profit": null,
+      "hkjc_eff_under": 1.91,
+      "hkjc_eff_source": "EST",
+      "hkjc_eff_profit": -1,
+      "hkjc_eff_ge_180": true,
       "titan_url": "https://vip.titan007.com/changeDetail/overunder.aspx?id=2590941&companyID=8&l=0"
     },
     {
@@ -15315,6 +16625,10 @@
       "hkjc_odds": null,
       "hkjc_ge_180": false,
       "hkjc_profit": null,
+      "hkjc_eff_under": 1.99,
+      "hkjc_eff_source": "EST",
+      "hkjc_eff_profit": -0.5,
+      "hkjc_eff_ge_180": true,
       "titan_url": "https://vip.titan007.com/changeDetail/overunder.aspx?id=2596675&companyID=8&l=0"
     },
     {
@@ -15358,6 +16672,10 @@
       "hkjc_odds": null,
       "hkjc_ge_180": false,
       "hkjc_profit": null,
+      "hkjc_eff_under": 1.84,
+      "hkjc_eff_source": "EST",
+      "hkjc_eff_profit": 0.84,
+      "hkjc_eff_ge_180": true,
       "titan_url": "https://vip.titan007.com/changeDetail/overunder.aspx?id=2600106&companyID=8&l=0"
     },
     {
@@ -15401,6 +16719,10 @@
       "hkjc_odds": null,
       "hkjc_ge_180": false,
       "hkjc_profit": null,
+      "hkjc_eff_under": 1.98,
+      "hkjc_eff_source": "EST",
+      "hkjc_eff_profit": 0.49,
+      "hkjc_eff_ge_180": true,
       "titan_url": "https://vip.titan007.com/changeDetail/overunder.aspx?id=2596649&companyID=8&l=0"
     },
     {
@@ -15444,6 +16766,10 @@
       "hkjc_odds": null,
       "hkjc_ge_180": false,
       "hkjc_profit": null,
+      "hkjc_eff_under": 1.9,
+      "hkjc_eff_source": "EST",
+      "hkjc_eff_profit": -1,
+      "hkjc_eff_ge_180": true,
       "titan_url": "https://vip.titan007.com/changeDetail/overunder.aspx?id=2590927&companyID=8&l=0"
     },
     {
@@ -15487,6 +16813,10 @@
       "hkjc_odds": null,
       "hkjc_ge_180": false,
       "hkjc_profit": null,
+      "hkjc_eff_under": 1.84,
+      "hkjc_eff_source": "EST",
+      "hkjc_eff_profit": 0.84,
+      "hkjc_eff_ge_180": true,
       "titan_url": "https://vip.titan007.com/changeDetail/overunder.aspx?id=2607263&companyID=8&l=0"
     },
     {
@@ -15530,6 +16860,10 @@
       "hkjc_odds": null,
       "hkjc_ge_180": false,
       "hkjc_profit": null,
+      "hkjc_eff_under": 1.97,
+      "hkjc_eff_source": "EST",
+      "hkjc_eff_profit": -0.5,
+      "hkjc_eff_ge_180": true,
       "titan_url": "https://vip.titan007.com/changeDetail/overunder.aspx?id=2611677&companyID=8&l=0"
     },
     {
@@ -15573,6 +16907,10 @@
       "hkjc_odds": null,
       "hkjc_ge_180": false,
       "hkjc_profit": null,
+      "hkjc_eff_under": 1.97,
+      "hkjc_eff_source": "EST",
+      "hkjc_eff_profit": -1,
+      "hkjc_eff_ge_180": true,
       "titan_url": "https://vip.titan007.com/changeDetail/overunder.aspx?id=2548164&companyID=8&l=0"
     },
     {
@@ -15616,6 +16954,10 @@
       "hkjc_odds": null,
       "hkjc_ge_180": false,
       "hkjc_profit": null,
+      "hkjc_eff_under": 1.97,
+      "hkjc_eff_source": "EST",
+      "hkjc_eff_profit": 0.97,
+      "hkjc_eff_ge_180": true,
       "titan_url": "https://vip.titan007.com/changeDetail/overunder.aspx?id=2548165&companyID=8&l=0"
     },
     {
@@ -15659,6 +17001,10 @@
       "hkjc_odds": null,
       "hkjc_ge_180": false,
       "hkjc_profit": null,
+      "hkjc_eff_under": 1.89,
+      "hkjc_eff_source": "EST",
+      "hkjc_eff_profit": 0.89,
+      "hkjc_eff_ge_180": true,
       "titan_url": "https://vip.titan007.com/changeDetail/overunder.aspx?id=2548153&companyID=8&l=0"
     },
     {
@@ -15702,6 +17048,10 @@
       "hkjc_odds": null,
       "hkjc_ge_180": false,
       "hkjc_profit": null,
+      "hkjc_eff_under": 1.97,
+      "hkjc_eff_source": "EST",
+      "hkjc_eff_profit": 0.97,
+      "hkjc_eff_ge_180": true,
       "titan_url": "https://vip.titan007.com/changeDetail/overunder.aspx?id=2548144&companyID=8&l=0"
     },
     {
@@ -15745,6 +17095,10 @@
       "hkjc_odds": null,
       "hkjc_ge_180": false,
       "hkjc_profit": null,
+      "hkjc_eff_under": 1.97,
+      "hkjc_eff_source": "EST",
+      "hkjc_eff_profit": 0.97,
+      "hkjc_eff_ge_180": true,
       "titan_url": "https://vip.titan007.com/changeDetail/overunder.aspx?id=2548139&companyID=8&l=0"
     },
     {
@@ -15788,6 +17142,10 @@
       "hkjc_odds": null,
       "hkjc_ge_180": false,
       "hkjc_profit": null,
+      "hkjc_eff_under": 1.94,
+      "hkjc_eff_source": "EST",
+      "hkjc_eff_profit": -1,
+      "hkjc_eff_ge_180": true,
       "titan_url": "https://vip.titan007.com/changeDetail/overunder.aspx?id=2548034&companyID=8&l=0"
     },
     {
@@ -15831,6 +17189,10 @@
       "hkjc_odds": null,
       "hkjc_ge_180": false,
       "hkjc_profit": null,
+      "hkjc_eff_under": 1.94,
+      "hkjc_eff_source": "EST",
+      "hkjc_eff_profit": -1,
+      "hkjc_eff_ge_180": true,
       "titan_url": "https://vip.titan007.com/changeDetail/overunder.aspx?id=2548024&companyID=8&l=0"
     },
     {
@@ -15874,6 +17236,10 @@
       "hkjc_odds": null,
       "hkjc_ge_180": false,
       "hkjc_profit": null,
+      "hkjc_eff_under": 1.92,
+      "hkjc_eff_source": "EST",
+      "hkjc_eff_profit": 0.92,
+      "hkjc_eff_ge_180": true,
       "titan_url": "https://vip.titan007.com/changeDetail/overunder.aspx?id=2547960&companyID=8&l=0"
     },
     {
@@ -15917,6 +17283,10 @@
       "hkjc_odds": null,
       "hkjc_ge_180": false,
       "hkjc_profit": null,
+      "hkjc_eff_under": 1.94,
+      "hkjc_eff_source": "EST",
+      "hkjc_eff_profit": 0.94,
+      "hkjc_eff_ge_180": true,
       "titan_url": "https://vip.titan007.com/changeDetail/overunder.aspx?id=2410807&companyID=8&l=0"
     },
     {
@@ -15960,6 +17330,10 @@
       "hkjc_odds": null,
       "hkjc_ge_180": false,
       "hkjc_profit": null,
+      "hkjc_eff_under": 1.87,
+      "hkjc_eff_source": "EST",
+      "hkjc_eff_profit": -1,
+      "hkjc_eff_ge_180": true,
       "titan_url": "https://vip.titan007.com/changeDetail/overunder.aspx?id=2422164&companyID=8&l=0"
     },
     {
@@ -16003,6 +17377,10 @@
       "hkjc_odds": null,
       "hkjc_ge_180": false,
       "hkjc_profit": null,
+      "hkjc_eff_under": 1.95,
+      "hkjc_eff_source": "EST",
+      "hkjc_eff_profit": 0.95,
+      "hkjc_eff_ge_180": true,
       "titan_url": "https://vip.titan007.com/changeDetail/overunder.aspx?id=2413115&companyID=8&l=0"
     },
     {
@@ -16046,6 +17424,10 @@
       "hkjc_odds": null,
       "hkjc_ge_180": false,
       "hkjc_profit": null,
+      "hkjc_eff_under": 1.87,
+      "hkjc_eff_source": "EST",
+      "hkjc_eff_profit": -1,
+      "hkjc_eff_ge_180": true,
       "titan_url": "https://vip.titan007.com/changeDetail/overunder.aspx?id=2404630&companyID=8&l=0"
     },
     {
@@ -16089,6 +17471,10 @@
       "hkjc_odds": null,
       "hkjc_ge_180": false,
       "hkjc_profit": null,
+      "hkjc_eff_under": 1.97,
+      "hkjc_eff_source": "EST",
+      "hkjc_eff_profit": -1,
+      "hkjc_eff_ge_180": true,
       "titan_url": "https://vip.titan007.com/changeDetail/overunder.aspx?id=2569411&companyID=8&l=0"
     },
     {
@@ -16132,6 +17518,10 @@
       "hkjc_odds": null,
       "hkjc_ge_180": false,
       "hkjc_profit": null,
+      "hkjc_eff_under": 1.86,
+      "hkjc_eff_source": "EST",
+      "hkjc_eff_profit": 0.86,
+      "hkjc_eff_ge_180": true,
       "titan_url": "https://vip.titan007.com/changeDetail/overunder.aspx?id=2413094&companyID=8&l=0"
     },
     {
@@ -16175,6 +17565,10 @@
       "hkjc_odds": null,
       "hkjc_ge_180": false,
       "hkjc_profit": null,
+      "hkjc_eff_under": 1.91,
+      "hkjc_eff_source": "EST",
+      "hkjc_eff_profit": 0.455,
+      "hkjc_eff_ge_180": true,
       "titan_url": "https://vip.titan007.com/changeDetail/overunder.aspx?id=2399390&companyID=8&l=0"
     },
     {
@@ -16218,6 +17612,10 @@
       "hkjc_odds": null,
       "hkjc_ge_180": false,
       "hkjc_profit": null,
+      "hkjc_eff_under": 1.82,
+      "hkjc_eff_source": "EST",
+      "hkjc_eff_profit": -1,
+      "hkjc_eff_ge_180": true,
       "titan_url": "https://vip.titan007.com/changeDetail/overunder.aspx?id=2413100&companyID=8&l=0"
     },
     {
@@ -16261,6 +17659,10 @@
       "hkjc_odds": null,
       "hkjc_ge_180": false,
       "hkjc_profit": null,
+      "hkjc_eff_under": 1.84,
+      "hkjc_eff_source": "EST",
+      "hkjc_eff_profit": 0.84,
+      "hkjc_eff_ge_180": true,
       "titan_url": "https://vip.titan007.com/changeDetail/overunder.aspx?id=2413102&companyID=8&l=0"
     },
     {
@@ -16304,6 +17706,10 @@
       "hkjc_odds": null,
       "hkjc_ge_180": false,
       "hkjc_profit": null,
+      "hkjc_eff_under": 1.97,
+      "hkjc_eff_source": "EST",
+      "hkjc_eff_profit": -1,
+      "hkjc_eff_ge_180": true,
       "titan_url": "https://vip.titan007.com/changeDetail/overunder.aspx?id=2547955&companyID=8&l=0"
     },
     {
@@ -16347,6 +17753,10 @@
       "hkjc_odds": null,
       "hkjc_ge_180": false,
       "hkjc_profit": null,
+      "hkjc_eff_under": 1.87,
+      "hkjc_eff_source": "EST",
+      "hkjc_eff_profit": 0.87,
+      "hkjc_eff_ge_180": true,
       "titan_url": "https://vip.titan007.com/changeDetail/overunder.aspx?id=2410754&companyID=8&l=0"
     },
     {
@@ -16390,6 +17800,10 @@
       "hkjc_odds": null,
       "hkjc_ge_180": false,
       "hkjc_profit": null,
+      "hkjc_eff_under": 1.96,
+      "hkjc_eff_source": "EST",
+      "hkjc_eff_profit": 0.96,
+      "hkjc_eff_ge_180": true,
       "titan_url": "https://vip.titan007.com/changeDetail/overunder.aspx?id=2413083&companyID=8&l=0"
     },
     {
@@ -16433,6 +17847,10 @@
       "hkjc_odds": null,
       "hkjc_ge_180": false,
       "hkjc_profit": null,
+      "hkjc_eff_under": 1.9,
+      "hkjc_eff_source": "EST",
+      "hkjc_eff_profit": 0.9,
+      "hkjc_eff_ge_180": true,
       "titan_url": "https://vip.titan007.com/changeDetail/overunder.aspx?id=2419826&companyID=8&l=0"
     },
     {
@@ -16476,6 +17894,10 @@
       "hkjc_odds": null,
       "hkjc_ge_180": false,
       "hkjc_profit": null,
+      "hkjc_eff_under": 1.87,
+      "hkjc_eff_source": "EST",
+      "hkjc_eff_profit": -1,
+      "hkjc_eff_ge_180": true,
       "titan_url": "https://vip.titan007.com/changeDetail/overunder.aspx?id=2403042&companyID=8&l=0"
     },
     {
@@ -16519,6 +17941,10 @@
       "hkjc_odds": null,
       "hkjc_ge_180": false,
       "hkjc_profit": null,
+      "hkjc_eff_under": 1.94,
+      "hkjc_eff_source": "EST",
+      "hkjc_eff_profit": 0.94,
+      "hkjc_eff_ge_180": true,
       "titan_url": "https://vip.titan007.com/changeDetail/overunder.aspx?id=2413538&companyID=8&l=0"
     },
     {
@@ -16562,6 +17988,10 @@
       "hkjc_odds": null,
       "hkjc_ge_180": false,
       "hkjc_profit": null,
+      "hkjc_eff_under": 1.77,
+      "hkjc_eff_source": "EST",
+      "hkjc_eff_profit": 0.77,
+      "hkjc_eff_ge_180": false,
       "titan_url": "https://vip.titan007.com/changeDetail/overunder.aspx?id=2422086&companyID=8&l=0"
     },
     {
@@ -16605,6 +18035,10 @@
       "hkjc_odds": null,
       "hkjc_ge_180": false,
       "hkjc_profit": null,
+      "hkjc_eff_under": 1.97,
+      "hkjc_eff_source": "EST",
+      "hkjc_eff_profit": -1,
+      "hkjc_eff_ge_180": true,
       "titan_url": "https://vip.titan007.com/changeDetail/overunder.aspx?id=2413602&companyID=8&l=0"
     },
     {
@@ -16648,6 +18082,10 @@
       "hkjc_odds": null,
       "hkjc_ge_180": false,
       "hkjc_profit": null,
+      "hkjc_eff_under": 1.84,
+      "hkjc_eff_source": "EST",
+      "hkjc_eff_profit": 0.84,
+      "hkjc_eff_ge_180": true,
       "titan_url": "https://vip.titan007.com/changeDetail/overunder.aspx?id=2404536&companyID=8&l=0"
     },
     {
@@ -16691,6 +18129,10 @@
       "hkjc_odds": null,
       "hkjc_ge_180": false,
       "hkjc_profit": null,
+      "hkjc_eff_under": 1.94,
+      "hkjc_eff_source": "EST",
+      "hkjc_eff_profit": -1,
+      "hkjc_eff_ge_180": true,
       "titan_url": "https://vip.titan007.com/changeDetail/overunder.aspx?id=2410702&companyID=8&l=0"
     },
     {
@@ -16734,6 +18176,10 @@
       "hkjc_odds": null,
       "hkjc_ge_180": false,
       "hkjc_profit": null,
+      "hkjc_eff_under": 1.73,
+      "hkjc_eff_source": "EST",
+      "hkjc_eff_profit": -1,
+      "hkjc_eff_ge_180": false,
       "titan_url": "https://vip.titan007.com/changeDetail/overunder.aspx?id=2422058&companyID=8&l=0"
     },
     {
@@ -16777,6 +18223,10 @@
       "hkjc_odds": null,
       "hkjc_ge_180": false,
       "hkjc_profit": null,
+      "hkjc_eff_under": 1.91,
+      "hkjc_eff_source": "EST",
+      "hkjc_eff_profit": 0.91,
+      "hkjc_eff_ge_180": true,
       "titan_url": "https://vip.titan007.com/changeDetail/overunder.aspx?id=2404525&companyID=8&l=0"
     },
     {
@@ -16820,6 +18270,10 @@
       "hkjc_odds": null,
       "hkjc_ge_180": false,
       "hkjc_profit": null,
+      "hkjc_eff_under": 2.02,
+      "hkjc_eff_source": "EST",
+      "hkjc_eff_profit": 1.02,
+      "hkjc_eff_ge_180": true,
       "titan_url": "https://vip.titan007.com/changeDetail/overunder.aspx?id=2422050&companyID=8&l=0"
     },
     {
@@ -16863,6 +18317,10 @@
       "hkjc_odds": null,
       "hkjc_ge_180": false,
       "hkjc_profit": null,
+      "hkjc_eff_under": 1.77,
+      "hkjc_eff_source": "EST",
+      "hkjc_eff_profit": -0.5,
+      "hkjc_eff_ge_180": false,
       "titan_url": "https://vip.titan007.com/changeDetail/overunder.aspx?id=2413014&companyID=8&l=0"
     },
     {
@@ -16906,6 +18364,10 @@
       "hkjc_odds": null,
       "hkjc_ge_180": false,
       "hkjc_profit": null,
+      "hkjc_eff_under": 2.01,
+      "hkjc_eff_source": "EST",
+      "hkjc_eff_profit": 1.01,
+      "hkjc_eff_ge_180": true,
       "titan_url": "https://vip.titan007.com/changeDetail/overunder.aspx?id=2404532&companyID=8&l=0"
     },
     {
@@ -16949,6 +18411,10 @@
       "hkjc_odds": null,
       "hkjc_ge_180": false,
       "hkjc_profit": null,
+      "hkjc_eff_under": 1.87,
+      "hkjc_eff_source": "EST",
+      "hkjc_eff_profit": 0.87,
+      "hkjc_eff_ge_180": true,
       "titan_url": "https://vip.titan007.com/changeDetail/overunder.aspx?id=2413020&companyID=8&l=0"
     },
     {
@@ -16992,6 +18458,10 @@
       "hkjc_odds": null,
       "hkjc_ge_180": false,
       "hkjc_profit": null,
+      "hkjc_eff_under": 1.92,
+      "hkjc_eff_source": "EST",
+      "hkjc_eff_profit": 0.92,
+      "hkjc_eff_ge_180": true,
       "titan_url": "https://vip.titan007.com/changeDetail/overunder.aspx?id=2410676&companyID=8&l=0"
     },
     {
@@ -17035,6 +18505,10 @@
       "hkjc_odds": null,
       "hkjc_ge_180": false,
       "hkjc_profit": null,
+      "hkjc_eff_under": 1.92,
+      "hkjc_eff_source": "EST",
+      "hkjc_eff_profit": 0.46,
+      "hkjc_eff_ge_180": true,
       "titan_url": "https://vip.titan007.com/changeDetail/overunder.aspx?id=2402919&companyID=8&l=0"
     },
     {
@@ -17078,6 +18552,10 @@
       "hkjc_odds": null,
       "hkjc_ge_180": false,
       "hkjc_profit": null,
+      "hkjc_eff_under": 1.77,
+      "hkjc_eff_source": "EST",
+      "hkjc_eff_profit": -1,
+      "hkjc_eff_ge_180": false,
       "titan_url": "https://vip.titan007.com/changeDetail/overunder.aspx?id=2404486&companyID=8&l=0"
     },
     {
@@ -17121,6 +18599,10 @@
       "hkjc_odds": null,
       "hkjc_ge_180": false,
       "hkjc_profit": null,
+      "hkjc_eff_under": 1.8,
+      "hkjc_eff_source": "EST",
+      "hkjc_eff_profit": -1,
+      "hkjc_eff_ge_180": true,
       "titan_url": "https://vip.titan007.com/changeDetail/overunder.aspx?id=2410668&companyID=8&l=0"
     },
     {
@@ -17164,6 +18646,10 @@
       "hkjc_odds": null,
       "hkjc_ge_180": false,
       "hkjc_profit": null,
+      "hkjc_eff_under": 1.82,
+      "hkjc_eff_source": "EST",
+      "hkjc_eff_profit": 0,
+      "hkjc_eff_ge_180": true,
       "titan_url": "https://vip.titan007.com/changeDetail/overunder.aspx?id=2402909&companyID=8&l=0"
     },
     {
@@ -17207,6 +18693,10 @@
       "hkjc_odds": null,
       "hkjc_ge_180": false,
       "hkjc_profit": null,
+      "hkjc_eff_under": 2,
+      "hkjc_eff_source": "EST",
+      "hkjc_eff_profit": 1,
+      "hkjc_eff_ge_180": true,
       "titan_url": "https://vip.titan007.com/changeDetail/overunder.aspx?id=2404512&companyID=8&l=0"
     },
     {
@@ -17250,6 +18740,10 @@
       "hkjc_odds": null,
       "hkjc_ge_180": false,
       "hkjc_profit": null,
+      "hkjc_eff_under": 1.93,
+      "hkjc_eff_source": "EST",
+      "hkjc_eff_profit": -1,
+      "hkjc_eff_ge_180": true,
       "titan_url": "https://vip.titan007.com/changeDetail/overunder.aspx?id=2412989&companyID=8&l=0"
     },
     {
@@ -17293,6 +18787,10 @@
       "hkjc_odds": null,
       "hkjc_ge_180": false,
       "hkjc_profit": null,
+      "hkjc_eff_under": 1.77,
+      "hkjc_eff_source": "EST",
+      "hkjc_eff_profit": 0,
+      "hkjc_eff_ge_180": false,
       "titan_url": "https://vip.titan007.com/changeDetail/overunder.aspx?id=2402886&companyID=8&l=0"
     },
     {
@@ -17336,6 +18834,10 @@
       "hkjc_odds": null,
       "hkjc_ge_180": false,
       "hkjc_profit": null,
+      "hkjc_eff_under": 1.93,
+      "hkjc_eff_source": "EST",
+      "hkjc_eff_profit": 0.93,
+      "hkjc_eff_ge_180": true,
       "titan_url": "https://vip.titan007.com/changeDetail/overunder.aspx?id=2419694&companyID=8&l=0"
     },
     {
@@ -17379,6 +18881,10 @@
       "hkjc_odds": null,
       "hkjc_ge_180": false,
       "hkjc_profit": null,
+      "hkjc_eff_under": 1.94,
+      "hkjc_eff_source": "EST",
+      "hkjc_eff_profit": 0.94,
+      "hkjc_eff_ge_180": true,
       "titan_url": "https://vip.titan007.com/changeDetail/overunder.aspx?id=2421999&companyID=8&l=0"
     },
     {
@@ -17422,6 +18928,10 @@
       "hkjc_odds": null,
       "hkjc_ge_180": false,
       "hkjc_profit": null,
+      "hkjc_eff_under": 1.91,
+      "hkjc_eff_source": "EST",
+      "hkjc_eff_profit": 0.91,
+      "hkjc_eff_ge_180": true,
       "titan_url": "https://vip.titan007.com/changeDetail/overunder.aspx?id=2399231&companyID=8&l=0"
     },
     {
@@ -17465,6 +18975,10 @@
       "hkjc_odds": null,
       "hkjc_ge_180": false,
       "hkjc_profit": null,
+      "hkjc_eff_under": 1.94,
+      "hkjc_eff_source": "EST",
+      "hkjc_eff_profit": 0.94,
+      "hkjc_eff_ge_180": true,
       "titan_url": "https://vip.titan007.com/changeDetail/overunder.aspx?id=2419691&companyID=8&l=0"
     },
     {
@@ -17508,6 +19022,10 @@
       "hkjc_odds": null,
       "hkjc_ge_180": false,
       "hkjc_profit": null,
+      "hkjc_eff_under": 1.77,
+      "hkjc_eff_source": "EST",
+      "hkjc_eff_profit": 0.385,
+      "hkjc_eff_ge_180": false,
       "titan_url": "https://vip.titan007.com/changeDetail/overunder.aspx?id=2412976&companyID=8&l=0"
     },
     {
@@ -17551,6 +19069,10 @@
       "hkjc_odds": null,
       "hkjc_ge_180": false,
       "hkjc_profit": null,
+      "hkjc_eff_under": 1.98,
+      "hkjc_eff_source": "EST",
+      "hkjc_eff_profit": -0.5,
+      "hkjc_eff_ge_180": true,
       "titan_url": "https://vip.titan007.com/changeDetail/overunder.aspx?id=2419682&companyID=8&l=0"
     },
     {
@@ -17594,6 +19116,10 @@
       "hkjc_odds": null,
       "hkjc_ge_180": false,
       "hkjc_profit": null,
+      "hkjc_eff_under": 1.94,
+      "hkjc_eff_source": "EST",
+      "hkjc_eff_profit": 0.94,
+      "hkjc_eff_ge_180": true,
       "titan_url": "https://vip.titan007.com/changeDetail/overunder.aspx?id=2410648&companyID=8&l=0"
     },
     {
@@ -17637,6 +19163,10 @@
       "hkjc_odds": null,
       "hkjc_ge_180": false,
       "hkjc_profit": null,
+      "hkjc_eff_under": 1.89,
+      "hkjc_eff_source": "EST",
+      "hkjc_eff_profit": 0.89,
+      "hkjc_eff_ge_180": true,
       "titan_url": "https://vip.titan007.com/changeDetail/overunder.aspx?id=2410645&companyID=8&l=0"
     },
     {
@@ -17680,6 +19210,10 @@
       "hkjc_odds": null,
       "hkjc_ge_180": false,
       "hkjc_profit": null,
+      "hkjc_eff_under": 1.95,
+      "hkjc_eff_source": "EST",
+      "hkjc_eff_profit": 0.95,
+      "hkjc_eff_ge_180": true,
       "titan_url": "https://vip.titan007.com/changeDetail/overunder.aspx?id=2404454&companyID=8&l=0"
     },
     {
@@ -17723,6 +19257,10 @@
       "hkjc_odds": null,
       "hkjc_ge_180": false,
       "hkjc_profit": null,
+      "hkjc_eff_under": 1.82,
+      "hkjc_eff_source": "EST",
+      "hkjc_eff_profit": -1,
+      "hkjc_eff_ge_180": true,
       "titan_url": "https://vip.titan007.com/changeDetail/overunder.aspx?id=2399223&companyID=8&l=0"
     },
     {
@@ -17766,6 +19304,10 @@
       "hkjc_odds": null,
       "hkjc_ge_180": false,
       "hkjc_profit": null,
+      "hkjc_eff_under": 1.84,
+      "hkjc_eff_source": "EST",
+      "hkjc_eff_profit": -0.5,
+      "hkjc_eff_ge_180": true,
       "titan_url": "https://vip.titan007.com/changeDetail/overunder.aspx?id=2419684&companyID=8&l=0"
     },
     {
@@ -17809,6 +19351,10 @@
       "hkjc_odds": null,
       "hkjc_ge_180": false,
       "hkjc_profit": null,
+      "hkjc_eff_under": 1.86,
+      "hkjc_eff_source": "EST",
+      "hkjc_eff_profit": 0,
+      "hkjc_eff_ge_180": true,
       "titan_url": "https://vip.titan007.com/changeDetail/overunder.aspx?id=2399212&companyID=8&l=0"
     },
     {
@@ -17852,6 +19398,10 @@
       "hkjc_odds": null,
       "hkjc_ge_180": false,
       "hkjc_profit": null,
+      "hkjc_eff_under": 1.92,
+      "hkjc_eff_source": "EST",
+      "hkjc_eff_profit": 0,
+      "hkjc_eff_ge_180": true,
       "titan_url": "https://vip.titan007.com/changeDetail/overunder.aspx?id=2399216&companyID=8&l=0"
     },
     {
@@ -17895,6 +19445,10 @@
       "hkjc_odds": null,
       "hkjc_ge_180": false,
       "hkjc_profit": null,
+      "hkjc_eff_under": 1.96,
+      "hkjc_eff_source": "EST",
+      "hkjc_eff_profit": -1,
+      "hkjc_eff_ge_180": true,
       "titan_url": "https://vip.titan007.com/changeDetail/overunder.aspx?id=2399201&companyID=8&l=0"
     },
     {
@@ -17938,6 +19492,10 @@
       "hkjc_odds": null,
       "hkjc_ge_180": false,
       "hkjc_profit": null,
+      "hkjc_eff_under": 1.94,
+      "hkjc_eff_source": "EST",
+      "hkjc_eff_profit": -1,
+      "hkjc_eff_ge_180": true,
       "titan_url": "https://vip.titan007.com/changeDetail/overunder.aspx?id=2402794&companyID=8&l=0"
     },
     {
@@ -17981,6 +19539,10 @@
       "hkjc_odds": null,
       "hkjc_ge_180": false,
       "hkjc_profit": null,
+      "hkjc_eff_under": 1.97,
+      "hkjc_eff_source": "EST",
+      "hkjc_eff_profit": 0,
+      "hkjc_eff_ge_180": true,
       "titan_url": "https://vip.titan007.com/changeDetail/overunder.aspx?id=2402790&companyID=8&l=0"
     },
     {
@@ -18024,6 +19586,10 @@
       "hkjc_odds": null,
       "hkjc_ge_180": false,
       "hkjc_profit": null,
+      "hkjc_eff_under": 1.95,
+      "hkjc_eff_source": "EST",
+      "hkjc_eff_profit": 0.95,
+      "hkjc_eff_ge_180": true,
       "titan_url": "https://vip.titan007.com/changeDetail/overunder.aspx?id=2399170&companyID=8&l=0"
     },
     {
@@ -18067,6 +19633,10 @@
       "hkjc_odds": null,
       "hkjc_ge_180": false,
       "hkjc_profit": null,
+      "hkjc_eff_under": 1.94,
+      "hkjc_eff_source": "EST",
+      "hkjc_eff_profit": -1,
+      "hkjc_eff_ge_180": true,
       "titan_url": "https://vip.titan007.com/changeDetail/overunder.aspx?id=2399167&companyID=8&l=0"
     },
     {
@@ -18110,6 +19680,10 @@
       "hkjc_odds": null,
       "hkjc_ge_180": false,
       "hkjc_profit": null,
+      "hkjc_eff_under": 1.9,
+      "hkjc_eff_source": "EST",
+      "hkjc_eff_profit": -1,
+      "hkjc_eff_ge_180": true,
       "titan_url": "https://vip.titan007.com/changeDetail/overunder.aspx?id=2399176&companyID=8&l=0"
     },
     {
@@ -18153,6 +19727,10 @@
       "hkjc_odds": null,
       "hkjc_ge_180": false,
       "hkjc_profit": null,
+      "hkjc_eff_under": 1.91,
+      "hkjc_eff_source": "EST",
+      "hkjc_eff_profit": 0.91,
+      "hkjc_eff_ge_180": true,
       "titan_url": "https://vip.titan007.com/changeDetail/overunder.aspx?id=2399163&companyID=8&l=0"
     },
     {
@@ -18196,6 +19774,10 @@
       "hkjc_odds": null,
       "hkjc_ge_180": false,
       "hkjc_profit": null,
+      "hkjc_eff_under": 1.92,
+      "hkjc_eff_source": "EST",
+      "hkjc_eff_profit": -1,
+      "hkjc_eff_ge_180": true,
       "titan_url": "https://vip.titan007.com/changeDetail/overunder.aspx?id=2413490&companyID=8&l=0"
     },
     {
@@ -18239,6 +19821,10 @@
       "hkjc_odds": null,
       "hkjc_ge_180": false,
       "hkjc_profit": null,
+      "hkjc_eff_under": 1.94,
+      "hkjc_eff_source": "EST",
+      "hkjc_eff_profit": 0.94,
+      "hkjc_eff_ge_180": true,
       "titan_url": "https://vip.titan007.com/changeDetail/overunder.aspx?id=2399150&companyID=8&l=0"
     },
     {
@@ -18282,6 +19868,10 @@
       "hkjc_odds": null,
       "hkjc_ge_180": false,
       "hkjc_profit": null,
+      "hkjc_eff_under": 1.97,
+      "hkjc_eff_source": "EST",
+      "hkjc_eff_profit": -1,
+      "hkjc_eff_ge_180": true,
       "titan_url": "https://vip.titan007.com/changeDetail/overunder.aspx?id=2352446&companyID=8&l=0"
     },
     {
@@ -18325,6 +19915,10 @@
       "hkjc_odds": null,
       "hkjc_ge_180": false,
       "hkjc_profit": null,
+      "hkjc_eff_under": 1.92,
+      "hkjc_eff_source": "EST",
+      "hkjc_eff_profit": -1,
+      "hkjc_eff_ge_180": true,
       "titan_url": "https://vip.titan007.com/changeDetail/overunder.aspx?id=2412900&companyID=8&l=0"
     },
     {
@@ -18368,6 +19962,10 @@
       "hkjc_odds": null,
       "hkjc_ge_180": false,
       "hkjc_profit": null,
+      "hkjc_eff_under": 1.97,
+      "hkjc_eff_source": "EST",
+      "hkjc_eff_profit": 0.97,
+      "hkjc_eff_ge_180": true,
       "titan_url": "https://vip.titan007.com/changeDetail/overunder.aspx?id=2410583&companyID=8&l=0"
     },
     {
@@ -18411,6 +20009,10 @@
       "hkjc_odds": null,
       "hkjc_ge_180": false,
       "hkjc_profit": null,
+      "hkjc_eff_under": 1.98,
+      "hkjc_eff_source": "EST",
+      "hkjc_eff_profit": -1,
+      "hkjc_eff_ge_180": true,
       "titan_url": "https://vip.titan007.com/changeDetail/overunder.aspx?id=2399140&companyID=8&l=0"
     },
     {
@@ -18454,6 +20056,10 @@
       "hkjc_odds": null,
       "hkjc_ge_180": false,
       "hkjc_profit": null,
+      "hkjc_eff_under": 1.95,
+      "hkjc_eff_source": "EST",
+      "hkjc_eff_profit": 0.95,
+      "hkjc_eff_ge_180": true,
       "titan_url": "https://vip.titan007.com/changeDetail/overunder.aspx?id=2399127&companyID=8&l=0"
     },
     {
@@ -18497,6 +20103,10 @@
       "hkjc_odds": null,
       "hkjc_ge_180": false,
       "hkjc_profit": null,
+      "hkjc_eff_under": 1.89,
+      "hkjc_eff_source": "EST",
+      "hkjc_eff_profit": 0,
+      "hkjc_eff_ge_180": true,
       "titan_url": "https://vip.titan007.com/changeDetail/overunder.aspx?id=2413470&companyID=8&l=0"
     },
     {
@@ -18540,6 +20150,10 @@
       "hkjc_odds": null,
       "hkjc_ge_180": false,
       "hkjc_profit": null,
+      "hkjc_eff_under": 1.94,
+      "hkjc_eff_source": "EST",
+      "hkjc_eff_profit": 0.94,
+      "hkjc_eff_ge_180": true,
       "titan_url": "https://vip.titan007.com/changeDetail/overunder.aspx?id=2413469&companyID=8&l=0"
     },
     {
@@ -18583,6 +20197,10 @@
       "hkjc_odds": null,
       "hkjc_ge_180": false,
       "hkjc_profit": null,
+      "hkjc_eff_under": 1.77,
+      "hkjc_eff_source": "EST",
+      "hkjc_eff_profit": -1,
+      "hkjc_eff_ge_180": false,
       "titan_url": "https://vip.titan007.com/changeDetail/overunder.aspx?id=2419580&companyID=8&l=0"
     },
     {
@@ -18626,6 +20244,10 @@
       "hkjc_odds": null,
       "hkjc_ge_180": false,
       "hkjc_profit": null,
+      "hkjc_eff_under": 1.84,
+      "hkjc_eff_source": "EST",
+      "hkjc_eff_profit": -1,
+      "hkjc_eff_ge_180": true,
       "titan_url": "https://vip.titan007.com/changeDetail/overunder.aspx?id=2410553&companyID=8&l=0"
     },
     {
@@ -18669,6 +20291,10 @@
       "hkjc_odds": null,
       "hkjc_ge_180": false,
       "hkjc_profit": null,
+      "hkjc_eff_under": 1.84,
+      "hkjc_eff_source": "EST",
+      "hkjc_eff_profit": 0.84,
+      "hkjc_eff_ge_180": true,
       "titan_url": "https://vip.titan007.com/changeDetail/overunder.aspx?id=2352391&companyID=8&l=0"
     },
     {
@@ -18712,6 +20338,10 @@
       "hkjc_odds": null,
       "hkjc_ge_180": false,
       "hkjc_profit": null,
+      "hkjc_eff_under": 1.92,
+      "hkjc_eff_source": "EST",
+      "hkjc_eff_profit": 0.92,
+      "hkjc_eff_ge_180": true,
       "titan_url": "https://vip.titan007.com/changeDetail/overunder.aspx?id=2410552&companyID=8&l=0"
     },
     {
@@ -18755,6 +20385,10 @@
       "hkjc_odds": null,
       "hkjc_ge_180": false,
       "hkjc_profit": null,
+      "hkjc_eff_under": 1.89,
+      "hkjc_eff_source": "EST",
+      "hkjc_eff_profit": -1,
+      "hkjc_eff_ge_180": true,
       "titan_url": "https://vip.titan007.com/changeDetail/overunder.aspx?id=2410540&companyID=8&l=0"
     },
     {
@@ -18798,6 +20432,10 @@
       "hkjc_odds": null,
       "hkjc_ge_180": false,
       "hkjc_profit": null,
+      "hkjc_eff_under": 1.87,
+      "hkjc_eff_source": "EST",
+      "hkjc_eff_profit": 0.435,
+      "hkjc_eff_ge_180": true,
       "titan_url": "https://vip.titan007.com/changeDetail/overunder.aspx?id=2410538&companyID=8&l=0"
     },
     {
@@ -18841,6 +20479,10 @@
       "hkjc_odds": null,
       "hkjc_ge_180": false,
       "hkjc_profit": null,
+      "hkjc_eff_under": 1.92,
+      "hkjc_eff_source": "EST",
+      "hkjc_eff_profit": 0.92,
+      "hkjc_eff_ge_180": true,
       "titan_url": "https://vip.titan007.com/changeDetail/overunder.aspx?id=2413433&companyID=8&l=0"
     },
     {
@@ -18884,6 +20526,10 @@
       "hkjc_odds": null,
       "hkjc_ge_180": false,
       "hkjc_profit": null,
+      "hkjc_eff_under": 1.94,
+      "hkjc_eff_source": "EST",
+      "hkjc_eff_profit": -0.5,
+      "hkjc_eff_ge_180": true,
       "titan_url": "https://vip.titan007.com/changeDetail/overunder.aspx?id=2352247&companyID=8&l=0"
     },
     {
@@ -18927,6 +20573,10 @@
       "hkjc_odds": null,
       "hkjc_ge_180": false,
       "hkjc_profit": null,
+      "hkjc_eff_under": 2.02,
+      "hkjc_eff_source": "EST",
+      "hkjc_eff_profit": 0,
+      "hkjc_eff_ge_180": true,
       "titan_url": "https://vip.titan007.com/changeDetail/overunder.aspx?id=2352160&companyID=8&l=0"
     }
   ]
