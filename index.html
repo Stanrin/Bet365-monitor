@@ -103,6 +103,7 @@
     .badge-shift { background: var(--amber-bg); color: var(--amber); }
     .badge-green { background: var(--green-bg); color: var(--green); }
     .badge-red { background: var(--red-bg); color: #fca5a5; }
+    .badge-watchonly { background: rgba(56, 189, 248, 0.14); color: #38bdf8; border: 1px solid rgba(56, 189, 248, 0.45); }
     .ko-time { color: var(--muted); font-size: 0.82rem; font-variant-numeric: tabular-nums; }
     .countdown { color: #60a5fa; font-size: 0.78rem; font-weight: 600; }
     .teams { font-size: 1.12rem; font-weight: 800; margin-bottom: 8px; }
@@ -291,7 +292,7 @@
     <section class="rule-banner">
       <div class="rule-banner-title">📌 凍結觸發條件與馬會落注守則（100% 純球探 Bet365 數據）</div>
       <ul>
-        <li><strong>只限 9 大聯賽</strong>：英超、西甲、意甲、德甲、法甲、英冠、葡超、蘇超、巴甲。</li>
+        <li><strong>只限 9 大聯賽</strong>：英超、西甲（<span style="color:#38bdf8;font-weight:700;">👀 只觀察</span>）、意甲、德甲、法甲、英冠、葡超、蘇超（<span style="color:#38bdf8;font-weight:700;">👀 只觀察</span>）、巴甲。</li>
         <li><strong>觸發條件</strong>：Bet365 大細盤由初盤向細跌<strong>剛好 2 格（0.5 球，<code>尾盤 − 初盤 = −0.5</code>）</strong>，例如 <code>3.0 → 2.5</code>、<code>2.75 → 2.25</code>、<code>2.5 → 2.0</code>。<strong>跌 1 格或跌 3 格或以上都唔計</strong>；初盤係幾多都得。</li>
         <li><strong>落注執行</strong>：<strong>買細（UNDER）</strong> · 開波前 1–2 分鐘（系統於 <strong>1 分鐘</strong>）確認 Bet365 尾盤 · <strong>馬會必須開同一條盤（如無同盤唔好落）</strong> · <strong>馬會細球賠率建議 ≥ 1.80</strong>。</li>
         <li><strong>觀察記錄（非過濾）</strong>：「Bet365 細水 ≥ 1.88（港水 0.88）」屬事後觀察指標，<strong>唔做過濾阻擋</strong>，系統會獨立記錄標籤對照。</li>
@@ -567,7 +568,7 @@
             <div><strong>${esc(shortKoDateTime(r.kickoff_hkt))}</strong></div>
             <div style="font-size:0.74rem;color:var(--muted);">${esc((r.kickoff_hkt || "").slice(0, 4))} · ${esc(r.season_group)}</div>
           </td>
-          <td style="white-space:nowrap;"><span class="badge badge-league">${esc(r.league_short)}</span>${liveTag}</td>
+          <td style="white-space:nowrap;"><span class="badge badge-league">${esc(r.league_short)}</span>${watchOnlyBadge(r.league)}${liveTag}</td>
           <td>
             <div style="font-weight:800;">${esc(r.home_zh)} <span style="color:var(--muted);font-weight:500;">vs</span> ${esc(r.away_zh)}</div>
             ${(r.home_en || r.away_en) ? '<div style="font-size:0.74rem;color:var(--muted);">' + esc(r.home_en) + ' vs ' + esc(r.away_en) + '</div>' : ''}
@@ -618,6 +619,13 @@
       `;
     }
 
+    const WATCH_ONLY_LEAGUES = new Set(["la_liga", "scottish_prem"]);
+    function isWatchOnlyLeague(lgKey) {
+      return WATCH_ONLY_LEAGUES.has(String(lgKey || ""));
+    }
+    function watchOnlyBadge(lgKey) {
+      return isWatchOnlyLeague(lgKey) ? ' <span class="badge badge-watchonly">👀 只觀察</span>' : '';
+    }
     function esc(s) {
       return String(s ?? "").replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;").replace(/"/g,"&quot;");
     }
@@ -694,7 +702,7 @@
               <div>
                 <div class="card-top">
                   <span class="badge badge-ou">規則 (1) · 大細球</span>
-                  <span class="badge badge-league">${esc(it.league_name)}</span>
+                  <span class="badge badge-league">${esc(it.league_name)}</span>${watchOnlyBadge(it.league)}
                   <span class="ko-time">🕒 ${esc(it.kickoff_hkt)} HKT</span>
                   <span class="countdown">· ${esc(formatCountdown(it.kickoff_unix))}</span>
                   <span class="badge badge-shift">🔥 向細跌 2 格 ${esc(it.open_line_str)} → ${esc(it.close_line_str)}</span>
@@ -737,7 +745,7 @@
             <div>
               <div class="watch-meta">
                 <span class="badge ${it.is_one_step_away ? 'badge-shift' : 'badge-red'}">${it.is_one_step_away ? '👀 差 1 格達標' : '⛔ 已跌過龍'}</span>
-                <span class="badge badge-league">${esc(it.league_name)}</span>
+                <span class="badge badge-league">${esc(it.league_name)}</span>${watchOnlyBadge(it.league)}
                 <span class="ko-time">🕒 ${esc(it.kickoff_hkt)} HKT</span>
                 <span class="countdown">· ${esc(formatCountdown(it.kickoff_unix))}</span>
               </div>
@@ -780,7 +788,7 @@
           else if (m.diff_cents > 0) stBadge = '<span class="badge badge-red">向大升 +' + (m.diff_cents / 100).toFixed(2) + '</span>';
           return `<tr>
             <td>${esc(shortKoDateTime(m.kickoff_hkt))}</td>
-            <td>${esc(shortLeagueName(m.league_name))}</td>
+            <td>${esc(shortLeagueName(m.league_name))}${watchOnlyBadge(m.league)}</td>
             <td><strong>${esc(m.home_zh)}</strong> vs <strong>${esc(m.away_zh)}</strong></td>
             <td>${esc(m.open_line_str)} → <strong>${esc(m.close_line_str)}</strong></td>
             <td>${esc(m.close_odds_str)}</td>
@@ -856,7 +864,7 @@
           }
           return `<tr>
             <td>${esc(shortKoDateTime(s.kickoff_hkt))}</td>
-            <td>${esc(shortLeagueName(s.league_name))}</td>
+            <td>${esc(shortLeagueName(s.league_name))}${watchOnlyBadge(s.league_key)}</td>
             <td><strong>${esc(s.home_zh)}</strong> vs <strong>${esc(s.away_zh)}</strong></td>
             <td>${esc(s.open_line)}球 → <strong>細 ${esc(s.close_line)}球</strong></td>
             <td>${Number(s.close_under).toFixed(2)} ${ge188Tag}</td>
@@ -900,7 +908,7 @@
       document.getElementById("modalBody").innerHTML = `
         <div>
           <span class="badge badge-ou">規則 (1) · 向細順轉剛好 2 格</span>
-          <span class="badge badge-league">${esc(it.league_name)}</span>
+          <span class="badge badge-league">${esc(it.league_name)}</span>${watchOnlyBadge(it.league)}
         </div>
         <div class="modal-title">${esc(it.home_zh)} vs ${esc(it.away_zh)}</div>
         <div class="modal-meta">🕒 開波時間：${esc(it.kickoff_hkt)} HKT（${esc(formatCountdown(it.kickoff_unix))}）</div>
@@ -992,7 +1000,7 @@
         document.getElementById("clock").textContent = "更新於 " + allData.updated_at_hkt + " HKT";
         document.getElementById("kpiTotal").textContent = s.total_alerts;
         document.getElementById("kpiTags").innerHTML = (allData.items || []).length
-          ? "（" + allData.items.map(x => '<a class="kpi-tag-link" data-jump="' + esc(x.id) + '">' + esc(shortKoDateTime(x.kickoff_hkt) + " " + shortLeagueName(x.league_name) + "細") + "</a>").join("、") + "）"
+          ? "（" + allData.items.map(x => '<a class="kpi-tag-link" data-jump="' + esc(x.id) + '">' + esc(shortKoDateTime(x.kickoff_hkt) + " " + shortLeagueName(x.league_name) + "細" + (isWatchOnlyLeague(x.league) ? "(只觀察)" : "")) + "</a>").join("、") + "）"
           : "";
         document.querySelectorAll(".kpi-tag-link").forEach(el => {
           el.addEventListener("click", (e) => {
@@ -1022,7 +1030,7 @@
         // static mode
 
         const leagueOpts = '<option value="ALL">全部 9 大聯賽</option>' +
-          (allData.leagues || []).map(l => '<option value="' + esc(l.key) + '">' + esc(l.name) + '</option>').join("");
+          (allData.leagues || []).map(l => '<option value="' + esc(l.key) + '">' + esc(l.name + (isWatchOnlyLeague(l.key) ? ' (👀 只觀察)' : '')) + '</option>').join("");
 
         const sel = document.getElementById("leagueFilter");
         const prev = sel.value;
