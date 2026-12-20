@@ -1,6 +1,6 @@
 {
-  "updated_at_hkt": "2026-12-21 03:44",
-  "now_unix": 1797795843,
+  "updated_at_hkt": "2026-12-21 03:45",
+  "now_unix": 1797795953,
   "leagues": [
     {
       "key": "premier_league",
@@ -43,10 +43,9 @@
     "total_alerts": 0,
     "watch_1step_count": 0,
     "watchlist_total": 0,
-    "upcoming_24h_total": 4,
+    "upcoming_24h_total": 3,
     "total_finished_db": 17860,
     "hist_rule1_total": 451,
-    "oos_rule1_total": 381,
     "current_season_r1_total": 70,
     "live_signals_total": 5,
     "live_settled": 5,
@@ -68,29 +67,6 @@
   "items": [],
   "watchlist": [],
   "all_24h": [
-    {
-      "titan_id": 2993907,
-      "league": "serie_a",
-      "league_name": "意甲 Serie A",
-      "kickoff_unix": 1797795900,
-      "kickoff_hkt": "2026-12-21 03:45",
-      "home_zh": "阿特蘭大",
-      "away_zh": "拿玻里",
-      "home_en": "Atalanta",
-      "away_en": "Napoli",
-      "has_ou": true,
-      "diff_cents": 0,
-      "open_line_str": "3/3.5球",
-      "close_line_str": "3/3.5球",
-      "open_odds_str": "大 2.00 / 細 1.85",
-      "close_odds_str": "大 1.90 / 細 1.95",
-      "close_under_dec": 1.95,
-      "close_under_hk": "0.95",
-      "b365_ge_188": true,
-      "hkjc_badge": "🇭🇰 馬會 FB0807 同盤 3/3.5細 @ 1.93 ✅ (共開3盤)",
-      "hkjc_action": "BET",
-      "titan_url": "https://vip.titan007.com/changeDetail/overunder.aspx?id=2993907&companyID=8&l=0"
-    },
     {
       "titan_id": 3013805,
       "league": "la_liga",
