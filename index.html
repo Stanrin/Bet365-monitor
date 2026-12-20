@@ -206,50 +206,6 @@
       border-color: #a78bfa;
     }
 
-    .oos-split-grid {
-      display: grid;
-      grid-template-columns: repeat(2, minmax(0, 1fr));
-      gap: 14px;
-      margin-bottom: 16px;
-    }
-    .oos-panel {
-      border-radius: 14px;
-      padding: 15px 17px;
-      cursor: pointer;
-      transition: all 0.15s ease;
-    }
-    .oos-panel-valid {
-      background: linear-gradient(180deg, rgba(16, 185, 129, 0.10) 0%, rgba(15, 23, 42, 0.92) 100%);
-      border: 1.5px solid rgba(52, 211, 153, 0.55);
-      box-shadow: 0 4px 18px rgba(16, 185, 129, 0.08);
-    }
-    .oos-panel-valid:hover { border-color: #34d399; }
-    .oos-panel-valid.is-selected { box-shadow: 0 0 0 2px rgba(52, 211, 153, 0.45); }
-    .oos-panel-disc {
-      background: rgba(15, 22, 37, 0.85);
-      border: 1.5px dashed rgba(148, 163, 184, 0.42);
-    }
-    .oos-panel-disc:hover { border-color: rgba(251, 191, 36, 0.65); }
-    .oos-panel-disc.is-selected { box-shadow: 0 0 0 2px rgba(251, 191, 36, 0.35); }
-    .oos-head { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px; margin-bottom: 6px; }
-    .oos-title { font-size: 1rem; font-weight: 900; }
-    .oos-note { font-size: 0.78rem; color: var(--muted); margin-bottom: 11px; line-height: 1.45; }
-    .oos-metrics {
-      display: grid;
-      grid-template-columns: repeat(3, minmax(0, 1fr));
-      gap: 8px;
-    }
-    .oos-metric-box {
-      background: rgba(11, 15, 25, 0.72);
-      border: 1px solid rgba(36, 48, 74, 0.85);
-      border-radius: 10px;
-      padding: 8px 10px;
-    }
-    .oos-metric-box .ml { font-size: 0.72rem; color: var(--muted); font-weight: 700; margin-bottom: 3px; }
-    .oos-metric-box .mv { font-size: 1.06rem; font-weight: 900; font-variant-numeric: tabular-nums; }
-    .oos-metric-box .ms { font-size: 0.72rem; color: var(--muted); margin-top: 2px; font-variant-numeric: tabular-nums; }
-    .oos-foot { margin-top: 9px; font-size: 0.77rem; color: #cbd5e1; display: flex; flex-wrap: wrap; gap: 10px; }
-
     .water-tier-grid {
       display: grid;
       grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
@@ -278,14 +234,10 @@
     .res-push { background: rgba(148, 163, 184, 0.16); color: #cbd5e1; border: 1px solid rgba(148, 163, 184, 0.35); }
     .res-loss { background: rgba(255, 77, 90, 0.15); color: #fca5a5; border: 1px solid rgba(255, 77, 90, 0.4); }
 
-    @media (max-width: 820px) {
-      .oos-split-grid { grid-template-columns: 1fr; }
-    }
     @media (max-width: 640px) {
       .card { grid-template-columns: 1fr; }
       .card-right { flex-direction: row; align-items: center; justify-content: space-between; width: 100%; }
       .tab-btn { min-width: 140px; font-size: 0.85rem; padding: 9px 10px; }
-      .oos-metrics { grid-template-columns: 1fr; }
     }
   </style>
 </head>
@@ -359,17 +311,15 @@
     </div>
 
     <div id="tabResultsPanel" style="display:none;">
-      <section class="oos-split-grid" id="resOosSplitGrid"></section>
-
       <div class="scope-pills" id="resScopePills">
-        <button type="button" class="scope-pill active" data-scope="OOS">✅ 樣本外驗證 (2021-26)</button>
-        <button type="button" class="scope-pill" data-scope="2026-27">🧪 發現期參考 (2026-27)</button>
+        <button type="button" class="scope-pill active" data-scope="2026-27">🔥 今季達標 (2026-27)</button>
         <button type="button" class="scope-pill" data-scope="LIVE_ONLY">📡 1m 實盤推送</button>
         <button type="button" class="scope-pill" data-scope="2025-26">2025-26 季</button>
         <button type="button" class="scope-pill" data-scope="2024-25">2024-25 季</button>
         <button type="button" class="scope-pill" data-scope="2023-24">2023-24 季</button>
         <button type="button" class="scope-pill" data-scope="2022-23">2022-23 季</button>
         <button type="button" class="scope-pill" data-scope="2021-22">2021-22 季</button>
+        <button type="button" class="scope-pill" data-scope="ALL">📚 全部球季總覽</button>
       </div>
 
       <section class="controls">
@@ -418,7 +368,7 @@
     let activeItem = null;
     let showAll24h = false;
     let activeTab = (location.hash === "#results") ? "RESULTS" : "LIVE";
-    let resScope = "OOS";
+    let resScope = "2026-27";
 
     function switchTab(tab) {
       activeTab = tab === "RESULTS" ? "RESULTS" : "LIVE";
@@ -478,8 +428,10 @@
       const of = document.getElementById("resOutcomeFilter").value;
       const q = document.getElementById("resSearchInput").value.trim().toLowerCase();
 
-      // Filter helper for non-season controls (League / Line / Water / Outcome / Search) so the 2-column OOS vs Discovery split reflects active filters too
-      const matchCommon = (r) => {
+      // Base scope filter (for water-tier comparison before water dropdown narrows it)
+      const scopeFiltered = raw.filter(r => {
+        if (resScope === "LIVE_ONLY" && !r.is_live_signal) return false;
+        if (resScope !== "ALL" && resScope !== "LIVE_ONLY" && r.season_group !== resScope) return false;
         if (lg !== "ALL" && r.league !== lg) return false;
         if (lf !== "ALL") {
           const cl = Number(r.close_line);
@@ -495,8 +447,9 @@
           if (!hay.includes(q)) return false;
         }
         return true;
-      };
-      const matchWaterOutcome = (r) => {
+      });
+
+      const filtered = scopeFiltered.filter(r => {
         const cu = Number(r.close_under);
         if (wf === "GE_188" && !(cu >= 1.88 - 1e-6)) return false;
         if (wf === "LT_188" && !(cu < 1.88 - 1e-6)) return false;
@@ -507,86 +460,7 @@
         if (of === "PUSH" && r.outcome !== "Push") return false;
         if (of === "LOSS" && !(r.outcome === "Loss" || r.outcome === "Half Loss")) return false;
         return true;
-      };
-
-      // Always render strict 2-column split: Out-of-Sample (2021-22 to 2025-26) vs Discovery (2026-27)
-      const oosRows = raw.filter(r => r.season_group !== "2026-27" && !r.is_pending && matchCommon(r) && matchWaterOutcome(r));
-      const discRows = raw.filter(r => r.season_group === "2026-27" && !r.is_pending && matchCommon(r) && matchWaterOutcome(r));
-      const oosSt = calcStats(oosRows);
-      const discSt = calcStats(discRows);
-      const renderSplitCol = (scopeKey, cls, title, badgeHtml, note, sObj) => {
-        const b365Col = sObj.net > 0 ? "#4ade80" : (sObj.net < 0 ? "#f87171" : "#eef2ff");
-        const b365Sg = sObj.net >= 0 ? "+" : "";
-        const hkCol = sObj.hkNet > 0 ? "#4ade80" : (sObj.hkNet < 0 ? "#f87171" : "#eef2ff");
-        const hkSg = sObj.hkNet >= 0 ? "+" : "";
-        const hk180Sg = sObj.hk180Net >= 0 ? "+" : "";
-        const selCls = resScope === scopeKey ? " is-selected" : "";
-        return `
-          <div class="oos-panel ${cls}${selCls}" data-jump-scope="${scopeKey}">
-            <div class="oos-head">
-              <div class="oos-title">${title}</div>
-              ${badgeHtml}
-            </div>
-            <div class="oos-note">${note}</div>
-            <div class="oos-metrics">
-              <div class="oos-metric-box">
-                <div class="ml">達標場數 &amp; 勝率</div>
-                <div class="mv" style="color:var(--blue)">${sObj.n} 場 · ${sObj.wr}%</div>
-                <div class="ms">${sObj.w}贏 ${sObj.hw}贏半 ${sObj.p}走 ${sObj.hl}輸半 ${sObj.l}輸</div>
-              </div>
-              <div class="oos-metric-box">
-                <div class="ml">Bet365 終盤淨利</div>
-                <div class="mv" style="color:${b365Col}">${b365Sg}${sObj.net.toFixed(2)}u</div>
-                <div class="ms">ROI <strong>${b365Sg}${sObj.roi}%</strong> · 均水 ${sObj.n ? sObj.avgU.toFixed(2) : "-"}</div>
-              </div>
-              <div class="oos-metric-box" style="border-color:rgba(245,158,11,0.42);">
-                <div class="ml">🇭🇰 馬會終盤淨利</div>
-                <div class="mv" style="color:${hkCol}">${hkSg}${sObj.hkNet.toFixed(2)}u</div>
-                <div class="ms">ROI <strong>${hkSg}${sObj.hkRoi}%</strong> · 均水 ${sObj.hkN ? sObj.hkAvgU.toFixed(2) : "-"}</div>
-              </div>
-            </div>
-            <div class="oos-foot">
-              <span>🇭🇰 馬會只買 ≥1.80：${sObj.hk180N}場 <strong>${hk180Sg}${sObj.hk180Net.toFixed(2)}u (${hk180Sg}${sObj.hk180Roi}%)</strong></span>
-              <span style="color:var(--muted);">撳此切換下方明細 ↗</span>
-            </div>
-          </div>
-        `;
-      };
-      const splitEl = document.getElementById("resOosSplitGrid");
-      splitEl.innerHTML =
-        renderSplitCol(
-          "OOS",
-          "oos-panel-valid",
-          "✅ 樣本外（2021-22 至 2025-26）",
-          '<span class="badge badge-green">主驗證 · 判斷有冇效只睇呢欄</span>',
-          "完全獨立於發現期，未曾用來搵規則（2021-22 / 2022-23 正持續回補入庫中）",
-          oosSt
-        ) +
-        renderSplitCol(
-          "2026-27",
-          "oos-panel-disc",
-          "🧪 發現期（2026-27 今季）",
-          '<span class="badge badge-shift">僅供參考 · 唔計入驗證</span>',
-          "規則 (1) 本身由今季數據發現，存在樣本內偏差（會谷高回報），不可當驗證",
-          discSt
-        );
-      splitEl.querySelectorAll("[data-jump-scope]").forEach(el => {
-        el.addEventListener("click", () => {
-          resScope = el.dataset.jumpScope;
-          document.querySelectorAll("#resScopePills .scope-pill").forEach(b => b.classList.toggle("active", b.dataset.scope === resScope));
-          renderResultsTab();
-        });
       });
-
-      // Base scope filter (for water-tier comparison before water dropdown narrows it)
-      const scopeFiltered = raw.filter(r => {
-        if (resScope === "OOS" && (r.season_group === "2026-27" || r.is_pending)) return false;
-        if (resScope === "LIVE_ONLY" && !r.is_live_signal) return false;
-        if (resScope !== "OOS" && resScope !== "LIVE_ONLY" && r.season_group !== resScope) return false;
-        return matchCommon(r);
-      });
-
-      const filtered = scopeFiltered.filter(matchWaterOutcome);
 
       const st = calcStats(filtered);
       const ge188St = calcStats(scopeFiltered.filter(r => Number(r.close_under) >= 1.88 - 1e-6));
@@ -717,17 +591,10 @@
         </tr>`;
       }).join("");
 
-      const scopeTitleMap = {
-        "OOS": "✅ 樣本外驗證（2021-22 至 2025-26）",
-        "2026-27": "🧪 發現期參考（2026-27 今季 · 僅作參考）",
-        "LIVE_ONLY": "📡 1m 實盤推送紀錄",
-      };
-      const activeScopeLabel = scopeTitleMap[resScope] || (resScope + " 季（樣本外）");
-
       secBox.innerHTML = `
         <div class="section-head">
           <div>
-            <div class="section-title">📊 ${esc(activeScopeLabel)} — 逐場明細（共 ${filtered.length} 場，最新至最舊）</div>
+            <div class="section-title">📊 規則 (1) 逐場達標賽果與終盤水位明細（共 ${filtered.length} 場，最新至最舊）</div>
             <div class="section-sub">所有賠率均為球探 Bet365（companyID=8）賽前初盤與終盤（尾盤）；「累積 u」由該範圍最舊一場起順序累加</div>
           </div>
         </div>
@@ -1154,11 +1021,11 @@
           document.getElementById("kpiLiveSub").textContent = "新規則 (1) 實盤追蹤中（待首場完場結算）";
         }
 
-        document.getElementById("kpiDb").textContent = "樣本外 " + (s.oos_rule1_total ?? 0) + " 場";
-        document.getElementById("kpiDbSub").textContent = "2021–26 樣本外｜發現期 26-27：" + (s.current_season_r1_total ?? 0) + " 場（僅參考）↗";
+        document.getElementById("kpiDb").textContent = (s.current_season_r1_total ?? 0) + " 場 (今季)";
+        document.getElementById("kpiDbSub").textContent = "4 季共 " + s.hist_rule1_total + " 場達標 · 撳此逐場睇輸贏與終盤水 ↗";
 
         document.getElementById("tabCountLive").textContent = s.total_alerts;
-        document.getElementById("tabCountResults").textContent = "樣本外 " + (s.oos_rule1_total ?? 0) + " ｜ 發現 " + (s.current_season_r1_total ?? 0);
+        document.getElementById("tabCountResults").textContent = "今季 " + (s.current_season_r1_total ?? 0) + " / 總 " + (s.hist_rule1_total ?? 0);
 
         // static mode
 
