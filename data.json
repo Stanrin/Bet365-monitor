@@ -1,6 +1,6 @@
 {
-  "updated_at_hkt": "2026-12-20 23:22",
-  "now_unix": 1797780137,
+  "updated_at_hkt": "2026-12-20 23:25",
+  "now_unix": 1797780302,
   "leagues": [
     {
       "key": "premier_league",
@@ -82,12 +82,12 @@
       "open_line_str": "2.5球",
       "close_line_str": "2球",
       "open_odds_str": "大 2.05 / 細 1.80",
-      "close_odds_str": "大 1.78 / 細 2.03",
+      "close_odds_str": "大 1.80 / 細 2.05",
       "open_time": "12-14 20:51",
-      "close_time": "12-20 22:58",
+      "close_time": "12-20 23:23",
       "first_hit_at": "2026-12-19 20:27",
-      "close_under_dec": 2.03,
-      "close_under_hk": "1.03",
+      "close_under_dec": 2.05,
+      "close_under_hk": "1.05",
       "b365_ge_188": true,
       "hkjc": {
         "found_match": true,
@@ -481,9 +481,9 @@
       "open_line_str": "2.5球",
       "close_line_str": "2球",
       "open_odds_str": "大 2.05 / 細 1.80",
-      "close_odds_str": "大 1.78 / 細 2.03",
-      "close_under_dec": 2.03,
-      "close_under_hk": "1.03",
+      "close_odds_str": "大 1.80 / 細 2.05",
+      "close_under_dec": 2.05,
+      "close_under_hk": "1.05",
       "b365_ge_188": true,
       "hkjc_badge": "⛔ 馬會 FB0746 無 2球 同盤（已查全 3 盤：2/2.5細@1.75、2.5細@1.59、3.5細@1.21 · 唔好落）",
       "hkjc_action": "SKIP_NO_LINE",
