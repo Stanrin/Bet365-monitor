@@ -1,6 +1,6 @@
 {
-  "updated_at_hkt": "2026-12-21 01:22",
-  "now_unix": 1797787324,
+  "updated_at_hkt": "2026-12-21 01:25",
+  "now_unix": 1797787501,
   "leagues": [
     {
       "key": "premier_league",
@@ -46,6 +46,7 @@
     "upcoming_24h_total": 7,
     "total_finished_db": 17853,
     "hist_rule1_total": 420,
+    "oos_rule1_total": 351,
     "current_season_r1_total": 69,
     "live_signals_total": 5,
     "live_settled": 4,
@@ -154,9 +155,9 @@
       "open_line_str": "2/2.5球",
       "close_line_str": "2/2.5球",
       "open_odds_str": "大 1.90 / 細 1.95",
-      "close_odds_str": "大 1.88 / 細 1.98",
-      "close_under_dec": 1.98,
-      "close_under_hk": "0.98",
+      "close_odds_str": "大 1.90 / 細 1.95",
+      "close_under_dec": 1.95,
+      "close_under_hk": "0.95",
       "b365_ge_188": true,
       "hkjc_badge": "🇭🇰 馬會 FB0808 同盤 2/2.5細 @ 1.87 ✅ (共開3盤)",
       "hkjc_action": "BET",
