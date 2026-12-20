@@ -245,7 +245,7 @@
     <header>
       <div class="title-group">
         <h1>⚽ 球探 Bet365 監察站｜規則 (1) 專用</h1>
-        <p class="subtitle">100% 球探（Titan007）初尾盤數據 · 9 大聯賽（英超／西甲／意甲／德甲／法甲／葡超／英冠／蘇超／巴甲）· 15 分鐘同步 ＋ 1m20s 推送</p>
+        <p class="subtitle">100% 球探（Titan007）初尾盤數據 · 9 大聯賽（英超／西甲／意甲／德甲／法甲／葡超／英冠／蘇超／巴甲）· 10 分鐘同步 ＋ 1m 推送</p>
       </div>
       <div class="header-actions">
         <div class="clock-pill" id="clock">載入中...</div>
@@ -277,7 +277,7 @@
         <div class="sub" id="kpiWatchSub">目前已跌 1 格 (-0.25球)，撳入去預備時間</div>
       </div>
       <div class="kpi" style="cursor:pointer" onclick="document.getElementById('ledgerSection')?.scrollIntoView({behavior:'smooth'})">
-        <div class="label">📜 1m20s 實盤推送帳本</div>
+        <div class="label">📜 1m 實盤推送帳本</div>
         <div class="val" style="color:var(--purple)" id="kpiLive">-</div>
         <div class="sub" id="kpiLiveSub">凍結規則後累積實戰紀錄</div>
       </div>
@@ -293,7 +293,7 @@
       <ul>
         <li><strong>只限 9 大聯賽</strong>：英超、西甲、意甲、德甲、法甲、英冠、葡超、蘇超、巴甲。</li>
         <li><strong>觸發條件</strong>：Bet365 大細盤由初盤向細跌<strong>剛好 2 格（0.5 球，<code>尾盤 − 初盤 = −0.5</code>）</strong>，例如 <code>3.0 → 2.5</code>、<code>2.75 → 2.25</code>、<code>2.5 → 2.0</code>。<strong>跌 1 格或跌 3 格或以上都唔計</strong>；初盤係幾多都得。</li>
-        <li><strong>落注執行</strong>：<strong>買細（UNDER）</strong> · 開波前 1–2 分鐘（系統於 <strong>1 分 20 秒</strong>）確認 Bet365 尾盤 · <strong>馬會必須開同一條盤（如無同盤唔好落）</strong> · <strong>馬會細球賠率建議 ≥ 1.80</strong>。</li>
+        <li><strong>落注執行</strong>：<strong>買細（UNDER）</strong> · 開波前 1–2 分鐘（系統於 <strong>1 分鐘</strong>）確認 Bet365 尾盤 · <strong>馬會必須開同一條盤（如無同盤唔好落）</strong> · <strong>馬會細球賠率建議 ≥ 1.80</strong>。</li>
         <li><strong>觀察記錄（非過濾）</strong>：「Bet365 細水 ≥ 1.88（港水 0.88）」屬事後觀察指標，<strong>唔做過濾阻擋</strong>，系統會獨立記錄標籤對照。</li>
       </ul>
     </section>
@@ -312,7 +312,7 @@
     <div id="tabResultsPanel" style="display:none;">
       <div class="scope-pills" id="resScopePills">
         <button type="button" class="scope-pill active" data-scope="2026-27">🔥 今季達標 (2026-27)</button>
-        <button type="button" class="scope-pill" data-scope="LIVE_ONLY">📡 1m20s 實盤推送</button>
+        <button type="button" class="scope-pill" data-scope="LIVE_ONLY">📡 1m 實盤推送</button>
         <button type="button" class="scope-pill" data-scope="2025-26">2025-26 季</button>
         <button type="button" class="scope-pill" data-scope="2024-25">2024-25 季</button>
         <button type="button" class="scope-pill" data-scope="2023-24">2023-24 季</button>
@@ -526,7 +526,7 @@
 
       const secBox = document.getElementById("resTableSection");
       if (filtered.length === 0) {
-        secBox.innerHTML = '<div class="empty" style="border:none;padding:22px 12px;">目前篩選條件下未有完場達標紀錄（如揀咗「1m20s 實盤推送」，今晚首場完場後就會自動出現並結算）</div>';
+        secBox.innerHTML = '<div class="empty" style="border:none;padding:22px 12px;">目前篩選條件下未有完場達標紀錄（如揀咗「1m 實盤推送」，今晚首場完場後就會自動出現並結算）</div>';
         return;
       }
 
@@ -809,7 +809,7 @@
         renderAll();
       });
 
-      // 4. Frozen Signal Ledger (1m20s pushes: All B365 | B365>=1.88 obs | HKJC same-line >=1.80)
+      // 4. Frozen Signal Ledger (1m pushes: All B365 | B365>=1.88 obs | HKJC same-line >=1.80)
       const lBox = document.getElementById("ledgerSection");
       const sigs = allData.signals || [];
       const sum = allData.summary || {};
@@ -835,7 +835,7 @@
         </div>
       `;
       if (sigs.length === 0) {
-        lBox.innerHTML = '<div class="section-box"><div class="section-head"><div><div class="section-title">📜 規則 (1) 1m20s 實盤推送紀錄（0 場）</div><div class="section-sub">同步追蹤 ① B365 總帳、② 馬會同盤 ≥ 1.80 實戰帳、③ B365 細水 ≥ 1.88 觀察子集</div></div></div>' + trackBar + '</div>';
+        lBox.innerHTML = '<div class="section-box"><div class="section-head"><div><div class="section-title">📜 規則 (1) 1m 實盤推送紀錄（0 場）</div><div class="section-sub">同步追蹤 ① B365 總帳、② 馬會同盤 ≥ 1.80 實戰帳、③ B365 細水 ≥ 1.88 觀察子集</div></div></div>' + trackBar + '</div>';
       } else {
         const sTrs = sigs.map(s => {
           const scoreStr = (s.home_score != null && s.away_score != null) ? `${s.home_score}-${s.away_score}` : "待完場";
@@ -869,8 +869,8 @@
           <div class="section-box">
             <div class="section-head">
               <div>
-                <div class="section-title">📜 規則 (1) 1m20s 實盤推送紀錄（共 ${sigs.length} 場）</div>
-                <div class="section-sub">開波前 1 分 20 秒直連球探確認 -0.50 球並核對馬會同盤及 ≥ 1.80 賠率</div>
+                <div class="section-title">📜 規則 (1) 1m 實盤推送紀錄（共 ${sigs.length} 場）</div>
+                <div class="section-sub">開波前 1 分鐘直連球探確認 -0.50 球並核對馬會同盤及 ≥ 1.80 賠率</div>
               </div>
             </div>
             ${trackBar}
