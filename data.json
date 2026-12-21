@@ -1,6 +1,6 @@
 {
-  "updated_at_hkt": "2026-12-21 16:44",
-  "now_unix": 1797842645,
+  "updated_at_hkt": "2026-12-21 16:51",
+  "now_unix": 1797843081,
   "leagues": [
     {
       "key": "premier_league",
@@ -174,16 +174,16 @@
       "home_en": "Athletic Bilbao",
       "away_en": "Real Betis",
       "has_ou": true,
-      "diff_cents": 0,
+      "diff_cents": 25,
       "open_line_str": "2.5/3球",
-      "close_line_str": "2.5/3球",
+      "close_line_str": "3球",
       "open_odds_str": "大 1.90 / 細 1.95",
-      "close_odds_str": "大 1.83 / 細 2.03",
-      "close_under_dec": 2.03,
-      "close_under_hk": "1.03",
-      "b365_ge_188": true,
-      "hkjc_badge": "🇭🇰 馬會 FB0806 同盤 2.5/3細 @ 1.88 ✅ (共開3盤)",
-      "hkjc_action": "BET",
+      "close_odds_str": "大 2.03 / 細 1.78",
+      "close_under_dec": 1.78,
+      "close_under_hk": "0.78",
+      "b365_ge_188": false,
+      "hkjc_badge": "⛔ 馬會 FB0806 無 3球 同盤（已查全 3 盤：2.5細@2.12、2.5/3細@1.88、3.5細@1.41 · 唔好落）",
+      "hkjc_action": "SKIP_NO_LINE",
       "titan_url": "https://vip.titan007.com/changeDetail/overunder.aspx?id=3013803&companyID=8&l=0"
     },
     {
