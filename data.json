@@ -1,6 +1,6 @@
 {
-  "updated_at_hkt": "2026-12-21 09:50",
-  "now_unix": 1797817810,
+  "updated_at_hkt": "2026-12-21 09:51",
+  "now_unix": 1797817909,
   "leagues": [
     {
       "key": "premier_league",
@@ -46,6 +46,7 @@
     "upcoming_24h_total": 4,
     "total_finished_db": 17865,
     "hist_rule1_total": 540,
+    "oos_rule1_total": 470,
     "current_season_r1_total": 70,
     "live_signals_total": 5,
     "live_settled": 5,
