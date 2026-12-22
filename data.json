@@ -1,6 +1,6 @@
 {
-  "updated_at_hkt": "2026-12-22 15:41",
-  "now_unix": 1797925284,
+  "updated_at_hkt": "2026-12-22 15:51",
+  "now_unix": 1797925877,
   "leagues": [
     {
       "key": "premier_league",
@@ -79,16 +79,16 @@
       "home_en": "Sporting Braga",
       "away_en": "Viseu",
       "has_ou": true,
-      "diff_cents": 25,
+      "diff_cents": 0,
       "open_line_str": "2.5/3球",
-      "close_line_str": "3球",
+      "close_line_str": "2.5/3球",
       "open_odds_str": "大 1.85 / 細 2.00",
-      "close_odds_str": "大 2.03 / 細 1.78",
-      "close_under_dec": 1.78,
-      "close_under_hk": "0.78",
-      "b365_ge_188": false,
-      "hkjc_badge": "⛔ 馬會 FB0894 無 3球 同盤（已查全 3 盤：2.5細@2.25、2.5/3細@2.00、3.5細@1.46 · 唔好落）",
-      "hkjc_action": "SKIP_NO_LINE",
+      "close_odds_str": "大 1.80 / 細 2.05",
+      "close_under_dec": 2.05,
+      "close_under_hk": "1.05",
+      "b365_ge_188": true,
+      "hkjc_badge": "🇭🇰 馬會 FB0894 同盤 2.5/3細 @ 2.00 ✅ (共開3盤)",
+      "hkjc_action": "BET",
       "titan_url": "https://vip.titan007.com/changeDetail/overunder.aspx?id=3023559&companyID=8&l=0"
     },
     {
