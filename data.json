@@ -1,6 +1,6 @@
 {
-  "updated_at_hkt": "2026-12-22 22:51",
-  "now_unix": 1797951076,
+  "updated_at_hkt": "2026-12-22 23:01",
+  "now_unix": 1797951675,
   "leagues": [
     {
       "key": "premier_league",
@@ -106,9 +106,9 @@
       "open_line_str": "3.5球",
       "close_line_str": "3.5球",
       "open_odds_str": "大 1.88 / 細 1.98",
-      "close_odds_str": "大 1.95 / 細 1.90",
-      "close_under_dec": 1.9,
-      "close_under_hk": "0.90",
+      "close_odds_str": "大 1.93 / 細 1.93",
+      "close_under_dec": 1.93,
+      "close_under_hk": "0.93",
       "b365_ge_188": true,
       "hkjc_badge": "🇭🇰 馬會 FB0895 同盤 3.5細 @ 1.89 ✅ (共開3盤)",
       "hkjc_action": "BET",
