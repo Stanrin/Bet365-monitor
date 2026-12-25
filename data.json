@@ -1,6 +1,6 @@
 {
-  "updated_at_hkt": "2026-12-25 23:01",
-  "now_unix": 1798210898,
+  "updated_at_hkt": "2026-12-26 02:02",
+  "now_unix": 1798221755,
   "leagues": [
     {
       "key": "premier_league",
@@ -43,7 +43,7 @@
     "total_alerts": 0,
     "watch_1step_count": 0,
     "watchlist_total": 0,
-    "upcoming_24h_total": 21,
+    "upcoming_24h_total": 23,
     "total_finished_db": 17871,
     "hist_rule1_total": 613,
     "oos_rule1_total": 543,
@@ -87,8 +87,8 @@
       "close_under_dec": null,
       "close_under_hk": "-",
       "b365_ge_188": false,
-      "hkjc_badge": "⛔ 馬會 FB0909 未開大細盤（唔好落）",
-      "hkjc_action": "SKIP_NO_LINE",
+      "hkjc_badge": "⏸️ 馬會 FB0909 暫停受注",
+      "hkjc_action": "PAUSED",
       "titan_url": "https://vip.titan007.com/changeDetail/overunder.aspx?id=3004009&companyID=8&l=0"
     },
     {
@@ -110,8 +110,8 @@
       "close_under_dec": null,
       "close_under_hk": "-",
       "b365_ge_188": false,
-      "hkjc_badge": "⛔ 馬會 FB0933 未開大細盤（唔好落）",
-      "hkjc_action": "SKIP_NO_LINE",
+      "hkjc_badge": "⏸️ 馬會 FB0933 暫停受注",
+      "hkjc_action": "PAUSED",
       "titan_url": "https://vip.titan007.com/changeDetail/overunder.aspx?id=3008417&companyID=8&l=0"
     },
     {
@@ -133,8 +133,8 @@
       "close_under_dec": null,
       "close_under_hk": "-",
       "b365_ge_188": false,
-      "hkjc_badge": "⛔ 馬會 FB0934 未開大細盤（唔好落）",
-      "hkjc_action": "SKIP_NO_LINE",
+      "hkjc_badge": "⏸️ 馬會 FB0934 暫停受注",
+      "hkjc_action": "PAUSED",
       "titan_url": "https://vip.titan007.com/changeDetail/overunder.aspx?id=3008423&companyID=8&l=0"
     },
     {
@@ -156,8 +156,8 @@
       "close_under_dec": null,
       "close_under_hk": "-",
       "b365_ge_188": false,
-      "hkjc_badge": "⛔ 馬會 FB0929 未開大細盤（唔好落）",
-      "hkjc_action": "SKIP_NO_LINE",
+      "hkjc_badge": "⏸️ 馬會 FB0929 暫停受注",
+      "hkjc_action": "PAUSED",
       "titan_url": "https://vip.titan007.com/changeDetail/overunder.aspx?id=3002148&companyID=8&l=0"
     },
     {
@@ -179,8 +179,8 @@
       "close_under_dec": null,
       "close_under_hk": "-",
       "b365_ge_188": false,
-      "hkjc_badge": "⛔ 馬會 FB0928 未開大細盤（唔好落）",
-      "hkjc_action": "SKIP_NO_LINE",
+      "hkjc_badge": "⏸️ 馬會 FB0928 暫停受注",
+      "hkjc_action": "PAUSED",
       "titan_url": "https://vip.titan007.com/changeDetail/overunder.aspx?id=3002149&companyID=8&l=0"
     },
     {
@@ -202,8 +202,8 @@
       "close_under_dec": null,
       "close_under_hk": "-",
       "b365_ge_188": false,
-      "hkjc_badge": "⛔ 馬會 FB0927 未開大細盤（唔好落）",
-      "hkjc_action": "SKIP_NO_LINE",
+      "hkjc_badge": "⏸️ 馬會 FB0927 暫停受注",
+      "hkjc_action": "PAUSED",
       "titan_url": "https://vip.titan007.com/changeDetail/overunder.aspx?id=3002150&companyID=8&l=0"
     },
     {
@@ -225,8 +225,8 @@
       "close_under_dec": null,
       "close_under_hk": "-",
       "b365_ge_188": false,
-      "hkjc_badge": "⛔ 馬會 FB0930 未開大細盤（唔好落）",
-      "hkjc_action": "SKIP_NO_LINE",
+      "hkjc_badge": "⏸️ 馬會 FB0930 暫停受注",
+      "hkjc_action": "PAUSED",
       "titan_url": "https://vip.titan007.com/changeDetail/overunder.aspx?id=3002153&companyID=8&l=0"
     },
     {
@@ -248,8 +248,8 @@
       "close_under_dec": null,
       "close_under_hk": "-",
       "b365_ge_188": false,
-      "hkjc_badge": "⛔ 馬會 FB1102 未開大細盤（唔好落）",
-      "hkjc_action": "SKIP_NO_LINE",
+      "hkjc_badge": "⏸️ 馬會 FB1102 暫停受注",
+      "hkjc_action": "PAUSED",
       "titan_url": "https://vip.titan007.com/changeDetail/overunder.aspx?id=3004012&companyID=8&l=0"
     },
     {
@@ -271,8 +271,8 @@
       "close_under_dec": null,
       "close_under_hk": "-",
       "b365_ge_188": false,
-      "hkjc_badge": "⛔ 馬會 FB1104 未開大細盤（唔好落）",
-      "hkjc_action": "SKIP_NO_LINE",
+      "hkjc_badge": "⏸️ 馬會 FB1104 暫停受注",
+      "hkjc_action": "PAUSED",
       "titan_url": "https://vip.titan007.com/changeDetail/overunder.aspx?id=3004013&companyID=8&l=0"
     },
     {
@@ -294,8 +294,8 @@
       "close_under_dec": null,
       "close_under_hk": "-",
       "b365_ge_188": false,
-      "hkjc_badge": "⛔ 馬會 FB1101 未開大細盤（唔好落）",
-      "hkjc_action": "SKIP_NO_LINE",
+      "hkjc_badge": "⏸️ 馬會 FB1101 暫停受注",
+      "hkjc_action": "PAUSED",
       "titan_url": "https://vip.titan007.com/changeDetail/overunder.aspx?id=3004015&companyID=8&l=0"
     },
     {
@@ -317,8 +317,8 @@
       "close_under_dec": null,
       "close_under_hk": "-",
       "b365_ge_188": false,
-      "hkjc_badge": "⛔ 馬會 FB1103 未開大細盤（唔好落）",
-      "hkjc_action": "SKIP_NO_LINE",
+      "hkjc_badge": "⏸️ 馬會 FB1103 暫停受注",
+      "hkjc_action": "PAUSED",
       "titan_url": "https://vip.titan007.com/changeDetail/overunder.aspx?id=3004018&companyID=8&l=0"
     },
     {
@@ -340,8 +340,8 @@
       "close_under_dec": null,
       "close_under_hk": "-",
       "b365_ge_188": false,
-      "hkjc_badge": "⛔ 馬會 FB0942 未開大細盤（唔好落）",
-      "hkjc_action": "SKIP_NO_LINE",
+      "hkjc_badge": "⏸️ 馬會 FB0942 暫停受注",
+      "hkjc_action": "PAUSED",
       "titan_url": "https://vip.titan007.com/changeDetail/overunder.aspx?id=3008416&companyID=8&l=0"
     },
     {
@@ -363,8 +363,8 @@
       "close_under_dec": null,
       "close_under_hk": "-",
       "b365_ge_188": false,
-      "hkjc_badge": "⛔ 馬會 FB0940 未開大細盤（唔好落）",
-      "hkjc_action": "SKIP_NO_LINE",
+      "hkjc_badge": "⏸️ 馬會 FB0940 暫停受注",
+      "hkjc_action": "PAUSED",
       "titan_url": "https://vip.titan007.com/changeDetail/overunder.aspx?id=3008418&companyID=8&l=0"
     },
     {
@@ -386,8 +386,8 @@
       "close_under_dec": null,
       "close_under_hk": "-",
       "b365_ge_188": false,
-      "hkjc_badge": "⛔ 馬會 FB0936 未開大細盤（唔好落）",
-      "hkjc_action": "SKIP_NO_LINE",
+      "hkjc_badge": "⏸️ 馬會 FB0936 暫停受注",
+      "hkjc_action": "PAUSED",
       "titan_url": "https://vip.titan007.com/changeDetail/overunder.aspx?id=3008419&companyID=8&l=0"
     },
     {
@@ -409,8 +409,8 @@
       "close_under_dec": null,
       "close_under_hk": "-",
       "b365_ge_188": false,
-      "hkjc_badge": "⛔ 馬會 FB0941 未開大細盤（唔好落）",
-      "hkjc_action": "SKIP_NO_LINE",
+      "hkjc_badge": "⏸️ 馬會 FB0941 暫停受注",
+      "hkjc_action": "PAUSED",
       "titan_url": "https://vip.titan007.com/changeDetail/overunder.aspx?id=3008420&companyID=8&l=0"
     },
     {
@@ -432,8 +432,8 @@
       "close_under_dec": null,
       "close_under_hk": "-",
       "b365_ge_188": false,
-      "hkjc_badge": "⛔ 馬會 FB0939 未開大細盤（唔好落）",
-      "hkjc_action": "SKIP_NO_LINE",
+      "hkjc_badge": "⏸️ 馬會 FB0939 暫停受注",
+      "hkjc_action": "PAUSED",
       "titan_url": "https://vip.titan007.com/changeDetail/overunder.aspx?id=3008421&companyID=8&l=0"
     },
     {
@@ -455,8 +455,8 @@
       "close_under_dec": null,
       "close_under_hk": "-",
       "b365_ge_188": false,
-      "hkjc_badge": "⛔ 馬會 FB0944 未開大細盤（唔好落）",
-      "hkjc_action": "SKIP_NO_LINE",
+      "hkjc_badge": "⏸️ 馬會 FB0944 暫停受注",
+      "hkjc_action": "PAUSED",
       "titan_url": "https://vip.titan007.com/changeDetail/overunder.aspx?id=3008422&companyID=8&l=0"
     },
     {
@@ -478,8 +478,8 @@
       "close_under_dec": null,
       "close_under_hk": "-",
       "b365_ge_188": false,
-      "hkjc_badge": "⛔ 馬會 FB0935 未開大細盤（唔好落）",
-      "hkjc_action": "SKIP_NO_LINE",
+      "hkjc_badge": "⏸️ 馬會 FB0935 暫停受注",
+      "hkjc_action": "PAUSED",
       "titan_url": "https://vip.titan007.com/changeDetail/overunder.aspx?id=3008424&companyID=8&l=0"
     },
     {
@@ -501,8 +501,8 @@
       "close_under_dec": null,
       "close_under_hk": "-",
       "b365_ge_188": false,
-      "hkjc_badge": "⛔ 馬會 FB0938 未開大細盤（唔好落）",
-      "hkjc_action": "SKIP_NO_LINE",
+      "hkjc_badge": "⏸️ 馬會 FB0938 暫停受注",
+      "hkjc_action": "PAUSED",
       "titan_url": "https://vip.titan007.com/changeDetail/overunder.aspx?id=3008425&companyID=8&l=0"
     },
     {
@@ -524,8 +524,8 @@
       "close_under_dec": null,
       "close_under_hk": "-",
       "b365_ge_188": false,
-      "hkjc_badge": "⛔ 馬會 FB0943 未開大細盤（唔好落）",
-      "hkjc_action": "SKIP_NO_LINE",
+      "hkjc_badge": "⏸️ 馬會 FB0943 暫停受注",
+      "hkjc_action": "PAUSED",
       "titan_url": "https://vip.titan007.com/changeDetail/overunder.aspx?id=3008426&companyID=8&l=0"
     },
     {
@@ -547,9 +547,55 @@
       "close_under_dec": null,
       "close_under_hk": "-",
       "b365_ge_188": false,
-      "hkjc_badge": "⛔ 馬會 FB0937 未開大細盤（唔好落）",
-      "hkjc_action": "SKIP_NO_LINE",
+      "hkjc_badge": "⏸️ 馬會 FB0937 暫停受注",
+      "hkjc_action": "PAUSED",
       "titan_url": "https://vip.titan007.com/changeDetail/overunder.aspx?id=3008427&companyID=8&l=0"
+    },
+    {
+      "titan_id": 3004014,
+      "league": "premier_league",
+      "league_name": "英超 Premier League",
+      "kickoff_unix": 1798306200,
+      "kickoff_hkt": "2026-12-27 01:30",
+      "home_zh": "侯城",
+      "away_zh": "利物浦",
+      "home_en": "Hull City",
+      "away_en": "Liverpool",
+      "has_ou": false,
+      "diff_cents": null,
+      "open_line_str": "未開盤",
+      "close_line_str": "未開盤",
+      "open_odds_str": "-",
+      "close_odds_str": "-",
+      "close_under_dec": null,
+      "close_under_hk": "-",
+      "b365_ge_188": false,
+      "hkjc_badge": "⏸️ 馬會 FB0898 暫停受注",
+      "hkjc_action": "PAUSED",
+      "titan_url": "https://vip.titan007.com/changeDetail/overunder.aspx?id=3004014&companyID=8&l=0"
+    },
+    {
+      "titan_id": 3002152,
+      "league": "scottish_prem",
+      "league_name": "蘇超 Scottish Prem",
+      "kickoff_unix": 1798307100,
+      "kickoff_hkt": "2026-12-27 01:45",
+      "home_zh": "基馬諾克",
+      "away_zh": "格拉斯哥流浪",
+      "home_en": "Kilmarnock",
+      "away_en": "Glasgow Rangers",
+      "has_ou": false,
+      "diff_cents": null,
+      "open_line_str": "未開盤",
+      "close_line_str": "未開盤",
+      "open_odds_str": "-",
+      "close_odds_str": "-",
+      "close_under_dec": null,
+      "close_under_hk": "-",
+      "b365_ge_188": false,
+      "hkjc_badge": "⏸️ 馬會 FB0932 暫停受注",
+      "hkjc_action": "PAUSED",
+      "titan_url": "https://vip.titan007.com/changeDetail/overunder.aspx?id=3002152&companyID=8&l=0"
     }
   ],
   "signals": [
